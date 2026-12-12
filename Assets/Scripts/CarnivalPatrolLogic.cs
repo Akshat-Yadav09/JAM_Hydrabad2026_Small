@@ -34,8 +34,17 @@ public class CarnivalPatrolLogic : MonoBehaviour
 
     private List<Vector3> path = new List<Vector3>();
 
+    // Every police car in the scene. Searching for them instead takes a tenth of a second with a whole city loaded.
+    public static readonly List<CarnivalPatrolLogic> All = new List<CarnivalPatrolLogic>();
+
+    private void OnDestroy()
+    {
+        All.Remove(this);
+    }
+
     private void Awake()
     {
+        All.Add(this);
         vehicle = GetComponent<CarnivalVehicleController>();
         CarnivalThemeStyler.StylePatrolOnce(gameObject);
     }

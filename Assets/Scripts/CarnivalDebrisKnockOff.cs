@@ -90,6 +90,7 @@ public class CarnivalDebrisKnockOff : MonoBehaviour
                 return;
         }
 
+        CarnivalImpactFeedback.Crashed();
         KnockOff(game, police ? _policeShare : _crashShare);
     }
 

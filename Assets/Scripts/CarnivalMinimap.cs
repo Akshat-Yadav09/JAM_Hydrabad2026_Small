@@ -1,31 +1,48 @@
-using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.Rendering.Universal;
 using UnityEngine.SceneManagement;
 
 /// <summary>
-/// Top-down orthographic camera Minimap in the Top-Right corner of the Gameplay HUD.
-/// Shows the live city streets from above plus Local Player marker, Remote Wi-Fi Rival dots
-/// (clamped to border when off-map), nearby Patrol Car blips and fuel pickups.
+/// Round minimap in the top-right corner of the gameplay HUD. The map turns with the car, so up is always
+/// ahead. Shows the city from above, the player, police, fuel and Wi-Fi rivals, the distance to the nearest
+/// fuel, and a warning when the tank is low.
 /// </summary>
 public class CarnivalMinimap : MonoBehaviour
 {
+    // Sizes are in pixels on a 1080p screen
+    private const float Diameter = 260f;
+    private const float Padding = 26f;
+
+    private const float QuadMargin = 1.14f;     // room for the shadow; matches the shader
+    private const float RimAt = 0.82f;          // where markers that are off the map sit, as a fraction of the radius
+    private const float LookAhead = 0.22f;      // how far below the middle the player sits
+    private const float LowFuel = 0.25f;
+    private const float PoliceHintRange = 260f; // police further than this are not pointed at
+
+    private static readonly Color Gold = new Color(1f, 0.80f, 0.22f);
+    private static readonly Color Alarm = new Color(1f, 0.24f, 0.30f);
+    private static readonly Color PoliceBlue = new Color(0.25f, 0.55f, 1f);
+    private static readonly Color FuelGreen = new Color(0.16f, 0.82f, 0.36f);
+    private static readonly Color RivalCyan = new Color(0f, 0.92f, 0.88f);
+
     private static CarnivalMinimap _instance;
 
     private Camera _minimapCam;
     private RenderTexture _minimapRT;
+    private Material _discMaterial;
+    private float _heading;
+    private float _headingVelocity;
 
-    private Texture2D _frameGoldTex;
-    private Texture2D _frameCrimsonTex;
-    private Texture2D _playerDotTex;
-    private Texture2D _rivalDotTex;
-    private Texture2D _patrolDotTex;
-    private Texture2D _fuelTex;
-    private GUIStyle _headerStyle;
-    private GUIStyle _compassStyle;
-    private bool _uiReady;
-
-    private readonly List<Transform> _cachedPatrols = new List<Transform>();
-    private float _nextPatrolRefresh;
+    private Texture2D _playerIcon;
+    private Texture2D _policeRedIcon;
+    private Texture2D _policeBlueIcon;
+    private Texture2D _rivalIcon;
+    private Texture2D _fuelIcon;
+    private Texture2D _fuelPointer;
+    private Texture2D _policePointer;
+    private Texture2D _northBadge;
+    private GUIStyle _northStyle;
+    private GUIStyle _readoutStyle;
 
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
     private static void AutoInit()
@@ -50,7 +67,6 @@ public class CarnivalMinimap : MonoBehaviour
 
     private void OnSceneLoaded(Scene scene, LoadSceneMode mode)
     {
-        _cachedPatrols.Clear();
         if (scene.buildIndex == 1)
         {
             EnsureMinimapCamera();
@@ -65,11 +81,10 @@ public class CarnivalMinimap : MonoBehaviour
     {
         if (_minimapCam != null) return;
 
-        _minimapRT = new RenderTexture(256, 256, 16, RenderTextureFormat.ARGB32)
+        _minimapRT = new RenderTexture(512, 512, 16, RenderTextureFormat.ARGB32)
         {
             name = "CarnivalMinimapRT",
-            filterMode = FilterMode.Bilinear,
-            antiAliasing = 1
+            filterMode = FilterMode.Bilinear
         };
         _minimapRT.Create();
 
@@ -77,7 +92,7 @@ public class CarnivalMinimap : MonoBehaviour
         camObj.transform.SetParent(transform, false);
         _minimapCam = camObj.AddComponent<Camera>();
         _minimapCam.orthographic = true;
-        _minimapCam.orthographicSize = 75f;
+        _minimapCam.orthographicSize = 70f;
         _minimapCam.nearClipPlane = 5f;
         _minimapCam.farClipPlane = 260f;
         _minimapCam.clearFlags = CameraClearFlags.SolidColor;
@@ -89,6 +104,10 @@ public class CarnivalMinimap : MonoBehaviour
         _minimapCam.useOcclusionCulling = false;
         // Hide UI layer (layer 5) from top-down camera
         _minimapCam.cullingMask = ~(1 << 5);
+
+        UniversalAdditionalCameraData data = _minimapCam.GetUniversalAdditionalCameraData();
+        data.renderShadows = false;
+        data.renderPostProcessing = false;
     }
 
     private void CleanupCamera()
@@ -109,117 +128,107 @@ public class CarnivalMinimap : MonoBehaviour
 
     private void LateUpdate()
     {
-        if (_minimapCam == null || CarnivalGameManager.Instance == null) return;
+        CarnivalGameManager game = CarnivalGameManager.Instance;
+        if (_minimapCam == null || game == null) return;
 
-        var vehicle = CarnivalGameManager.Instance.GetActiveVehicle();
+        var vehicle = game.GetActiveVehicle();
         if (vehicle == null) return;
 
-        // Follow player cleanly from straight above (North-up for crisp navigation)
-        Vector3 p = vehicle.transform.position;
-        _minimapCam.transform.position = new Vector3(p.x, p.y + 135f, p.z);
-        _minimapCam.transform.rotation = Quaternion.Euler(90f, 0f, 0f);
-
-        // Smoothly zoom out as player grows larger
-        float targetSize = 68f + (CarnivalGameManager.Instance.CurrentPlayerLevel - 1) * 18f;
-        _minimapCam.orthographicSize = Mathf.Lerp(_minimapCam.orthographicSize, targetSize, Time.deltaTime * 3f);
-
-        // Refresh patrol car list only every 2 seconds (zero lag)
-        if (Time.unscaledTime >= _nextPatrolRefresh)
+        // Turn with the car, a little behind it so that spins and bumps do not shake the map
+        Vector3 forward = vehicle.transform.forward;
+        forward.y = 0f;
+        if (forward.sqrMagnitude > 0.1f)
         {
-            _nextPatrolRefresh = Time.unscaledTime + 2.0f;
-            _cachedPatrols.Clear();
-            foreach (var patrol in FindObjectsOfType<CarnivalPatrolLogic>())
-            {
-                if (patrol != null) _cachedPatrols.Add(patrol.transform);
-            }
+            float yaw = Mathf.Atan2(forward.x, forward.z) * Mathf.Rad2Deg;
+            _heading = Mathf.SmoothDampAngle(_heading, yaw, ref _headingVelocity, 0.2f);
         }
+
+        // Zoom out as the car grows, and a little more at speed
+        float level_size = 62f + (game.CurrentPlayerLevel - 1) * 18f;
+        float target_size = level_size * (1f + 0.25f * Mathf.Clamp01(game.SpeedometerPercentGUI));
+        _minimapCam.orthographicSize = Mathf.Lerp(_minimapCam.orthographicSize, target_size, 1f - Mathf.Exp(-2f * Time.deltaTime));
+
+        // Aim ahead of the car, to show more of where it is going
+        Vector3 ahead = Quaternion.Euler(0f, _heading, 0f) * Vector3.forward;
+        Vector3 centre = vehicle.transform.position + ahead * (_minimapCam.orthographicSize * LookAhead);
+        _minimapCam.transform.SetPositionAndRotation(
+            new Vector3(centre.x, vehicle.transform.position.y + 135f, centre.z),
+            Quaternion.Euler(90f, _heading, 0f));
     }
 
     private void EnsureUI()
     {
-        if (_uiReady) return;
-        _uiReady = true;
+        if (_discMaterial != null) return;
 
-        _frameGoldTex = MakeSolid(new Color(1f, 0.80f, 0.20f, 0.96f));
-        _frameCrimsonTex = MakeSolid(new Color(0.55f, 0.08f, 0.24f, 0.95f));
-        _playerDotTex = MakeCircle(16, new Color(1f, 0.88f, 0.16f, 1f), new Color(0.2f, 0.05f, 0.25f, 1f));
-        _rivalDotTex = MakeCircle(16, new Color(0.0f, 0.96f, 0.88f, 1f), Color.white);
-        _patrolDotTex = MakeCircle(12, new Color(1f, 0.20f, 0.28f, 1f), Color.white);
-        _fuelTex = MakeDrop(32, new Color(0.15f, 1f, 0.30f, 1f), Color.white);
+        Shader shader = Resources.Load<Shader>("CarnivalAssets/CarnivalMinimap");
+        _discMaterial = new Material(shader) { hideFlags = HideFlags.HideAndDontSave };
 
-        _headerStyle = new GUIStyle(GUI.skin.label)
+        _playerIcon = CarnivalMinimapIcons.Arrow(Gold, CarnivalMinimapIcons.Ink);
+        _policeRedIcon = CarnivalMinimapIcons.Arrow(Alarm, Color.white);
+        _policeBlueIcon = CarnivalMinimapIcons.Arrow(PoliceBlue, Color.white);
+        _rivalIcon = CarnivalMinimapIcons.Arrow(RivalCyan, CarnivalMinimapIcons.Ink);
+        _fuelIcon = CarnivalMinimapIcons.FuelCan(FuelGreen);
+        _fuelPointer = CarnivalMinimapIcons.Pointer(FuelGreen);
+        _policePointer = CarnivalMinimapIcons.Pointer(Alarm);
+        _northBadge = CarnivalMinimapIcons.Disc(CarnivalMinimapIcons.Ink, Gold);
+
+        _northStyle = new GUIStyle(GUI.skin.label)
         {
-            fontSize = 12,
             fontStyle = FontStyle.Bold,
             alignment = TextAnchor.MiddleCenter,
-            normal = { textColor = new Color(1f, 0.88f, 0.30f) }
+            padding = new RectOffset()
         };
-
-        _compassStyle = new GUIStyle(GUI.skin.label)
-        {
-            fontSize = 11,
-            fontStyle = FontStyle.Bold,
-            alignment = TextAnchor.MiddleCenter,
-            normal = { textColor = Color.white }
-        };
+        _northStyle.normal.textColor = Color.white;
+        _readoutStyle = new GUIStyle(_northStyle);
     }
 
     private void OnGUI()
     {
+        if (Event.current.type != EventType.Repaint) return;
         if (SceneManager.GetActiveScene().buildIndex != 1) return;
-        if (_minimapCam == null || _minimapRT == null) return;
-        if (Time.timeScale == 0f) return; // Hide during loading/pause
+        if (_minimapCam == null || _minimapRT == null || CarnivalGameManager.Instance == null) return;
+        if (Time.timeScale <= 0f) return; // Hidden while paused, loading or on the game over screen
 
         EnsureUI();
 
-        float mapSize = 186f;
-        float pad = 18f;
-        float mapX = Screen.width - mapSize - pad;
-        float mapY = pad + 22f;
+        float scale = Mathf.Max(0.6f, Screen.height / 1080f);
+        float radius = Diameter * 0.5f * scale;
+        var centre = new Vector2(Screen.width - Padding * scale - radius, Padding * scale + radius);
 
-        // Carnival Gold + Crimson outer frame
-        GUI.DrawTexture(new Rect(mapX - 5f, mapY - 24f, mapSize + 10f, mapSize + 29f), _frameGoldTex);
-        GUI.DrawTexture(new Rect(mapX - 2f, mapY - 21f, mapSize + 4f, mapSize + 23f), _frameCrimsonTex);
+        CarnivalGameManager game = CarnivalGameManager.Instance;
+        bool low = game.CurrentFuelAmount / game.MaxFuelAmount < LowFuel;
+        float blink = low ? 0.5f + 0.5f * Mathf.Sin(Time.time * 7f) : 0f;
 
-        GUI.Label(new Rect(mapX, mapY - 22f, mapSize, 20f), "CARNIVAL MAP", _headerStyle);
+        float quad = radius * QuadMargin;
+        _discMaterial.SetColor("_RimColor", Color.Lerp(Gold, Alarm, blink));
+        Graphics.DrawTexture(new Rect(centre.x - quad, centre.y - quad, quad * 2f, quad * 2f), _minimapRT, _discMaterial);
 
-        // Live top-down camera RenderTexture
-        Rect mapRect = new Rect(mapX, mapY, mapSize, mapSize);
-        GUI.DrawTexture(mapRect, _minimapRT, ScaleMode.StretchToFill, false);
-
-        // North compass marker
-        GUI.Label(new Rect(mapX + mapSize * 0.5f - 10f, mapY + 2f, 20f, 16f), "N", _compassStyle);
-
-        // Fuel goes underneath the car markers
-        DrawFuel(mapRect);
-
-        // 1. Patrol Car dots
-        for (int i = 0; i < _cachedPatrols.Count; i++)
-        {
-            Transform pt = _cachedPatrols[i];
-            if (pt == null) continue;
-            DrawWorldMarker(pt.position, mapRect, _patrolDotTex, 9f, clampToEdge: false);
-        }
-
-        // 2. Remote Wi-Fi Rival Players (clamped to map border so you always see their direction!)
-        var net = CarnivalWifiMultiplayer.Instance;
-        if (net != null && net.IsConnected)
-        {
-            foreach (var rp in net.RemotePlayers.Values)
-            {
-                if (!rp.HasPosition) continue;
-                DrawWorldMarker(rp.Position, mapRect, _rivalDotTex, 13f, clampToEdge: true);
-            }
-        }
-
-        // 3. Local Player dot (center)
-        GUI.DrawTexture(new Rect(mapRect.x + mapSize * 0.5f - 7f, mapRect.y + mapSize * 0.5f - 7f, 14f, 14f), _playerDotTex);
+        float nearest_fuel = DrawFuel(centre, radius, scale);
+        DrawPolice(centre, radius, scale);
+        DrawRivals(centre, radius, scale);
+        DrawPlayer(centre, radius, scale);
+        DrawNorth(centre, radius, scale);
+        DrawFuelReadout(centre, radius, scale, nearest_fuel, low, blink);
     }
 
-    // Pulsing drops. The nearest one stays on the border when off the map, so there is always somewhere to head.
-    private void DrawFuel(Rect mapRect)
+    private void DrawPlayer(Vector2 centre, float radius, float scale)
     {
-        Vector3 player = _minimapCam.transform.position;
+        var vehicle = CarnivalGameManager.Instance.GetActiveVehicle();
+        if (vehicle == null) return;
+
+        Vector2 spot = ToMap(vehicle.transform.position);
+        DrawIcon(_playerIcon, centre + new Vector2(spot.x, -spot.y) * radius, 40f * scale,
+            vehicle.transform.eulerAngles.y - _heading);
+    }
+
+    // Drops the cans on the map. The nearest one stays on the rim when off it, so there is always somewhere to head.
+    // Returns the distance to it, or a negative number when there is none.
+    private float DrawFuel(Vector2 centre, float radius, float scale)
+    {
+        var vehicle = CarnivalGameManager.Instance.GetActiveVehicle();
+        if (vehicle == null) return -1f;
+
+        Vector3 player = vehicle.transform.position;
         CarnivalFuelPickup nearest = null;
         float nearest_distance = float.MaxValue;
 
@@ -234,83 +243,128 @@ public class CarnivalMinimap : MonoBehaviour
             }
         }
 
-        float pulse = 1f + 0.18f * Mathf.Sin(Time.time * 6f);
         foreach (CarnivalFuelPickup fuel in CarnivalFuelPickup.Available)
         {
-            bool is_nearest = fuel == nearest;
-            DrawWorldMarker(fuel.transform.position, mapRect, _fuelTex, (is_nearest ? 20f : 15f) * pulse, clampToEdge: is_nearest);
-        }
-    }
+            if (fuel == nearest) continue;
 
-    private void DrawWorldMarker(Vector3 worldPos, Rect mapRect, Texture2D tex, float size, bool clampToEdge)
-    {
-        Vector3 vp = _minimapCam.WorldToViewportPoint(worldPos);
-        if (!clampToEdge && (vp.x < 0.02f || vp.x > 0.98f || vp.y < 0.02f || vp.y > 0.98f))
-            return;
-
-        float vx = Mathf.Clamp(vp.x, 0.04f, 0.96f);
-        float vy = Mathf.Clamp(vp.y, 0.04f, 0.96f);
-
-        float sx = mapRect.x + vx * mapRect.width;
-        float sy = mapRect.y + (1f - vy) * mapRect.height;
-        GUI.DrawTexture(new Rect(sx - size * 0.5f, sy - size * 0.5f, size, size), tex);
-    }
-
-    private static Texture2D MakeSolid(Color col)
-    {
-        Texture2D t = new Texture2D(1, 1);
-        t.SetPixel(0, 0, col);
-        t.Apply();
-        return t;
-    }
-
-    // A fuel drop: round at the bottom, pointed at the top
-    private static Texture2D MakeDrop(int size, Color fill, Color border)
-    {
-        var centre = new Vector2(size * 0.5f, size * 0.37f);
-        float radius = size * 0.32f;
-
-        bool Inside(float x, float y)
-        {
-            if (Vector2.Distance(new Vector2(x, y), centre) <= radius)
-                return true;
-
-            // Sides run from the circle up to the tip
-            float height = (y - centre.y) / (size - 1f - centre.y);
-            return height >= 0f && height <= 1f && Mathf.Abs(x - centre.x) <= radius * (1f - height);
+            Vector2 spot = ToMap(fuel.transform.position);
+            if (spot.magnitude <= RimAt)
+                DrawIcon(_fuelIcon, centre + new Vector2(spot.x, -spot.y) * radius, 22f * scale, 0f);
         }
 
-        Texture2D t = new Texture2D(size, size, TextureFormat.ARGB32, false);
-        float edge = size * 0.08f;
-        for (int y = 0; y < size; y++)
+        if (nearest == null) return -1f;
+
+        float pulse = 1f + 0.12f * Mathf.Sin(Time.time * 6f);
+        DrawHeld(nearest.transform.position, centre, radius, _fuelIcon, _fuelPointer, 32f * scale * pulse, 18f * scale);
+        return Mathf.Sqrt(nearest_distance);
+    }
+
+    private void DrawPolice(Vector2 centre, float radius, float scale)
+    {
+        CarnivalWantedSystem wanted = CarnivalWantedSystem.Instance;
+        bool chasing = wanted != null && wanted.Stars > 0;
+        Texture2D icon = chasing && Mathf.Repeat(Time.time * 3f, 1f) < 0.5f ? _policeBlueIcon : _policeRedIcon;
+
+        foreach (CarnivalPatrolLogic patrol in CarnivalPatrolLogic.All)
         {
-            for (int x = 0; x < size; x++)
+            if (!patrol.gameObject.activeInHierarchy) continue;
+
+            Vector2 spot = ToMap(patrol.transform.position);
+            if (spot.magnitude <= RimAt)
             {
-                float px = x + 0.5f, py = y + 0.5f;
-                if (!Inside(px, py)) t.SetPixel(x, y, Color.clear);
-                else if (Inside(px - edge, py) && Inside(px + edge, py) && Inside(px, py - edge) && Inside(px, py + edge)) t.SetPixel(x, y, fill);
-                else t.SetPixel(x, y, border);
+                DrawIcon(icon, centre + new Vector2(spot.x, -spot.y) * radius, 30f * scale,
+                    patrol.transform.eulerAngles.y - _heading);
+            }
+            else if (chasing && spot.magnitude * _minimapCam.orthographicSize < PoliceHintRange)
+            {
+                // A small warning on the rim, on the side they are coming from
+                Vector2 direction = new Vector2(spot.x, -spot.y).normalized;
+                DrawIcon(_policePointer, centre + direction * (radius * 0.9f), 21f * scale, Bearing(spot));
             }
         }
-        t.Apply();
-        return t;
     }
 
-    private static Texture2D MakeCircle(int size, Color fill, Color border)
+    // Wi-Fi rivals are held on the rim, so their direction is always known
+    private void DrawRivals(Vector2 centre, float radius, float scale)
     {
-        Texture2D t = new Texture2D(size, size, TextureFormat.ARGB32, false);
-        float r = size * 0.5f;
-        for (int y = 0; y < size; y++)
+        var net = CarnivalWifiMultiplayer.Instance;
+        if (net == null || !net.IsConnected) return;
+
+        foreach (var rival in net.RemotePlayers.Values)
         {
-            for (int x = 0; x < size; x++)
-            {
-                float d = Vector2.Distance(new Vector2(x + 0.5f, y + 0.5f), new Vector2(r, r));
-                if (d <= r - 2f) t.SetPixel(x, y, fill);
-                else if (d <= r) t.SetPixel(x, y, border);
-                else t.SetPixel(x, y, Color.clear);
-            }
+            if (!rival.HasPosition) continue;
+
+            Vector2 spot = Vector2.ClampMagnitude(ToMap(rival.Position), RimAt);
+            DrawIcon(_rivalIcon, centre + new Vector2(spot.x, -spot.y) * radius, 28f * scale, 0f);
         }
-        t.Apply();
-        return t;
+    }
+
+    private void DrawNorth(Vector2 centre, float radius, float scale)
+    {
+        float angle = -_heading * Mathf.Deg2Rad;
+        Vector2 spot = centre + new Vector2(Mathf.Sin(angle), -Mathf.Cos(angle)) * (radius * 0.965f);
+
+        DrawIcon(_northBadge, spot, 30f * scale, 0f);
+        _northStyle.fontSize = Mathf.RoundToInt(14f * scale);
+        GUI.Label(new Rect(spot.x - 15f * scale, spot.y - 15f * scale, 30f * scale, 30f * scale), "N", _northStyle);
+    }
+
+    private void DrawFuelReadout(Vector2 centre, float radius, float scale, float distance, bool low, float blink)
+    {
+        if (distance < 0f && !low) return;
+
+        string text = distance < 0f ? "LOW FUEL" : $"{Mathf.RoundToInt(distance)} m";
+        if (low && distance >= 0f) text = "LOW FUEL  " + text;
+
+        float width = (low ? 176f : 108f) * scale;
+        float height = 32f * scale;
+        var pill = new Rect(centre.x - width * 0.5f, centre.y + radius + 17f * scale, width, height);
+
+        Color fill = low ? Color.Lerp(CarnivalMinimapIcons.Ink, Alarm, 0.35f + 0.65f * blink) : CarnivalMinimapIcons.Ink;
+        GUI.DrawTexture(pill, Texture2D.whiteTexture, ScaleMode.StretchToFill, true, 0f, fill, 0f, height * 0.5f);
+        GUI.DrawTexture(pill, Texture2D.whiteTexture, ScaleMode.StretchToFill, true, 0f, low ? Color.white : Gold,
+            2f * scale, height * 0.5f);
+
+        GUI.DrawTexture(new Rect(pill.x + 8f * scale, pill.y + 4f * scale, 24f * scale, 24f * scale), _fuelIcon);
+        _readoutStyle.fontSize = Mathf.RoundToInt(15f * scale);
+        GUI.Label(new Rect(pill.x + 24f * scale, pill.y, pill.width - 24f * scale, pill.height), text, _readoutStyle);
+    }
+
+    // An icon at its place on the map, or on the rim with a pointer beyond it when it is further off
+    private void DrawHeld(Vector3 world, Vector2 centre, float radius, Texture2D icon, Texture2D pointer,
+        float size, float pointerSize)
+    {
+        Vector2 spot = ToMap(world);
+        bool off = spot.magnitude > RimAt;
+        Vector2 held = Vector2.ClampMagnitude(spot, off ? RimAt - 0.08f : RimAt);
+        Vector2 at = centre + new Vector2(held.x, -held.y) * radius;
+
+        DrawIcon(icon, at, size, 0f);
+        if (off)
+        {
+            Vector2 direction = new Vector2(spot.x, -spot.y).normalized;
+            DrawIcon(pointer, at + direction * (size * 0.5f + pointerSize * 0.25f), pointerSize, Bearing(spot));
+        }
+    }
+
+    // Where a world position is on the map: x to the right and y up, with 1 at the edge of the disc
+    private Vector2 ToMap(Vector3 world)
+    {
+        Vector3 offset = world - _minimapCam.transform.position;
+        offset.y = 0f;
+        Vector3 turned = Quaternion.Euler(0f, -_heading, 0f) * offset;
+        return new Vector2(turned.x, turned.z) / _minimapCam.orthographicSize;
+    }
+
+    // Clockwise angle from straight up to a map position, in degrees
+    private static float Bearing(Vector2 spot) => Mathf.Atan2(spot.x, spot.y) * Mathf.Rad2Deg;
+
+    private static void DrawIcon(Texture2D icon, Vector2 at, float size, float degrees)
+    {
+        Matrix4x4 before = GUI.matrix;
+        if (degrees != 0f)
+            GUIUtility.RotateAroundPivot(degrees, at);
+        GUI.DrawTexture(new Rect(at.x - size * 0.5f, at.y - size * 0.5f, size, size), icon);
+        GUI.matrix = before;
     }
 }

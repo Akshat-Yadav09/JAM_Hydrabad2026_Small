@@ -18,7 +18,7 @@ level-up (Editor only).
 - Legacy Input Manager (`Input.GetKey` / `GetAxis`, custom axes `Accelerate` and `Reverse`). Player settings
   say "Both" input handlers, but the Input System package is not installed.
 - Company `CarnivalStudio`, product `Carnival`. Targets named in code: Windows, macOS, WebGL.
-- Git, local only (no remote, no LFS). `.gitignore` leaves out generated folders and IDE files;
+- Git, with a GitHub remote `origin` (branch `main`), no LFS. `.gitignore` leaves out generated folders and IDE files;
   `.gitattributes` turns off line-ending conversion.
 - No asmdef or tests for game code. The only tests belong to OpenFracture.
 
@@ -26,7 +26,7 @@ level-up (Editor only).
 
 | Build index | Scene | Contents |
 |---|---|---|
-| 0 | `Assets/Carnival_TitleScreen.unity` | Menu, `CarnivalStartup` |
+| 0 | `Assets/MainMenu.unity` | Menu (`MainMenuButton`, `GuidePanelController`). The old `Carnival_TitleScreen.unity` is kept, disabled in the build list |
 | 1 | `Assets/Carnival_Gameplay.unity` | Everything playable |
 | 2 | `Assets/Carnival_End.unity` | Ending cutscene, returns to 0 |
 
@@ -64,8 +64,15 @@ vehicle selector; add the component to the prefab to tune it)
   the number and speed of police. Heat drops only after police lose sight of the player; being rammed adds none.
 - From 3 stars, roadblocks are parked across a road ahead. **Roads have no colliders**, so they are found from
   the civilian traffic splines (`CarnivalCivilianSpawner.AddRoadSegments`).
-- Slow next to a police car for 3 s is a bust: fuel penalty, stars cleared.
+- Slow next to a police car for 3 s is a bust, which ends the run: the tank is emptied and the game
+  over screen shows the busted art instead of "out of fuel".
 - To teleport an interpolated rigidbody, set `body.position` as well as the transform, or the move can be undone.
+
+**Impact effects** (`Scripts/CarnivalImpactFeedback.cs`, made in code per gameplay scene; tune the constants)
+- Screen shake, a 60 ms freeze on buildings, points at the smash spot and a smash sound that rises with the
+  combo. The destroyable and `CarnivalDebrisKnockOff` call it.
+- The shake moves cameras only while they render, so camera follow code never sees it.
+- Physics callbacks see a lagging `Time.unscaledTime`; the freeze is timed with `Time.realtimeSinceStartup`.
 
 **Destruction** (`Scripts/DestroyMechanic/`)
 - `CarnivalDestroyableSystem`: trigger-based. Has a required level (1-5), a type (Building, Prop,
@@ -75,14 +82,20 @@ vehicle selector; add the component to the prefab to tune it)
 - `CarnivalDebris`: fragment physics, then attaches to the car. `CarnivalDebrisAttraction` shrinks and
   absorbs it. Meter gain is 0.25 per fragment.
 - Destructibles and debris are **switched off, never `Destroy`ed**, so a recycled map tile can restore them
-  (`ResetDestroyable`, `ResetFragment`; `CarnivalFuelPickup.Respawn`). New per-object damage state must be
+  (`ResetDestroyable`, `ResetFragment`; `CarnivalFuelPickup.Place`). New per-object damage state must be
   cleared there too.
 - Required levels: 1 small street props; 2 fences, roadblocks, civilian cars, convenience store; 3 trees,
   billboards, store front; 4 skyscraper (`Shyscraper.prefab`); 5 `Skyscraper_02`.
 
 **World**
-- `Scripts/EnvironmentGeneration/CarnivalEnvironmentManager.cs`: endless grid of 220-unit tiles. Prepools
-  `MAIN LEVEL 1.prefab` (capped at 25 in code), then falls back to `Modules/MODULE_01.prefab`.
+- `Scripts/EnvironmentGeneration/CarnivalEnvironmentManager.cs`: endless grid of 220-unit tiles. Pools
+  copies of `MAIN LEVEL 1.prefab` (capped at 25 in code), with `Modules/MODULE_01.prefab` as a fallback.
+- A tile is about 19,000 objects (half of them hidden debris) and takes half a second to instantiate whole, so
+  `CarnivalBlockBuilder` copies it in parts. The game starts after `_blocksBeforeStart` (4) tiles; the rest are
+  built during play. A part that references something in another part of the tile would still point at the
+  prefab after copying; only the traffic spawners do (`ReconnectTraffic`).
+- **Do not use `FindObjectsOfType` during play**: with the city loaded one call takes over 0.1 s. Police and
+  traffic spawners keep a static `All` list instead.
 - Fuel: each tile prefab places 21 pickups but only `_fuelPerTile` (6) are used, re-dealt when the tile is
   recycled (`ScatterFuel`). The minimap draws `CarnivalFuelPickup.Available`.
 - `CarnivalCivilianSpawner` (spline-following traffic), `CarnivalPatrolSpawner` / `PatrolLogic` /

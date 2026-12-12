@@ -2,6 +2,8 @@ using System.Collections;
 using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
+using UnityEngine.EventSystems;
+using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
 public class CarnivalPauseController : MonoBehaviour
@@ -28,22 +30,31 @@ public class CarnivalPauseController : MonoBehaviour
         // Pause Check
         if (Input.GetKeyDown(KeyCode.Escape) || Input.GetKeyDown(KeyCode.JoystickButton7))
         {
-            if (!_isPaused)
-            {
-                PauseGame();
-            }
+            TogglePause();
         }
+    }
+
+    // Used by Esc, the controller's Start button and the on-screen pause button
+    public void TogglePause()
+    {
+        // A clicked button stays selected, and Space (drift) or Enter would then press it again
+        if (EventSystem.current != null) EventSystem.current.SetSelectedGameObject(null);
+
+        if (_isPaused)
+            ContinueGame();
+        else if (Time.timeScale > 0f) // not while loading or on the game over screen
+            PauseGame();
     }
 
     void PauseGame()
     {
         _isPaused = true;
         Time.timeScale = 0;
-        grayBg.gameObject.SetActive(true);
-        StatusPanelUI.SetActive(false);
-        pauseMenu.gameObject.SetActive(true);
-        pauseMenu2.gameObject.SetActive(true);
-        _layout.SetActive(true);
+        if (grayBg) grayBg.SetActive(true);
+        if (StatusPanelUI) StatusPanelUI.SetActive(false);
+        if (pauseMenu) pauseMenu.gameObject.SetActive(true);
+        if (pauseMenu2) pauseMenu2.gameObject.SetActive(true);
+        if (_layout) _layout.SetActive(true);
     }
 
     public void Unstuck()
@@ -61,12 +72,11 @@ public class CarnivalPauseController : MonoBehaviour
     {
         _isPaused = false;
         Time.timeScale = 1;
-        grayBg.gameObject.SetActive(false);
-        StatusPanelUI.SetActive(true);
-        pauseMenu.gameObject.SetActive(false);
-        pauseMenu2.gameObject.SetActive(false);
-        _layout.SetActive(false);
-
+        if (grayBg) grayBg.SetActive(false);
+        if (StatusPanelUI) StatusPanelUI.SetActive(true);
+        if (pauseMenu) pauseMenu.gameObject.SetActive(false);
+        if (pauseMenu2) pauseMenu2.gameObject.SetActive(false);
+        if (_layout) _layout.SetActive(false);
     }
 
     public void SetMusicVolume(float value)
@@ -86,18 +96,11 @@ public class CarnivalPauseController : MonoBehaviour
         _debreeCountText.text= CarnivalDebris.MaxDebrieLimitor.ToString();
     }
 
+    // The Exit button: back to the main menu
     public void QuitGame()
     {
-        #if UNITY_STANDALONE_OSX
-        Application.Quit();
-        #endif
-        
-#if UNITY_STANDALONE_WIN
-        Application.Quit();
-#endif
-
-#if UNITY_WEBGL
-        ContinueGame();
-#endif
+        _isPaused = false;
+        Time.timeScale = 1;
+        SceneManager.LoadScene(0); // MainMenu
     }
 }

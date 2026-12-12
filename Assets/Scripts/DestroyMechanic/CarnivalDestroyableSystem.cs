@@ -71,8 +71,10 @@ public class CarnivalDestroyableSystem : MonoBehaviour, ICarnivalDestroyable
                         if ((destTime - _latestTimeOfPartiallyDestructed).TotalMilliseconds < _ignorePartialDestructionMilTime)         //If the object was partially destructed few moments ago dont turn total destruction (like when wheel hits it)
                             return;
 
+                        Vector3 middle = Middle();
                         DestroyTheObject(other.transform.position,CarnivalGameManager.Instance.GetActiveVehicle().GetVelocityRatio(),addsToDebreeMeter:true);
-                        CarnivalAudioManager.Instance.PlaySingleSfx(transform.position, _typeOfSfxToPlayOnDestroy);
+                        FeelSmash(middle, full: true);
+                        CarnivalAudioManager.Instance.PlaySingleSfx(transform.position, _typeOfSfxToPlayOnDestroy, CarnivalImpactFeedback.SmashPitch);
                     }
                 }
                 else
@@ -81,6 +83,8 @@ public class CarnivalDestroyableSystem : MonoBehaviour, ICarnivalDestroyable
                     CarnivalGameManager.Instance.DebreePartsTotalCollected += 0.25f * remainingFrags;      //Even when only disabled, it also adds to debree meter
                     CarnivalScoreManager.Instance?.RegisterDamage(_desctructionType, _levelOfTheCarNeededForDestroyment, remainingFrags, fullDestruction: true);
 
+                    FeelSmash(Middle(), full: true);
+                    CarnivalAudioManager.Instance.PlaySingleSfx(transform.position, _typeOfSfxToPlayOnDestroy, CarnivalImpactFeedback.SmashPitch);
                     _initialCollisionCollider.enabled = false;
                     _isDamaged = true;
                     DestructionEvent?.Invoke(gameObject, EventArgs.Empty);
@@ -95,6 +99,7 @@ public class CarnivalDestroyableSystem : MonoBehaviour, ICarnivalDestroyable
             else
             {
                 _initialCollisionCollider.enabled = true;
+                CarnivalImpactFeedback.Blocked();
                 CarnivalAudioManager.Instance.PlaySingleSfx(transform.position, CarnivalAudioManager.TypeOfSfx.car_crash);
             }
         }
@@ -112,6 +117,21 @@ public class CarnivalDestroyableSystem : MonoBehaviour, ICarnivalDestroyable
     {
         if(other.CompareTag("Player"))
             _initialCollisionCollider.enabled = false;
+    }
+
+    // Where the points pop up: the middle of what is being broken, but not high up a tower
+    Vector3 Middle()
+    {
+        MeshRenderer body = _initialMeshRenderers.FirstOrDefault(x => x != null);
+        Vector3 middle = body != null ? body.bounds.center : transform.position;
+        middle.y = Mathf.Min(middle.y, 4f);
+        return middle;
+    }
+
+    void FeelSmash(Vector3 at, bool full)
+    {
+        CarnivalImpactFeedback.Smashed(at, _desctructionType, _levelOfTheCarNeededForDestroyment,
+            CarnivalGameManager.Instance.CurrentPlayerLevel, full);
     }
 
     void PartiallyDestroyTheObject(Vector3 collisionPoint, float force, bool addsToDebreeMeter)
@@ -146,6 +166,7 @@ public class CarnivalDestroyableSystem : MonoBehaviour, ICarnivalDestroyable
         {
             CarnivalGameManager.Instance.DebreePartsTotalCollected += 0.25f *howManyPartialled;
             CarnivalScoreManager.Instance?.RegisterDamage(_desctructionType, _levelOfTheCarNeededForDestroyment, howManyPartialled, fullDestruction: false);
+            FeelSmash(Middle(), full: false);
         }
 
         _numberOfPartialDestructions++;

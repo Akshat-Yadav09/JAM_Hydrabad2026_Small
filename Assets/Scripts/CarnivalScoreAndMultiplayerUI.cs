@@ -159,7 +159,10 @@ public class CarnivalScoreAndMultiplayerUI : MonoBehaviour
         // 1. Gameplay Top-Left Score Card + Live Wi-Fi Leaderboard
         if (sceneIdx == 1 && scoreMgr != null)
         {
+            Matrix4x4 unscaled = GUI.matrix;
+            FitToCardArt();
             DrawGameplayScoreHud(scoreMgr, net);
+            GUI.matrix = unscaled;
         }
         // 2. Title Screen / End Screen Wi-Fi Multiplayer Button (Top-Left)
         else if (net != null)
@@ -186,11 +189,41 @@ public class CarnivalScoreAndMultiplayerUI : MonoBehaviour
         }
     }
 
+    // The card art is a UI Image with the name below. The canvas resizes it with the window, so the text is fitted
+    // inside it wherever it is. Without one, the text is drawn at its own fixed size.
+    private const string CardArtName = "background for the counter";
+    private const float CardFill = 1f; // how much of the image the text may take up
+    private RectTransform _cardArt;
+    private int _cardArtScene;
+    private readonly Vector3[] _cardCorners = new Vector3[4];
+
+    private void FitToCardArt()
+    {
+        // Searched once per loaded scene: GameObject.Find is too slow to repeat with the city loaded
+        int scene = SceneManager.GetActiveScene().handle;
+        if (scene != _cardArtScene)
+        {
+            _cardArtScene = scene;
+            GameObject art = GameObject.Find(CardArtName);
+            if (art == null) art = GameObject.Find(CardArtName + " "); // the object's name ends in a space
+            _cardArt = art != null ? art.transform as RectTransform : null;
+        }
+        if (_cardArt == null) return;
+
+        _cardArt.GetWorldCorners(_cardCorners); // screen pixels for an overlay canvas, y upwards
+        Vector3 bottomLeft = _cardCorners[0], topRight = _cardCorners[2];
+        float width = topRight.x - bottomLeft.x, height = topRight.y - bottomLeft.y;
+
+        var card = new Rect(18f, 18f, 275f, 118f); // the area the score text is laid out in
+        float scale = Mathf.Min(width / card.width, height / card.height) * CardFill;
+        Vector2 centre = new Vector2(bottomLeft.x + width * 0.5f, Screen.height - (bottomLeft.y + height * 0.5f));
+        Vector2 offset = centre - card.center * scale;
+        GUI.matrix = Matrix4x4.TRS(offset, Quaternion.identity, new Vector3(scale, scale, 1f));
+    }
+
     private void DrawGameplayScoreHud(CarnivalScoreManager scoreMgr, CarnivalWifiMultiplayer net)
     {
-        // Score card at Top-Left (HUD gauges are at Bottom-Right!)
-        Rect card = new Rect(18, 18, 275, 118);
-        GUI.Box(card, "", _boxStyle);
+        // Score card at Top-Left (HUD gauges are at Bottom-Right!). No box behind it: its background is art in the scene
 
         GUI.Label(new Rect(32, 24, 160, 24), "CARNIVAL SCORE", _goldLabelStyle);
         if (GUI.Button(new Rect(195, 24, 88, 26), "WI-FI (M)", _btnCrimsonStyle))

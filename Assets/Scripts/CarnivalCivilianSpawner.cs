@@ -57,6 +57,14 @@ public class CarnivalCivilianSpawner : MonoBehaviour
     const float WreckLifetimeSeconds = 3f;
     
     
+    // Every traffic spawner that has woken up, so that nothing has to search the whole city for them
+    public static readonly List<CarnivalCivilianSpawner> All = new List<CarnivalCivilianSpawner>();
+
+    private void Awake()
+    {
+        All.Add(this);
+    }
+
     // Start is called before the first frame update
     void Start()
     {
@@ -74,6 +82,8 @@ public class CarnivalCivilianSpawner : MonoBehaviour
 
     private void OnDestroy()
     {
+        All.Remove(this);
+
         if (currentGameObjects == null)
             return;
 

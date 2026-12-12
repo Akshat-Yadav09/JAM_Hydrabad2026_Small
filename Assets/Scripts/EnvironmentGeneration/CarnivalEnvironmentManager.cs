@@ -25,6 +25,14 @@ public class CarnivalEnvironmentManager : MonoBehaviour
     [SerializeField] int _fuelPerTile = 6;
     [Tooltip("Pickups on a tile are kept at least this far apart where possible.")]
     [SerializeField] float _fuelSpacing = 60f;
+    [Tooltip("City blocks built before the game starts. The rest of the pool is built while you play.")]
+    [SerializeField] int _blocksBeforeStart = 4;
+
+    // Time spent building blocks each frame, on the loading screen and during play
+    const float LoadingBudgetMs = 50f;
+    const float PlayingBudgetMs = 8f;
+
+    bool _isBuilding = true;
     
     Dictionary<Vector2, PoolValue> _placedEnvironmentsMap = new Dictionary<Vector2, PoolValue>();
     Queue<PoolValue> _objectPool=new Queue<PoolValue>();
@@ -50,34 +58,59 @@ public class CarnivalEnvironmentManager : MonoBehaviour
         ScatterFuel(_startingArea);
         PoolValue startingPool = new PoolValue() { PoolObject = _startingArea, CanBeReused = true };
         _placedEnvironmentsMap.Add(new Vector2(0, 0), startingPool);
-        LoadingBg.SetActive(true);
-        StatusPanelUI.SetActive(false); 
-        
-        int targetPrepool = Mathf.Min(_howManyToPrepool, 25);
-        loadingIcon.gameObject.SetActive(true);
-        for (int i = 0; i < targetPrepool; i++)
-        {
-            _loadingText.text = $"STEP RIGHT UP! SETTING UP CARNIVAL...\n{i+1}/{targetPrepool}";
-            GameObject poolObj = Instantiate(_environmentPiece, transform);
-            CarnivalThemeStyler.StyleTileOnce(poolObj);
-            ScatterFuel(poolObj);
-            poolObj.SetActive(false);
-            poolObj.name = i.ToString();
-            _objectPool.Enqueue(new PoolValue() { PoolObject = poolObj, CanBeReused = true });
+        // Loading screen parts are optional: one removed from the scene must not stop the game starting
+        if (LoadingBg) LoadingBg.SetActive(true);
+        if (StatusPanelUI) StatusPanelUI.SetActive(false);
 
-            if(loadingIcon != null)
-                if (loadingIcon.gameObject.activeSelf)
-                    loadingIcon.rectTransform.rotation = Quaternion.Euler(0,0,i*20);
-            
-            yield return null;
-        }
+        int targetPrepool = Mathf.Min(_howManyToPrepool, 25);
+        int beforeStart = Mathf.Min(_blocksBeforeStart, targetPrepool);
+        if (loadingIcon) loadingIcon.gameObject.SetActive(true);
+        yield return BuildBlocks(0, beforeStart, LoadingBudgetMs, () =>
+        {
+            if (_loadingText) _loadingText.text = $"STEP RIGHT UP! SETTING UP CARNIVAL...\n{_objectPool.Count + 1}/{beforeStart}";
+            if (loadingIcon) loadingIcon.rectTransform.Rotate(0f, 0f, 20f);
+        });
+
         StartCoroutine(UpdateLoop());
         StartCoroutine(CommandQueue());
-        LoadingBg.SetActive(false);
-        _loadingObject.SetActive(false);
-        StatusPanelUI.SetActive(true); 
+        if (LoadingBg) LoadingBg.SetActive(false);
+        if (_loadingObject) _loadingObject.SetActive(false);
+        if (StatusPanelUI) StatusPanelUI.SetActive(true);
  
         Time.timeScale = 1;
+
+        yield return BuildBlocks(beforeStart, targetPrepool, PlayingBudgetMs, null);
+        _isBuilding = false;
+    }
+
+    // Adds blocks to the pool, doing no more than the given amount of work in any one frame
+    IEnumerator BuildBlocks(int from, int to, float budgetMs, Action onFrame)
+    {
+        var workbench = new GameObject("BlockWorkbench");
+        var clock = System.Diagnostics.Stopwatch.StartNew();
+        for (int i = from; i < to; i++)
+        {
+            var builder = new CarnivalBlockBuilder(_environmentPiece, transform, workbench.transform);
+            builder.Block.name = i.ToString();
+            while (!builder.IsDone)
+            {
+                GameObject part = builder.BuildNextPart();
+                if (part != null)
+                    CarnivalThemeStyler.StyleTileOnce(part);
+
+                if (clock.Elapsed.TotalMilliseconds < budgetMs)
+                    continue;
+
+                onFrame?.Invoke();
+                yield return null;
+                clock.Restart();
+            }
+
+            ScatterFuel(builder.Block);
+            _objectPool.Enqueue(new PoolValue() { PoolObject = builder.Block, CanBeReused = true });
+        }
+
+        Destroy(workbench);
     }
 
 
@@ -90,7 +123,10 @@ public class CarnivalEnvironmentManager : MonoBehaviour
 
             try
             {
-                List<KeyValuePair<Vector2, PoolValue>> toGoThru = _placedEnvironmentsMap.ToList();
+                // Nearest first, so that while blocks are still being built they go where they are needed most
+                Vector3 player = _ultimatePlayer.LatestController.transform.position;
+                List<KeyValuePair<Vector2, PoolValue>> toGoThru = _placedEnvironmentsMap
+                    .OrderBy(x => (x.Value.PoolObject.transform.position - player).sqrMagnitude).ToList();
 
                 foreach (KeyValuePair<Vector2, PoolValue> tile in toGoThru)
                 { 
@@ -105,45 +141,10 @@ public class CarnivalEnvironmentManager : MonoBehaviour
 
                         if (tileDistance < _minimumTileDistance)
                         {
-                            if(!_placedEnvironmentsMap.ContainsKey(left))
-                            {
-                                Vector3 newPos=new Vector3(left.x,0, left.y);
-
-                                PoolValue til= SetNewTilePositionAndRotation(newPos, new Vector3(0, GetSharedTileRotation(left), 0));
-                                _placedEnvironmentsMap.Add(left, til);
-
-                                _activationCommands.Enqueue(new(til, true));
-                            }
-
-                            if (!_placedEnvironmentsMap.ContainsKey(right))
-                            {
-                                Vector3 newPos = new Vector3(right.x, 0, right.y);
-
-                                PoolValue til = SetNewTilePositionAndRotation(newPos, new Vector3(0, GetSharedTileRotation(right), 0));
-                                _placedEnvironmentsMap.Add(right, til);
-
-                                _activationCommands.Enqueue(new(til, true));
-                            }
-
-                            if (!_placedEnvironmentsMap.ContainsKey(up))
-                            {
-                                Vector3 newPos = new Vector3(up.x, 0, up.y);
-
-                                PoolValue til = SetNewTilePositionAndRotation(newPos, new Vector3(0, GetSharedTileRotation(up), 0));
-                                _placedEnvironmentsMap.Add(up, til);
-
-                                _activationCommands.Enqueue(new(til, true));
-                            }
-
-                            if (!_placedEnvironmentsMap.ContainsKey(down))
-                            {
-                                Vector3 newPos = new Vector3(down.x, 0, down.y);
-
-                                PoolValue til = SetNewTilePositionAndRotation(newPos, new Vector3(0, GetSharedTileRotation(down), 0));
-                                _placedEnvironmentsMap.Add(down, til);
-
-                                _activationCommands.Enqueue(new(til, true));
-                            }
+                            TryPlaceTile(left);
+                            TryPlaceTile(right);
+                            TryPlaceTile(up);
+                            TryPlaceTile(down);
                         }
                         else if (tileDistance > _maximumDespawnTileDistance)
                         {
@@ -166,6 +167,20 @@ public class CarnivalEnvironmentManager : MonoBehaviour
             }
         }
     } 
+    void TryPlaceTile(Vector2 key)
+    {
+        if (_placedEnvironmentsMap.ContainsKey(key))
+            return;
+
+        // Leave the gap for now if its block is still being built. This runs again shortly.
+        if (_objectPool.Count == 0 && _isBuilding)
+            return;
+
+        PoolValue til = SetNewTilePositionAndRotation(new Vector3(key.x, 0, key.y), new Vector3(0, GetSharedTileRotation(key), 0));
+        _placedEnvironmentsMap.Add(key, til);
+        _activationCommands.Enqueue(new(til, true));
+    }
+
     private float GetSharedTileRotation(Vector2 coord)
     {
         int seed = CarnivalWifiMultiplayer.Instance != null ? CarnivalWifiMultiplayer.Instance.SharedMapSeed : 2026;

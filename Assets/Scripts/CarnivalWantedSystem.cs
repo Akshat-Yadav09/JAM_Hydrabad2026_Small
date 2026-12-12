@@ -47,7 +47,6 @@ public class CarnivalWantedSystem : MonoBehaviour
     [Header("Busted")]
     [Tooltip("Seconds of being slow next to a police car before you are busted.")]
     [SerializeField] private float _bustedTime = 3f;
-    [SerializeField] private float _bustedFuelPenalty = 30f;
     [Tooltip("Seconds after a bust in which nothing raises the wanted level.")]
     [SerializeField] private float _bustedGrace = 6f;
 
@@ -272,54 +271,48 @@ public class CarnivalWantedSystem : MonoBehaviour
         return false;
     }
 
+    // Two cars with a gap down the middle of the road, or where there is no room for that, one car in one lane
     private bool TryBlockRoad(Vector3 centre, Vector3 forward, float height)
     {
         const float carLength = 6f; // police cars are just under this
-        const float widest = 14f;
 
         Vector3 right = Vector3.Cross(Vector3.up, forward);
         Quaternion across = Quaternion.LookRotation(right);
-        bool Open(float offset) => _spawner.TryFindParkingSpot(centre + right * offset, across, height, 0.5f, out _);
-
-        if (!Open(0f))
-            return false;
-
-        // How far the open space reaches to each side
-        float low = 0f, high = 0f;
-        while (low > -widest && Open(low - 1f))
-            low -= 1f;
-        while (high < widest && Open(high + 1f))
-            high += 1f;
-        low -= 0.5f;
-        high += 0.5f;
+        bool Clear(float offset, float length, out Vector3 spot) =>
+            _spawner.TryFindParkingSpot(centre + right * offset, across, height, length * 0.5f - 0.1f, out spot);
 
         float gap = Mathf.Max(4f, _playerRadius * 2f);
-        var offsets = new List<float>();
-        if (high - low >= 2f * carLength + gap)
+        float out_from_middle = (gap + carLength) * 0.5f;
+        if (Clear(0f, gap, out _) && Clear(-out_from_middle, carLength, out Vector3 one) && Clear(out_from_middle, carLength, out Vector3 other))
         {
-            offsets.Add(low + carLength * 0.5f);
-            offsets.Add(high - carLength * 0.5f);
-        }
-        else if (high - low >= carLength + gap)
-        {
-            offsets.Add(Random.value < 0.5f ? low + carLength * 0.5f : high - carLength * 0.5f);
+            _roadblock.Add(_spawner.CreateRoadblockCar(one, across));
+            _roadblock.Add(_spawner.CreateRoadblockCar(other, across));
+            return true;
         }
 
-        foreach (float offset in offsets)
+        float side = Random.value < 0.5f ? -1f : 1f;
+        for (int i = 0; i < 2; i++, side = -side)
         {
-            if (_spawner.TryFindParkingSpot(centre + right * offset, across, height, carLength * 0.5f - 0.1f, out Vector3 spot))
+            // The other lane has to be open, to squeeze past
+            if (Clear(-side * gap * 0.5f, gap, out _) && Clear(side * carLength * 0.5f, carLength, out Vector3 spot))
+            {
                 _roadblock.Add(_spawner.CreateRoadblockCar(spot, across));
+                return true;
+            }
         }
 
-        return _roadblock.Count > 0;
+        return false;
     }
 
-    // The point of a road nearest the wanted spot, using the paths the civilian traffic drives
+    // The middle of a road nearest the wanted spot, using the paths the civilian traffic drives
     private bool TryFindRoad(Vector3 wanted, Vector3 forward, out Vector3 point)
     {
         _roads.Clear();
-        foreach (CarnivalCivilianSpawner traffic in FindObjectsOfType<CarnivalCivilianSpawner>())
-            traffic.AddRoadSegments(_roads);
+        foreach (CarnivalCivilianSpawner traffic in CarnivalCivilianSpawner.All)
+        {
+            if (traffic.isActiveAndEnabled)
+                traffic.AddRoadSegments(_roads);
+        }
 
         Vector3 right = Vector3.Cross(Vector3.up, forward);
         point = default;
@@ -342,11 +335,15 @@ public class CarnivalWantedSystem : MonoBehaviour
                 continue;
 
             best = sideways + short_or_far;
-            point = nearest;
+            // The path is the traffic's lane, to the right of the middle of the road
+            point = nearest - Vector3.Cross(Vector3.up, along / length) * _laneFromMiddle;
         }
 
         return best < float.MaxValue;
     }
+
+    // How far the traffic's lanes are from the middle of the road
+    private const float _laneFromMiddle = 2.25f;
 
     private void ClearRoadblock()
     {
@@ -358,6 +355,8 @@ public class CarnivalWantedSystem : MonoBehaviour
 
         _roadblock.Clear();
     }
+
+    public bool Busted { get; private set; }
 
     private void UpdateBusted(CarnivalGameManager game, CarnivalVehicleController player)
     {
@@ -371,14 +370,15 @@ public class CarnivalWantedSystem : MonoBehaviour
         if (_bustTimer < _bustedTime)
             return;
 
-        game.CurrentFuelAmount -= _bustedFuelPenalty;
+        // Caught: the run is over. The game over screen opens on an empty tank, and Busted picks its message
+        Busted = true;
+        game.CurrentFuelAmount = 0f;
         _bustTimer = 0f;
         _heat = 0f;
         Stars = 0;
         _graceUntil = Time.time + _bustedGrace;
         _spawner.SetMaxSpawnCount(0);
         ClearRoadblock();
-        Show($"BUSTED!  -{_bustedFuelPenalty:F0} FUEL", 3f);
     }
 
     // How far the player's car reaches from its middle, which grows with each level
@@ -405,6 +405,54 @@ public class CarnivalWantedSystem : MonoBehaviour
         _messageUntil = Time.time + seconds;
     }
 
+    // Optional art behind the police messages: a UI Image with this name, placed directly under UI.
+    // It is shown only while a message is up, and the text is fitted inside it.
+    private const string MessageBarName = "notification bar";
+    private RectTransform _messageBar;
+    private bool _messageBarSearched;
+    private readonly Vector3[] _barCorners = new Vector3[4];
+
+    private void LateUpdate()
+    {
+        if (!_messageBarSearched)
+        {
+            _messageBarSearched = true;
+            GameObject ui = GameObject.Find("UI");
+            Transform bar = null;
+            if (ui != null)
+            {
+                // Transform.Find also finds it when it is switched off; the second name allows a trailing space
+                bar = ui.transform.Find(MessageBarName);
+                if (bar == null) bar = ui.transform.Find(MessageBarName + " ");
+            }
+            _messageBar = bar as RectTransform;
+        }
+
+        // Done here, not in OnGUI, so that the bar also goes away while paused
+        if (_messageBar != null)
+        {
+            bool show = Time.timeScale > 0f && Time.time < _messageUntil;
+            if (_messageBar.gameObject.activeSelf != show)
+                _messageBar.gameObject.SetActive(show);
+        }
+    }
+
+    private Rect ScreenRect(RectTransform area)
+    {
+        area.GetWorldCorners(_barCorners); // screen pixels for an overlay canvas, y upwards
+        Vector3 bottomLeft = _barCorners[0], topRight = _barCorners[2];
+        return new Rect(bottomLeft.x, Screen.height - topRight.y, topRight.x - bottomLeft.x, topRight.y - bottomLeft.y);
+    }
+
+    // Sizes the text by the bar's height, then shrinks it if a long message would spill over the sides
+    private void FitMessage(Rect bar)
+    {
+        _messageStyle.fontSize = Mathf.Max(1, Mathf.RoundToInt(bar.height * 0.35f));
+        float width = _messageStyle.CalcSize(new GUIContent(_message)).x;
+        if (width > bar.width * 0.85f)
+            _messageStyle.fontSize = Mathf.Max(1, Mathf.FloorToInt(_messageStyle.fontSize * bar.width * 0.85f / width));
+    }
+
     private void OnGUI()
     {
         // Hidden while paused, loading or on the game over screen
@@ -429,6 +477,13 @@ public class CarnivalWantedSystem : MonoBehaviour
         if (Time.time < _messageUntil)
         {
             var rect = new Rect(0f, 56f, Screen.width, 40f);
+            _messageStyle.fontSize = 26;
+            if (_messageBar != null)
+            {
+                rect = ScreenRect(_messageBar);
+                FitMessage(rect);
+            }
+
             GUI.color = new Color(0f, 0f, 0f, 0.8f);
             GUI.Label(new Rect(rect.x + 2f, rect.y + 2f, rect.width, rect.height), _message, _messageStyle);
             GUI.color = Color.white;

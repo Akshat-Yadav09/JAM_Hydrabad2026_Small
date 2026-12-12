@@ -307,13 +307,17 @@ public class CarnivalAudioManager : MonoBehaviour
         barril, big_building, bush, car_crash, cone_hit, fence_break, fire_hydrant, fuel, metal_bin, metal_post_big, metal_post_small, small_building, stone_wall_break, tree, ui_click
     }
 
-    public void PlaySingleSfx(Vector3 position, TypeOfSfx sfxType){
+    public void PlaySingleSfx(Vector3 position, TypeOfSfx sfxType, float pitch = 1f){
         GameObject newSingleSfxPlayer = Instantiate(singleSfxPlayerPrefab, position,Quaternion.identity, singleSfxContainer.transform);
 
         AudioClip clip= singleSfxs.FirstOrDefault(x => x.name == sfxType.ToString()).clip;
 
         if (clip != null)
-            newSingleSfxPlayer.GetComponent<AudioSource>().clip = clip;
+        {
+            AudioSource source = newSingleSfxPlayer.GetComponent<AudioSource>();
+            source.clip = clip;
+            source.pitch = pitch;
+        }
         else
         { 
             Debug.LogError("Trying to PlaySingleSfx on a unknown gameobject name: " + sfxType.ToString());
