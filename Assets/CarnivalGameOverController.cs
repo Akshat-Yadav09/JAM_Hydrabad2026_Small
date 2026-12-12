@@ -24,30 +24,45 @@ public class CarnivalGameOverController : MonoBehaviour
 
     private bool _messageChosen;
 
-    // Under GameOverMenu: "GameOver" is the busted art and "Image" the empty fuel can. Add an object named
-    // "OutOfFuel" (an image or a text) to replace the text made here for an empty tank.
+    // Under GameOverMenu: "Image" is the empty fuel can and "GameOver" the old busted picture. Both are hidden:
+    // the title is written where the can was and the run's results where the picture was, in the ZeroCool font.
     private void ChooseMessage()
     {
         if (_messageChosen || gameoverScreen == null) return;
         _messageChosen = true;
 
-        bool busted = CarnivalWantedSystem.Instance != null && CarnivalWantedSystem.Instance.Busted;
         Transform menu = gameoverScreen.transform;
-        Transform bustedArt = menu.Find("GameOver");
-        Transform fuelCan = menu.Find("Image");
-        Transform outOfFuel = menu.Find("OutOfFuel");
-        if (outOfFuel == null && !busted && bustedArt != null)
-            outOfFuel = MakeOutOfFuelText((RectTransform)bustedArt);
+        var fuelCan = menu.Find("Image") as RectTransform;
+        var bustedArt = menu.Find("GameOver") as RectTransform;
+        if (fuelCan == null || bustedArt == null) return;
 
-        if (bustedArt != null) bustedArt.gameObject.SetActive(busted);
-        if (fuelCan != null) fuelCan.gameObject.SetActive(!busted);
-        if (outOfFuel != null) outOfFuel.gameObject.SetActive(!busted);
+        bool busted = CarnivalWantedSystem.Instance != null && CarnivalWantedSystem.Instance.Busted;
+        var title = MakeText(fuelCan, busted ? "BUSTED!" : "OUT OF FUEL!");
+        // The can is narrow, so the title gets at least the width of the old picture
+        title.rectTransform.sizeDelta = new Vector2(Mathf.Max(fuelCan.sizeDelta.x, bustedArt.sizeDelta.x), fuelCan.sizeDelta.y);
+        // The same yellow-to-red fade as the ending screen's title
+        title.color = Color.white;
+        title.enableVertexGradient = true;
+        title.colorGradient = new VertexGradient(new Color(1f, 0.92f, 0.42f), new Color(1f, 0.8f, 0.18f),
+            new Color(0.95f, 0.24f, 0.36f), new Color(0.88f, 0.14f, 0.3f));
+
+        CarnivalScoreManager score = CarnivalScoreManager.Instance;
+        // Counts neither loading nor pauses, as the game's clock stands still for both
+        int seconds = Mathf.FloorToInt(Time.timeSinceLevelLoad);
+        var results = MakeText(bustedArt,
+            $"SCORE  {(score != null ? score.CurrentScore : 0):N0}\n" +
+            $"HIGH SCORE  {(score != null ? score.HighScore : 0):N0}\n" +
+            $"TIME  {seconds / 60}:{seconds % 60:00}");
+        results.color = new Color(1f, 0.93f, 0.7f);
+
+        fuelCan.gameObject.SetActive(false);
+        bustedArt.gameObject.SetActive(false);
     }
 
-    // Takes the busted art's place on screen
-    private static Transform MakeOutOfFuelText(RectTransform place)
+    // A line of game over text that takes the given object's place on screen
+    private static TextMeshProUGUI MakeText(RectTransform place, string words)
     {
-        var text = new GameObject("OutOfFuel", typeof(RectTransform)).AddComponent<TextMeshProUGUI>();
+        var text = new GameObject("GameOverText", typeof(RectTransform)).AddComponent<TextMeshProUGUI>();
         var rect = text.rectTransform;
         rect.SetParent(place.parent, false);
         rect.SetSiblingIndex(place.GetSiblingIndex());
@@ -58,17 +73,17 @@ public class CarnivalGameOverController : MonoBehaviour
         rect.sizeDelta = place.sizeDelta;
         rect.localScale = place.localScale;
 
-        text.text = "OUT OF FUEL!\n<size=60%>TRY AGAIN!</size>";
+        var font = Resources.Load<TMP_FontAsset>("ZeroCool SDF");
+        if (font != null) text.font = font;
+        text.text = words;
         text.alignment = TextAlignmentOptions.Center;
-        text.fontStyle = FontStyles.Bold;
-        text.color = new Color(1f, 0.91f, 0.62f);
         text.enableAutoSizing = true;
         text.fontSizeMin = 10f;
         text.fontSizeMax = 200f;
         text.outlineColor = new Color32(45, 15, 65, 255);
         text.outlineWidth = 0.25f;
         text.raycastTarget = false;
-        return rect;
+        return text;
     }
 
     private void Update()

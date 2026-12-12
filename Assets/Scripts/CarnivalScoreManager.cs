@@ -4,7 +4,7 @@ using UnityEngine.SceneManagement;
 
 /// <summary>
 /// Tracks Carnival destruction score, damage combos, objects smashed, and high score.
-/// Automatically persists across scenes and notifies the Local Wi-Fi Multiplayer manager.
+/// Automatically persists across scenes.
 /// </summary>
 public class CarnivalScoreManager : MonoBehaviour
 {
@@ -59,8 +59,8 @@ public class CarnivalScoreManager : MonoBehaviour
 
     private void OnSceneLoaded(Scene scene, LoadSceneMode mode)
     {
-        // Reset score when entering Gameplay fresh (unless a Wi-Fi match already reset it)
-        if (scene.buildIndex == 1 && (CarnivalWifiMultiplayer.Instance == null || !CarnivalWifiMultiplayer.Instance.IsConnected))
+        // Reset score when entering Gameplay fresh
+        if (scene.buildIndex == 1)
         {
             ResetScore();
         }
@@ -96,10 +96,6 @@ public class CarnivalScoreManager : MonoBehaviour
     public void RegisterDamage(CarnivalDestroyableSystem.DestructionType type, int objectLevel, int fragmentsDamaged, bool fullDestruction)
     {
         CarnivalWantedSystem.Instance?.ReportCrime(type, fullDestruction);
-
-        // If a Wi-Fi match has finished, freeze score until next match
-        if (CarnivalWifiMultiplayer.Instance != null && CarnivalWifiMultiplayer.Instance.IsMatchFinished)
-            return;
 
         int level = Mathf.Max(1, objectLevel);
         int basePoints;
@@ -151,9 +147,6 @@ public class CarnivalScoreManager : MonoBehaviour
 
     public void RegisterLevelUpBonus(int newLevel)
     {
-        if (CarnivalWifiMultiplayer.Instance != null && CarnivalWifiMultiplayer.Instance.IsMatchFinished)
-            return;
-
         int bonus = 1000 * Mathf.Max(1, newLevel);
         CurrentScore += bonus;
         if (CurrentScore > HighScore)

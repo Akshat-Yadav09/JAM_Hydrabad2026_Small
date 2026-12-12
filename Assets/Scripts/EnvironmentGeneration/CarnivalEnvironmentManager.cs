@@ -22,7 +22,7 @@ public class CarnivalEnvironmentManager : MonoBehaviour
     [SerializeField] UnityEngine.UI.Image loadingIcon;
     [SerializeField] GameObject _loadingObject;
     [Tooltip("Fuel pickups used on each map tile, out of those placed in the tile prefab.")]
-    [SerializeField] int _fuelPerTile = 6;
+    [SerializeField] int _fuelCansPerTile = 12;
     [Tooltip("Pickups on a tile are kept at least this far apart where possible.")]
     [SerializeField] float _fuelSpacing = 60f;
     [Tooltip("City blocks built before the game starts. The rest of the pool is built while you play.")]
@@ -176,14 +176,15 @@ public class CarnivalEnvironmentManager : MonoBehaviour
         if (_objectPool.Count == 0 && _isBuilding)
             return;
 
-        PoolValue til = SetNewTilePositionAndRotation(new Vector3(key.x, 0, key.y), new Vector3(0, GetSharedTileRotation(key), 0));
+        PoolValue til = SetNewTilePositionAndRotation(new Vector3(key.x, 0, key.y), new Vector3(0, GetTileRotation(key), 0));
         _placedEnvironmentsMap.Add(key, til);
         _activationCommands.Enqueue(new(til, true));
     }
 
-    private float GetSharedTileRotation(Vector2 coord)
+    // The same spot on the map always gets the same turn, so the city looks alike when a block is recycled
+    private float GetTileRotation(Vector2 coord)
     {
-        int seed = CarnivalWifiMultiplayer.Instance != null ? CarnivalWifiMultiplayer.Instance.SharedMapSeed : 2026;
+        const int seed = 2026;
         unchecked
         {
             int h = seed * 397 ^ Mathf.RoundToInt(coord.x) * 73856093 ^ Mathf.RoundToInt(coord.y) * 19349663;
@@ -239,7 +240,7 @@ public class CarnivalEnvironmentManager : MonoBehaviour
         // First only ones well away from those already chosen, then any if that was not enough
         foreach (float spacing in new[] { _fuelSpacing, 0f })
         {
-            for (int i = 0; i < spare.Count && chosen.Count < _fuelPerTile; i++)
+            for (int i = 0; i < spare.Count && chosen.Count < _fuelCansPerTile; i++)
             {
                 Vector3 position = spare[i].transform.position;
                 if (chosen.Any(x => Vector3.Distance(x.transform.position, position) < spacing))

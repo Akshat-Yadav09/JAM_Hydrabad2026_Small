@@ -6,9 +6,9 @@ Guidance for working in this repository. This is the **base** of a game we are g
 
 Carnival is a 3D arcade driving/destruction game. The player smashes props to fill a debris meter, grows
 through 5 car levels, keeps fuel topped up with pickups and avoids police cars. Running out of fuel is game
-over; filling the level 5 meter loads the ending. A LAN score-attack multiplayer mode sits on top.
+over; filling the level 5 meter loads the ending.
 
-Controls are in [README.md](README.md). Not listed there: **M** opens the Wi-Fi lobby, and **L** forces a
+Controls are in [README.md](README.md). Not listed there: **L** forces a
 level-up (Editor only).
 
 ## Project facts
@@ -96,7 +96,7 @@ vehicle selector; add the component to the prefab to tune it)
   prefab after copying; only the traffic spawners do (`ReconnectTraffic`).
 - **Do not use `FindObjectsOfType` during play**: with the city loaded one call takes over 0.1 s. Police and
   traffic spawners keep a static `All` list instead.
-- Fuel: each tile prefab places 21 pickups but only `_fuelPerTile` (6) are used, re-dealt when the tile is
+- Fuel: each tile prefab places 21 pickups but only `_fuelCansPerTile` (12) are used, re-dealt when the tile is
   recycled (`ScatterFuel`). The minimap draws `CarnivalFuelPickup.Available`.
 - `CarnivalCivilianSpawner` (spline-following traffic), `CarnivalPatrolSpawner` / `PatrolLogic` /
   `PatrolDamage` (police). Wrecked traffic is replaced by a new car of the same type.
@@ -106,17 +106,12 @@ vehicle selector; add the component to the prefab to tune it)
 **UI and audio**
 - uGUI HUD/pause/game-over in `Prefabs/UI.prefab` (`CarnivalStatusUI`, `CarnivalPauseController`,
   `CarnivalGameOverController`).
-- Score HUD, lobby, minimap and rival name tags are **IMGUI `OnGUI`**, built in code.
+- Score HUD and minimap are **IMGUI `OnGUI`**, built in code.
 - `Sound/CarnivalAudioManager.cs`: layered music per level and one-shot SFX (`Prefabs/music_sfx_manager.prefab`).
 
 **Self-bootstrapping objects** (`RuntimeInitializeOnLoadMethod`, in no scene or prefab):
-`CarnivalScoreManager`, `CarnivalWifiMultiplayer`, `CarnivalRemotePlayerManager`,
-`CarnivalScoreAndMultiplayerUI`, `CarnivalMinimap`, `CarnivalThemeStyler`. A search of scenes will not find
+`CarnivalScoreManager`, `CarnivalScoreUI`, `CarnivalMinimap`, `CarnivalThemeStyler`. A search of scenes will not find
 them; they persist across scene loads.
-
-**Multiplayer**: hand-rolled UDP on ports 47777 (discovery) and 47778 (game), pipe-delimited strings.
-Host is authoritative for timer and leaderboard but trusts client scores. Only score, position, level and a
-map seed are shared; the seed only sets tile rotation. Destruction, traffic and police are local.
 
 ## Things that will surprise you
 
@@ -133,7 +128,6 @@ map seed are shared; the seed only sets tile rotation. Destruction, traffic and 
   and material **names** (`road`, `wheel`, `glass`, `building`, ...), and sets the 60 FPS cap.
 - Player hit detection uses the `Player` tag on trigger colliders; police use tag and layer `Police`.
   Relevant layers: `Wheels`, `Ground`, `Debree`, `DestroyLayer`.
-- `CarnivalRemotePlayerManager` clones the **first child** of the vehicle selector as the rival car.
 - Runtime textures load from `Resources/CarnivalAssets/` by file name.
 
 ## Legacy and third-party

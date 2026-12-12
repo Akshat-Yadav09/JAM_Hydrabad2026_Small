@@ -19,18 +19,19 @@ public class CarnivalPatrolDamage : MonoBehaviour
         _cooldownTimer = Mathf.Clamp(_cooldownTimer - Time.deltaTime, 0, cooldown);
     }
 
-    // While you are moving, police let go after touching you. Once you have stopped they hold you there.
+    // Rammers pull back after every hit and come again. Arresters only let go while you are still moving.
     private void OnCollisionStay(Collision collision)
     {
         if (!collision.gameObject.CompareTag("Player"))
             return;
 
-        if (collision.gameObject.TryGetComponent(out CarnivalVehicleController player) &&
-            player.GetRigidBody().velocity.magnitude > player.TopSpeed * 0.25f &&
-            TryGetComponent(out CarnivalPatrolLogic police))
-        {
-            police.BackOff(1.2f);
-        }
+        if (!collision.gameObject.TryGetComponent(out CarnivalVehicleController player) ||
+            !TryGetComponent(out CarnivalPatrolLogic police))
+            return;
+
+        police.TouchingPlayer();
+        if (!police.IsArrester || player.GetRigidBody().velocity.magnitude > player.TopSpeed * 0.25f)
+            police.BackOff(1.5f);
     }
 
     private void OnCollisionEnter(Collision collision)

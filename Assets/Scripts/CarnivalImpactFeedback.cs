@@ -204,7 +204,7 @@ public class CarnivalImpactFeedback : MonoBehaviour
 
     private void PopPoints(Vector3 at, bool big)
     {
-        // Only if this smash scored: a finished multiplayer match freezes the score
+        // Only if this smash scored
         CarnivalScoreManager score = CarnivalScoreManager.Instance;
         if (score == null || score.LastEventTimestamp != Time.unscaledTime || score.LastEventPoints <= 0)
             return;

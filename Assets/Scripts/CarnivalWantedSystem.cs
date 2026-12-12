@@ -32,15 +32,16 @@ public class CarnivalWantedSystem : MonoBehaviour
     [SerializeField] private float _coolingPerSecond = 8f;
 
     [Header("Police")]
-    [SerializeField] private int[] _copsForStar = { 1, 2, 3, 5, 6 };
+    [SerializeField] private int[] _copsForStar = { 2, 3, 5, 7, 9 };
     [Tooltip("Police top speed and pull, as a share of the player's car.")]
-    [SerializeField] private float[] _copSpeedForStar = { 0.75f, 0.85f, 0.95f, 1.05f, 1.15f };
+    [SerializeField] private float[] _copSpeedForStar = { 0.8f, 0.9f, 1f, 1.12f, 1.25f };
     [Tooltip("Shortest time between two police hits that cost fuel.")]
     [SerializeField] private float _hitCooldown = 1.5f;
 
     [Header("Roadblocks")]
     [SerializeField] private int _roadblockStars = 3;
-    [SerializeField] private float _roadblockInterval = 14f;
+    [Tooltip("Seconds between roadblocks at three, four and five stars.")]
+    [SerializeField] private float[] _roadblockIntervals = { 14f, 10f, 7f };
     [Tooltip("Seconds of driving at current speed between the warning and the roadblock.")]
     [SerializeField] private float _roadblockWarning = 3.5f;
 
@@ -239,13 +240,13 @@ public class CarnivalWantedSystem : MonoBehaviour
         _nextRoadblock = Time.time + 0.5f;
         if (TryPlaceRoadblock(player))
         {
-            _nextRoadblock = Time.time + _roadblockInterval;
+            _nextRoadblock = Time.time + _roadblockIntervals[Mathf.Clamp(Stars - _roadblockStars, 0, _roadblockIntervals.Length - 1)];
             _roadblockExpires = Time.time + 25f;
             Show("ROADBLOCK AHEAD!", 2.5f);
         }
     }
 
-    // Parks police cars across the road, always leaving room to squeeze past
+    // Parks police cars across the road
     private bool TryPlaceRoadblock(CarnivalVehicleController player)
     {
         Vector3 velocity = player.GetRigidBody().velocity;
@@ -271,37 +272,33 @@ public class CarnivalWantedSystem : MonoBehaviour
         return false;
     }
 
-    // Two cars with a gap down the middle of the road, or where there is no room for that, one car in one lane
+    // Two cars end to end close the whole road. From four stars more are parked outside them, over the pavements
     private bool TryBlockRoad(Vector3 centre, Vector3 forward, float height)
     {
         const float carLength = 6f; // police cars are just under this
 
         Vector3 right = Vector3.Cross(Vector3.up, forward);
         Quaternion across = Quaternion.LookRotation(right);
-        bool Clear(float offset, float length, out Vector3 spot) =>
-            _spawner.TryFindParkingSpot(centre + right * offset, across, height, length * 0.5f - 0.1f, out spot);
+        bool Clear(float offset, out Vector3 spot) =>
+            _spawner.TryFindParkingSpot(centre + right * offset, across, height, carLength * 0.5f - 0.1f, out spot);
 
-        float gap = Mathf.Max(4f, _playerRadius * 2f);
-        float out_from_middle = (gap + carLength) * 0.5f;
-        if (Clear(0f, gap, out _) && Clear(-out_from_middle, carLength, out Vector3 one) && Clear(out_from_middle, carLength, out Vector3 other))
-        {
-            _roadblock.Add(_spawner.CreateRoadblockCar(one, across));
-            _roadblock.Add(_spawner.CreateRoadblockCar(other, across));
-            return true;
-        }
+        // Never half a roadblock: with no room for both, it is tried further along
+        if (!Clear(-carLength * 0.5f, out Vector3 one) || !Clear(carLength * 0.5f, out Vector3 other))
+            return false;
 
-        float side = Random.value < 0.5f ? -1f : 1f;
-        for (int i = 0; i < 2; i++, side = -side)
+        _roadblock.Add(_spawner.CreateRoadblockCar(one, across));
+        _roadblock.Add(_spawner.CreateRoadblockCar(other, across));
+
+        if (Stars > _roadblockStars)
         {
-            // The other lane has to be open, to squeeze past
-            if (Clear(-side * gap * 0.5f, gap, out _) && Clear(side * carLength * 0.5f, carLength, out Vector3 spot))
+            foreach (float offset in new[] { -carLength * 1.5f, carLength * 1.5f })
             {
-                _roadblock.Add(_spawner.CreateRoadblockCar(spot, across));
-                return true;
+                if (Clear(offset, out Vector3 outer))
+                    _roadblock.Add(_spawner.CreateRoadblockCar(outer, across));
             }
         }
 
-        return false;
+        return true;
     }
 
     // The middle of a road nearest the wanted spot, using the paths the civilian traffic drives

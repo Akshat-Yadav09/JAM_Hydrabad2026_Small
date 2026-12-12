@@ -42,8 +42,31 @@ public class CarnivalPatrolLogic : MonoBehaviour
         All.Remove(this);
     }
 
+    // Every other police car is an arrester: it stays on a slowed player to make the bust. The rest ram,
+    // pull back and charge again.
+    public bool IsArrester { get; private set; }
+    private static int _rolesGiven;
+    private float _touchingPlayerUntil;
+    private const float _holdDistance = 7f;
+
+    /// <summary>Called while this car is against the player's.</summary>
+    public void TouchingPlayer() => _touchingPlayerUntil = Time.time + 0.3f;
+
+    // An arrester that has reached a slow player parks against them
+    private bool HoldingPlayer()
+    {
+        if (!IsArrester || !target.TryGetComponent(out CarnivalVehicleController player))
+            return false;
+
+        if (player.GetRigidBody().velocity.magnitude > player.TopSpeed * 0.25f)
+            return false;
+
+        return Time.time < _touchingPlayerUntil || Vector3.Distance(transform.position, target.position) < _holdDistance;
+    }
+
     private void Awake()
     {
+        IsArrester = _rolesGiven++ % 2 == 0;
         All.Add(this);
         vehicle = GetComponent<CarnivalVehicleController>();
         CarnivalThemeStyler.StylePatrolOnce(gameObject);
@@ -56,6 +79,18 @@ public class CarnivalPatrolLogic : MonoBehaviour
 
         if (vehicle == null)
             return;
+
+        if (HoldingPlayer())
+        {
+            path.Clear();
+            resetPathTimer = 0f;
+            timesStuck = 0;
+            _backOffUntil = 0f;
+            vehicle.SetTurnInput(0f);
+            vehicle.SetForwardInput(0f);
+            vehicle.SetIsBraking(true);
+            return;
+        }
 
         float velocity_ratio = vehicle.GetVelocityRatio();
         if (velocity_ratio > 0.5f)

@@ -4,7 +4,7 @@ using UnityEngine.SceneManagement;
 
 /// <summary>
 /// Round minimap in the top-right corner of the gameplay HUD. The map turns with the car, so up is always
-/// ahead. Shows the city from above, the player, police, fuel and Wi-Fi rivals, the distance to the nearest
+/// ahead. Shows the city from above, the player, police and fuel, the distance to the nearest
 /// fuel, and a warning when the tank is low.
 /// </summary>
 public class CarnivalMinimap : MonoBehaviour
@@ -23,7 +23,6 @@ public class CarnivalMinimap : MonoBehaviour
     private static readonly Color Alarm = new Color(1f, 0.24f, 0.30f);
     private static readonly Color PoliceBlue = new Color(0.25f, 0.55f, 1f);
     private static readonly Color FuelGreen = new Color(0.16f, 0.82f, 0.36f);
-    private static readonly Color RivalCyan = new Color(0f, 0.92f, 0.88f);
 
     private static CarnivalMinimap _instance;
 
@@ -36,7 +35,6 @@ public class CarnivalMinimap : MonoBehaviour
     private Texture2D _playerIcon;
     private Texture2D _policeRedIcon;
     private Texture2D _policeBlueIcon;
-    private Texture2D _rivalIcon;
     private Texture2D _fuelIcon;
     private Texture2D _fuelPointer;
     private Texture2D _policePointer;
@@ -166,7 +164,6 @@ public class CarnivalMinimap : MonoBehaviour
         _playerIcon = CarnivalMinimapIcons.Arrow(Gold, CarnivalMinimapIcons.Ink);
         _policeRedIcon = CarnivalMinimapIcons.Arrow(Alarm, Color.white);
         _policeBlueIcon = CarnivalMinimapIcons.Arrow(PoliceBlue, Color.white);
-        _rivalIcon = CarnivalMinimapIcons.Arrow(RivalCyan, CarnivalMinimapIcons.Ink);
         _fuelIcon = CarnivalMinimapIcons.FuelCan(FuelGreen);
         _fuelPointer = CarnivalMinimapIcons.Pointer(FuelGreen);
         _policePointer = CarnivalMinimapIcons.Pointer(Alarm);
@@ -205,7 +202,6 @@ public class CarnivalMinimap : MonoBehaviour
 
         float nearest_fuel = DrawFuel(centre, radius, scale);
         DrawPolice(centre, radius, scale);
-        DrawRivals(centre, radius, scale);
         DrawPlayer(centre, radius, scale);
         DrawNorth(centre, radius, scale);
         DrawFuelReadout(centre, radius, scale, nearest_fuel, low, blink);
@@ -281,21 +277,6 @@ public class CarnivalMinimap : MonoBehaviour
                 Vector2 direction = new Vector2(spot.x, -spot.y).normalized;
                 DrawIcon(_policePointer, centre + direction * (radius * 0.9f), 21f * scale, Bearing(spot));
             }
-        }
-    }
-
-    // Wi-Fi rivals are held on the rim, so their direction is always known
-    private void DrawRivals(Vector2 centre, float radius, float scale)
-    {
-        var net = CarnivalWifiMultiplayer.Instance;
-        if (net == null || !net.IsConnected) return;
-
-        foreach (var rival in net.RemotePlayers.Values)
-        {
-            if (!rival.HasPosition) continue;
-
-            Vector2 spot = Vector2.ClampMagnitude(ToMap(rival.Position), RimAt);
-            DrawIcon(_rivalIcon, centre + new Vector2(spot.x, -spot.y) * radius, 28f * scale, 0f);
         }
     }
 
