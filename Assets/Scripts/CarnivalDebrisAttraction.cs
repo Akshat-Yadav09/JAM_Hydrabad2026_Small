@@ -27,12 +27,15 @@ public class CarnivalDebrisAttraction : MonoBehaviour
     {
         float valueToGrowBy = 0;
 
-        for (LinkedListNode<CarnivalDebris> currDebree = _listOfDebriesAttracting.First; currDebree != null; currDebree = currDebree.Next)
+        LinkedListNode<CarnivalDebris> currDebree = _listOfDebriesAttracting.First;
+        while (currDebree != null)
         {
+            LinkedListNode<CarnivalDebris> nextDebree = currDebree.Next;
+
             if (currDebree.Value==null)
             {
                 _listOfDebriesAttracting.Remove(currDebree);
-                currDebree = currDebree.Next;
+                currDebree = nextDebree;
                 continue;
             }
 
@@ -43,15 +46,15 @@ public class CarnivalDebrisAttraction : MonoBehaviour
 
             if (currScale.magnitude <= 0.1f)
             {
+                // The handlers take this debris out of the list, so carry on next physics step
                 currDebree.Value.DebreeDeleteMessage?.Invoke(currDebree.Value);
+                break;
             }
-            else
-            {
-                currDebree.Value.transform.localScale = currScale;
-                valueToGrowBy += 0.01f;
-            }
-        }
 
+            currDebree.Value.transform.localScale = currScale;
+            valueToGrowBy += 0.01f;
+            currDebree = nextDebree;
+        }
         
     }
    

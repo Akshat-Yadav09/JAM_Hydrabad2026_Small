@@ -44,10 +44,28 @@ All paths are under `Assets/`.
 **Core loop**
 - `Scripts/CarnivalGameManager.cs`: singleton holding level (1-5), fuel, debris meter and HUD values.
 - `Scripts/CarnivalVehicleSelector.cs`: holds 5 vehicle objects; on level-up swaps the active one, carries
-  over velocity, retargets input/camera/police and sets the police count.
+  over velocity and retargets input/camera/police.
 - `Scripts/CarnivalVehicleController.cs`: raycast-suspension physics, shared by player and police.
   Tuning is per prefab (`Prefabs/Carnival_0..4.prefab`, `Prefabs/PoliceCars/PoliceLogic.prefab`).
-- `Scripts/CarnivalPlayerInput.cs`, `CarnivalCameraController.cs` (settings in `Data/CameraSettings/`).
+- `Scripts/CarnivalPlayerInput.cs`, `CarnivalCameraController.cs` (settings in `Data/CameraSettings/`). Field of view widens with forward
+  speed, per level (`speedFovBoost`, `fovFullSpeedRatio`, `fovWidenTime`, `fovNarrowTime`; a fraction of each car's own top speed).
+  Camera following is exact for any frame time (`FollowPosition`/`FollowRotation`); do not go back to
+  `Lerp(..., smoothing * deltaTime)`, which made the car jitter when frame times were uneven.
+
+**Pressure on the player** (both made in code for each gameplay scene, via `sceneLoaded`)
+- `CarnivalDebrisKnockOff`: police hits (15%) and hard crashes into things the car cannot damage (10%) lower
+  the debris meter. A full meter is safe. Uses a `CarnivalCrashSensor` added to the active car.
+- `CarnivalCrowdBoredom`: 8 s without scoring (after the first smash) adds `ExtraFuelDrain` on the game manager
+  until something is smashed: the drain doubles, or gains 1/s at level 1.
+
+**Wanted level** (`Scripts/CarnivalWantedSystem.cs`, added to the player controller at runtime by the
+vehicle selector; add the component to the prefab to tune it)
+- Smashing adds heat (reported from `CarnivalScoreManager.RegisterDamage`), giving 0-5 stars. Stars alone set
+  the number and speed of police. Heat drops only after police lose sight of the player; being rammed adds none.
+- From 3 stars, roadblocks are parked across a road ahead. **Roads have no colliders**, so they are found from
+  the civilian traffic splines (`CarnivalCivilianSpawner.AddRoadSegments`).
+- Slow next to a police car for 3 s is a bust: fuel penalty, stars cleared.
+- To teleport an interpolated rigidbody, set `body.position` as well as the transform, or the move can be undone.
 
 **Destruction** (`Scripts/DestroyMechanic/`)
 - `CarnivalDestroyableSystem`: trigger-based. Has a required level (1-5), a type (Building, Prop,
@@ -56,14 +74,21 @@ All paths are under `Assets/`.
   Two or more levels above the requirement, the object simply vanishes and still scores, with no fragments.
 - `CarnivalDebris`: fragment physics, then attaches to the car. `CarnivalDebrisAttraction` shrinks and
   absorbs it. Meter gain is 0.25 per fragment.
+- Destructibles and debris are **switched off, never `Destroy`ed**, so a recycled map tile can restore them
+  (`ResetDestroyable`, `ResetFragment`; `CarnivalFuelPickup.Respawn`). New per-object damage state must be
+  cleared there too.
 - Required levels: 1 small street props; 2 fences, roadblocks, civilian cars, convenience store; 3 trees,
   billboards, store front; 4 skyscraper (`Shyscraper.prefab`); 5 `Skyscraper_02`.
 
 **World**
 - `Scripts/EnvironmentGeneration/CarnivalEnvironmentManager.cs`: endless grid of 220-unit tiles. Prepools
   `MAIN LEVEL 1.prefab` (capped at 25 in code), then falls back to `Modules/MODULE_01.prefab`.
+- Fuel: each tile prefab places 21 pickups but only `_fuelPerTile` (6) are used, re-dealt when the tile is
+  recycled (`ScatterFuel`). The minimap draws `CarnivalFuelPickup.Available`.
 - `CarnivalCivilianSpawner` (spline-following traffic), `CarnivalPatrolSpawner` / `PatrolLogic` /
-  `PatrolDamage` (police).
+  `PatrolDamage` (police). Wrecked traffic is replaced by a new car of the same type.
+- **Police cars cannot be wrecked**: the only destructible on `PoliceLogic.prefab` (child
+  `BlackCivilianCar`) is inactive. Enabling it would need spawner work, which does not remove wrecks.
 
 **UI and audio**
 - uGUI HUD/pause/game-over in `Prefabs/UI.prefab` (`CarnivalStatusUI`, `CarnivalPauseController`,
@@ -83,13 +108,13 @@ map seed are shared; the seed only sets tile rotation. Destruction, traffic and 
 ## Things that will surprise you
 
 - **Level-up is driven by the music.** A full meter calls `CarnivalAudioManager.RequestCarUpgrade()`, and the
-  audio manager calls `GameManager.LeveledUp()` at the next musical transition. Changing music can break
-  progression.
+  audio manager calls `GameManager.LeveledUp()` at the next musical transition (timed on the audio clock; if
+  that falls during a pause, on resume). Changing music can break progression.
 - **Thresholds and fuel drain are in code, not the Inspector.** Meter thresholds are
   `{50, 500, 2000, 5000, 10000}` in `CarnivalGameManager`; the `_levelDebreeTresholds` (100-500) still stored
   in `GameManager.prefab` is stale and ignored. Fuel drain per second is 0.2 / 1 / 2 / 3 / 4 by level.
   Start 50, max 100, pickups give 20 (22 where the tile overrides it).
-- **Prefab values beat script defaults**, e.g. `policePerLevel` is 3 (script says 1).
+- **Prefab values beat script defaults**, e.g. the police `spawnRadius` is 100 (script says 50).
 - **`CarnivalThemeStyler` replaces materials, lighting, ambient and fog at runtime.** Art changes to vehicles,
   buildings, props or roads may be invisible in Play mode until you change the styler. It matches by object
   and material **names** (`road`, `wheel`, `glass`, `building`, ...), and sets the 60 FPS cap.
@@ -111,27 +136,11 @@ map seed are shared; the seed only sets tile rotation. Destruction, traffic and 
 
 ## Known issues
 
-Found by reading code and assets; **none reproduced in the Editor yet**. Verify before fixing.
+Found by reading code; **not reproduced**, so verify before fixing.
 
-Likely bugs
-1. Civilian respawn always spawns the first `Spawnables` entry (compares `GameObject.GetType()`), and dead
-   entries and used knots are never released.
-2. Wrecked police cars are never removed from `CarnivalPatrolSpawner`'s list, so they still count toward the
-   cap and keep running their AI.
-3. Fully destroying an object calls `AddExplosionForce` twice per fragment, so fragments are listed twice and
-   the debris cap acts like about half its setting.
-4. `CarnivalDebris.RemoveOverLimitDebree` can remove the wrong list node when it meets a destroyed entry.
-5. `CarnivalBillboardPicker` never picks the last billboard (`Random.Range(0, Count - 1)`).
-6. `CarnivalStartup.SwitchSceneFromMainMenu` does nothing in a Linux player build.
-7. `CarnivalPauseController.Start` uses `CarnivalAudioManager.Instance`, which is only set in another
-   `Start`; execution order is not defined.
-8. Recycled map tiles stay smashed, because destroyed props are never restored.
-9. Level-up is scheduled with `Invoke` (scaled time) against audio DSP time, so pausing can desync them.
-
-Cleanup
-- `CarnivalPlayerInput` checks every `KeyCode` each frame and logs presses; `CarnivalStatusUI` logs on each
-  animation frame.
-- `CarnivalEnvironmentManager` swallows exceptions with a generic log message.
+- `CarnivalStartup.SwitchSceneFromMainMenu` does nothing in a Linux player build.
+- `CarnivalStatusUI` logs on each animation frame.
+- `CarnivalEnvironmentManager.UpdateLoop` swallows exceptions with a generic log message.
 - Profanity in two log messages (audio manager, environment manager).
 
 ## Conventions
@@ -141,4 +150,5 @@ Cleanup
   serialized field needs `[FormerlySerializedAs]` or prefab values are lost.
 - Keep each asset's `.meta` file with it. Prefer changing scenes and prefabs through the Editor over editing
   their YAML by hand.
-- The project compiles in 2022.3.42f1 (checked 2026-12-12). Play mode behaviour has not been tested.
+- The project compiles in 2022.3.42f1 (checked 2026-12-12). Destruction, traffic respawn and tile
+  recycling were checked in Play mode by script; nothing has been judged by eye.

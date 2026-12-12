@@ -3,7 +3,6 @@ using System.Collections;
 using System.Collections.Generic;
 using System.Linq;
 using System.Threading;
-using Interfaces;
 using Unity.Mathematics;
 using Unity.VisualScripting;
 using UnityEngine;
@@ -29,6 +28,7 @@ public class GoWithIndex {
     public Spawnable typeInfo;
     public float localTimer;
     public float timeToCompleteTheLoop;
+    public CarnivalDestroyableSystem destroyable;
     
     public GoWithIndex(GameObject gameobj, int knotI, Spawnable typeInfoS)
     {
@@ -53,7 +53,8 @@ public class CarnivalCivilianSpawner : MonoBehaviour
     
     [SerializeField] List<GoWithIndex> currentGameObjects;
 
-    HashSet<int> _spawnKnotsUsed=new HashSet<int>();
+    // Long enough for the debris to be absorbed before the wreck is removed
+    const float WreckLifetimeSeconds = 3f;
     
     
     // Start is called before the first frame update
@@ -69,87 +70,45 @@ public class CarnivalCivilianSpawner : MonoBehaviour
         currentGameObjects = new List<GoWithIndex>();
 
         SpawnAllEntries();
-        
-        FindDestroyablesAndSubscribe();
     }
 
-    // I know, much copying and pasting, but idc tbh.
-    private void FindDestroyablesAndSubscribe() =>  FetchDestroyablesFromCurrentObjects(false);
-    
-
-    private void FetchDestroyablesFromCurrentObjects(bool destroy)
+    private void OnDestroy()
     {
-        if(currentGameObjects == null || currentGameObjects.Count == 0)
+        if (currentGameObjects == null)
             return;
-        
-        foreach (var currentGo in currentGameObjects)
-        {
-            if(currentGo == null)
-                continue;
-            
-            if (!currentGo.currentGameObject.IsDestroyed())
-            {
-                if (destroy)
-                {
-                    var destroyable= FetchDestroyablesFromGameObject(currentGo.currentGameObject);
-                    if(destroyable != null)
-                        destroyable.DestructionEvent -= InterfOnDestructionEvent;   
-                    
-                }
-                else
-                {
-                    var destroyable= FetchDestroyablesFromGameObject(currentGo.currentGameObject);
-                    if(destroyable != null)
-                        destroyable.DestructionEvent += InterfOnDestructionEvent;   
 
-                }   
-            }
-              
+        foreach (var entry in currentGameObjects)
+        {
+            if (entry.destroyable != null)
+                entry.destroyable.DestructionEvent -= InterfOnDestructionEvent;
         }
     }
 
-    private ICarnivalDestroyable FetchDestroyablesFromGameObject(GameObject vars)
+    private void InterfOnDestructionEvent(GameObject sender, EventArgs e)
     {
-        List<MonoBehaviour> monoBehaviours = new List<MonoBehaviour>();
-        vars.GetComponents(monoBehaviours);
-        
-        var idescroyables = monoBehaviours.Where(ell => ell is ICarnivalDestroyable);
-        foreach (var gameObjThatHasIdestroyable in idescroyables)
+        var entry = currentGameObjects.FirstOrDefault(el => el.destroyable != null && el.destroyable.gameObject == sender);
+        if (entry == null)
+            return;
+
+        entry.destroyable.DestructionEvent -= InterfOnDestructionEvent;
+        currentGameObjects.Remove(entry);
+        Destroy(entry.currentGameObject, WreckLifetimeSeconds);
+
+        // Replace it with another of the same type
+        SpawnOnRandomPoint(entry.typeInfo.type, entry.typeInfo);
+    }
+
+    /// <summary>Adds the straight stretches traffic drives along, in world space. Each one follows a road.</summary>
+    public void AddRoadSegments(List<(Vector3 from, Vector3 to)> segments)
+    {
+        if (Path == null || Spawnables.Count == 0)
+            return;
+
+        float3 offset = Spawnables[0].spawn_offset;
+        for (int i = 0; i < Path.Count; i++)
         {
-            if (gameObjThatHasIdestroyable is ICarnivalDestroyable destroyable)
-            {
-                return destroyable;
-            }
+            segments.Add((ConvertKnotPosToVec3(Path[i], offset), ConvertKnotPosToVec3(Path[Path.NextIndex(i)], offset)));
         }
-        return null;
-    }
-
-    private void FindDestroyablesAndUnsubscribeSingle(GameObject obj)
-    {
-        var elm = currentGameObjects.FirstOrDefault(el => el.currentGameObject.gameObject == obj);
-        if (elm.currentGameObject == null) return;
-
-        var destroyable = FetchDestroyablesFromGameObject(elm.currentGameObject);
-        destroyable.DestructionEvent -= InterfOnDestructionEvent;   
-        
-    }
-    
-    private void OnDestroy() =>  FetchDestroyablesFromCurrentObjects(true);
-    
-    
-    
-    private void InterfOnDestructionEvent(object sender, EventArgs e)
-    {
-       
-        GameObject gameObj = (currentGameObjects.FirstOrDefault(el => el.currentGameObject == (GameObject)sender)).currentGameObject;
-        var tmp = Spawnables.FirstOrDefault(el => gameObj);
-        
-         
-        var go = Spawnables.FirstOrDefault(el => el.type.GetType() == gameObj.GetType());
-        SpawnOnRandomPoint(go.type, tmp);
-   
-
-        FindDestroyablesAndUnsubscribeSingle(gameObj);
     }
 
     public void SpawnAllEntries()
@@ -168,13 +127,14 @@ public class CarnivalCivilianSpawner : MonoBehaviour
 
     public int GetValidKnotIndex(int index)
     {
-        if (_spawnKnotsUsed.Contains(index))
-            return GetValidKnotIndex(index + 1);            //So two cars dont get spawned on same knot
-        else
+        // So two cars don't get spawned on the same knot
+        for (int offset = 0; offset < Path.Count; offset++)
         {
-            _spawnKnotsUsed.Add(index);
-            return index % Path.Count;
+            int candidate = (index + offset) % Path.Count;
+            if (!currentGameObjects.Any(el => el.knot == candidate))
+                return candidate;
         }
+        return index % Path.Count;
     }
     
     
@@ -203,7 +163,12 @@ public class CarnivalCivilianSpawner : MonoBehaviour
            }
        }
        StartCoroutine(ScaleBypass());
-       currentGameObjects.Add(new GoWithIndex(gameobj, knotIndex,spawnable));
+       var entry = new GoWithIndex(gameobj, knotIndex, spawnable);
+       // The destructible part is usually on a child of the spawned car
+       entry.destroyable = gameobj.GetComponentInChildren<CarnivalDestroyableSystem>(true);
+       if (entry.destroyable != null)
+           entry.destroyable.DestructionEvent += InterfOnDestructionEvent;
+       currentGameObjects.Add(entry);
     }
 
     private Vector3 ConvertKnotPosToVec3(BezierKnot knot, float3 ObjectSpawnOffset )

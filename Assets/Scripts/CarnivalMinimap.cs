@@ -5,7 +5,7 @@ using UnityEngine.SceneManagement;
 /// <summary>
 /// Top-down orthographic camera Minimap in the Top-Right corner of the Gameplay HUD.
 /// Shows the live city streets from above plus Local Player marker, Remote Wi-Fi Rival dots
-/// (clamped to border when off-map), and nearby Patrol Car blips.
+/// (clamped to border when off-map), nearby Patrol Car blips and fuel pickups.
 /// </summary>
 public class CarnivalMinimap : MonoBehaviour
 {
@@ -19,6 +19,7 @@ public class CarnivalMinimap : MonoBehaviour
     private Texture2D _playerDotTex;
     private Texture2D _rivalDotTex;
     private Texture2D _patrolDotTex;
+    private Texture2D _fuelTex;
     private GUIStyle _headerStyle;
     private GUIStyle _compassStyle;
     private bool _uiReady;
@@ -144,6 +145,7 @@ public class CarnivalMinimap : MonoBehaviour
         _playerDotTex = MakeCircle(16, new Color(1f, 0.88f, 0.16f, 1f), new Color(0.2f, 0.05f, 0.25f, 1f));
         _rivalDotTex = MakeCircle(16, new Color(0.0f, 0.96f, 0.88f, 1f), Color.white);
         _patrolDotTex = MakeCircle(12, new Color(1f, 0.20f, 0.28f, 1f), Color.white);
+        _fuelTex = MakeDrop(32, new Color(0.15f, 1f, 0.30f, 1f), Color.white);
 
         _headerStyle = new GUIStyle(GUI.skin.label)
         {
@@ -188,6 +190,9 @@ public class CarnivalMinimap : MonoBehaviour
         // North compass marker
         GUI.Label(new Rect(mapX + mapSize * 0.5f - 10f, mapY + 2f, 20f, 16f), "N", _compassStyle);
 
+        // Fuel goes underneath the car markers
+        DrawFuel(mapRect);
+
         // 1. Patrol Car dots
         for (int i = 0; i < _cachedPatrols.Count; i++)
         {
@@ -211,6 +216,32 @@ public class CarnivalMinimap : MonoBehaviour
         GUI.DrawTexture(new Rect(mapRect.x + mapSize * 0.5f - 7f, mapRect.y + mapSize * 0.5f - 7f, 14f, 14f), _playerDotTex);
     }
 
+    // Pulsing drops. The nearest one stays on the border when off the map, so there is always somewhere to head.
+    private void DrawFuel(Rect mapRect)
+    {
+        Vector3 player = _minimapCam.transform.position;
+        CarnivalFuelPickup nearest = null;
+        float nearest_distance = float.MaxValue;
+
+        foreach (CarnivalFuelPickup fuel in CarnivalFuelPickup.Available)
+        {
+            Vector3 offset = fuel.transform.position - player;
+            offset.y = 0f;
+            if (offset.sqrMagnitude < nearest_distance)
+            {
+                nearest = fuel;
+                nearest_distance = offset.sqrMagnitude;
+            }
+        }
+
+        float pulse = 1f + 0.18f * Mathf.Sin(Time.time * 6f);
+        foreach (CarnivalFuelPickup fuel in CarnivalFuelPickup.Available)
+        {
+            bool is_nearest = fuel == nearest;
+            DrawWorldMarker(fuel.transform.position, mapRect, _fuelTex, (is_nearest ? 20f : 15f) * pulse, clampToEdge: is_nearest);
+        }
+    }
+
     private void DrawWorldMarker(Vector3 worldPos, Rect mapRect, Texture2D tex, float size, bool clampToEdge)
     {
         Vector3 vp = _minimapCam.WorldToViewportPoint(worldPos);
@@ -229,6 +260,38 @@ public class CarnivalMinimap : MonoBehaviour
     {
         Texture2D t = new Texture2D(1, 1);
         t.SetPixel(0, 0, col);
+        t.Apply();
+        return t;
+    }
+
+    // A fuel drop: round at the bottom, pointed at the top
+    private static Texture2D MakeDrop(int size, Color fill, Color border)
+    {
+        var centre = new Vector2(size * 0.5f, size * 0.37f);
+        float radius = size * 0.32f;
+
+        bool Inside(float x, float y)
+        {
+            if (Vector2.Distance(new Vector2(x, y), centre) <= radius)
+                return true;
+
+            // Sides run from the circle up to the tip
+            float height = (y - centre.y) / (size - 1f - centre.y);
+            return height >= 0f && height <= 1f && Mathf.Abs(x - centre.x) <= radius * (1f - height);
+        }
+
+        Texture2D t = new Texture2D(size, size, TextureFormat.ARGB32, false);
+        float edge = size * 0.08f;
+        for (int y = 0; y < size; y++)
+        {
+            for (int x = 0; x < size; x++)
+            {
+                float px = x + 0.5f, py = y + 0.5f;
+                if (!Inside(px, py)) t.SetPixel(x, y, Color.clear);
+                else if (Inside(px - edge, py) && Inside(px + edge, py) && Inside(px, py - edge) && Inside(px, py + edge)) t.SetPixel(x, y, fill);
+                else t.SetPixel(x, y, border);
+            }
+        }
         t.Apply();
         return t;
     }

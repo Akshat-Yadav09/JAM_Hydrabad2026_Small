@@ -533,6 +533,16 @@ public class CarnivalVehicleController : MonoBehaviour
         return _velocityRatio;
     }
 
+    public float TopSpeed => maxSpeed;
+    public float Acceleration => acceleration;
+
+    /// <summary>Used to make police faster or slower as the wanted level changes.</summary>
+    public void SetPerformance(float topSpeed, float pull)
+    {
+        maxSpeed = topSpeed;
+        acceleration = pull;
+    }
+
     #endregion
 
     #region Helper Calls

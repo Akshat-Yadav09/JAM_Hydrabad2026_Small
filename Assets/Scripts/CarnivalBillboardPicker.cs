@@ -7,7 +7,7 @@ public class CarnivalBillboardPicker : MonoBehaviour
     [SerializeField] List<GameObject> _billboards;
     void Start()
     {
-        _billboards[Random.Range(0, _billboards.Count - 1)].SetActive(true);
+        _billboards[Random.Range(0, _billboards.Count)].SetActive(true);
     }
 
 }

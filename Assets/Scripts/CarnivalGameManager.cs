@@ -20,6 +20,12 @@ public class CarnivalGameManager : MonoBehaviour
     public float LevelUpPercentGUI { get; set; } = 0f; // 0-1f
 
     public float fuelDrainagePerSecond { get; set; } = 1f;
+
+    /// <summary>Fuel lost each second at the current level.</summary>
+    public float BaseFuelDrain => CurrentPlayerLevel switch { 1 => 0.2f, 2 => 1f, 3 => 2f, 4 => 3f, _ => 4f };
+
+    /// <summary>Added to the drain each second, by anything penalising the player.</summary>
+    public float ExtraFuelDrain { get; set; }
     
     float _DebreePartsTotalCollected = 0;
 
@@ -120,16 +126,7 @@ public class CarnivalGameManager : MonoBehaviour
 
         if (timer_fueldepletion >= 1f)
         {
-            if(CurrentPlayerLevel == 1)
-                CurrentFuelAmount -= (0.2f);
-            else if(CurrentPlayerLevel == 2)
-                CurrentFuelAmount -= (1f);
-            else if(CurrentPlayerLevel == 3)
-                CurrentFuelAmount -= (2f);
-            else if(CurrentPlayerLevel == 4)
-                CurrentFuelAmount -= (3f);
-            else 
-                CurrentFuelAmount -= (4f);
+            CurrentFuelAmount -= BaseFuelDrain + ExtraFuelDrain;
             
             
             timer_fueldepletion = 0f;

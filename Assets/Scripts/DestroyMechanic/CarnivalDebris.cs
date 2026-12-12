@@ -13,11 +13,57 @@ public class CarnivalDebris : MonoBehaviour
     public bool AlreadyExploded { get; set; } = false;
     static LinkedList<CarnivalDebris> AllPhysicalDebries { get; set; }=new LinkedList<CarnivalDebris>();
     bool _isAttachedToCar = false;
+    // Out of play (absorbed or over the limit). Kept, so that a recycled map tile can restore it.
+    public bool IsRemoved { get; private set; }
+    bool _hasInitialPose = false;
+    Vector3 _initialLocalPosition;
+    Quaternion _initialLocalRotation;
+    Vector3 _initialLocalScale;
+
     private void Awake()
     {
+        _initialLocalPosition = transform.localPosition;
+        _initialLocalRotation = transform.localRotation;
+        _initialLocalScale = transform.localScale;
+        _hasInitialPose = true;
+
         _rB.isKinematic = true;
         _rB.constraints = RigidbodyConstraints.None;
+    }
+    private void OnEnable()
+    {
+        // OnEnable rather than Awake, so that restored debris counts against the limit again
         RemoveOverLimitDebree();
+    }
+    public void Remove()
+    {
+        IsRemoved = true;
+        while (AllPhysicalDebries.Remove(this)) { }
+        gameObject.SetActive(false);
+    }
+    public void ResetFragment(bool active)
+    {
+        StopAllCoroutines();
+        while (AllPhysicalDebries.Remove(this)) { }
+        IsRemoved = false;
+        AlreadyExploded = false;
+        _isAttachedToCar = false;
+
+        if (_hasInitialPose)
+        {
+            if (!_rB.isKinematic)
+            {
+                _rB.velocity = Vector3.zero;
+                _rB.angularVelocity = Vector3.zero;
+                _rB.isKinematic = true;
+            }
+            _rB.detectCollisions = true;
+            transform.localPosition = _initialLocalPosition;
+            transform.localRotation = _initialLocalRotation;
+            transform.localScale = _initialLocalScale;
+        }
+
+        gameObject.SetActive(active);
     }
     public void AttachDebreeToCar()
     {
@@ -36,12 +82,16 @@ public class CarnivalDebris : MonoBehaviour
     }
     public void AddExplosionForce(Vector3 origin,float destructionForceVal)
     {
-        AllPhysicalDebries.AddLast(this);
+        // Can be called more than once for the same fragment: push every time, count only once
+        bool isFirstExplosion = !AlreadyExploded;
         AlreadyExploded = true;
         _rB.isKinematic = false;
         _rB.AddExplosionForce(destructionForceVal, origin, 50);
 
+        if (!isFirstExplosion)
+            return;
 
+        AllPhysicalDebries.AddLast(this);
         StartCoroutine(DetachDelay());
         IEnumerator DetachDelay()
         {
@@ -54,21 +104,12 @@ public class CarnivalDebris : MonoBehaviour
 
     public void RemoveOverLimitDebree()
     {
-        if(AllPhysicalDebries.Count> MaxDebrieLimitor)
+        while (AllPhysicalDebries.Count > MaxDebrieLimitor)
         {
-            int howManyToRemove = AllPhysicalDebries.Count - MaxDebrieLimitor;
-
-            LinkedListNode<CarnivalDebris> d = AllPhysicalDebries.First;
-            for (int i = 0; i < howManyToRemove; i++)
-            {
-                if (d.Value == null)
-                    AllPhysicalDebries.RemoveFirst();
-                else
-                {
-                    d.Value.DebreeDeleteMessage?.Invoke(d.Value);
-                    d = d.Next;
-                }
-            }
+            CarnivalDebris oldest = AllPhysicalDebries.First.Value;
+            AllPhysicalDebries.RemoveFirst();
+            if (oldest != null)
+                oldest.DebreeDeleteMessage?.Invoke(oldest);
         }
     }
 }

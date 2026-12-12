@@ -32,12 +32,23 @@ public class CarnivalDestroyableSystem : MonoBehaviour, ICarnivalDestroyable
     public event ICarnivalDestroyable.DestroyableDelegate DestructionEvent;
     List<Collider> _playerColliderTouching = new List<Collider>();
     bool _isDestroying = false;
+    // State needed to restore this object when its map tile is recycled
+    bool _isDamaged = false;
+    bool _initialColliderEnabled;
+    bool[] _initialFragmentActive;
+    bool[] _initialRendererEnabled;
     DateTime _latestTimeOfPartiallyDestructed=DateTime.MinValue;
 
     private void Awake()
     {
         _fragments.ForEach(x => x.DebreeDeleteMessage += OnDebreeDeleted);
+
+        _initialColliderEnabled = _initialCollisionCollider != null && _initialCollisionCollider.enabled;
+        _initialFragmentActive = _fragments.Select(x => x.gameObject.activeSelf).ToArray();
+        _initialRendererEnabled = _initialMeshRenderers.Select(x => x != null && x.enabled).ToArray();
     }
+    public int RequiredLevel => _levelOfTheCarNeededForDestroyment;
+
     public enum DestructionType
     {
         Building, Prop, TrafficCar, CopCar
@@ -71,7 +82,9 @@ public class CarnivalDestroyableSystem : MonoBehaviour, ICarnivalDestroyable
                     CarnivalScoreManager.Instance?.RegisterDamage(_desctructionType, _levelOfTheCarNeededForDestroyment, remainingFrags, fullDestruction: true);
 
                     _initialCollisionCollider.enabled = false;
-                    Destroy(gameObject);
+                    _isDamaged = true;
+                    DestructionEvent?.Invoke(gameObject, EventArgs.Empty);
+                    gameObject.SetActive(false);
                 }
             }
             else if ((_levelOfTheCarNeededForDestroyment - CarnivalGameManager.Instance.CurrentPlayerLevel) == 1)        //Make partial destruction on object only one level above (so tiny car doesnt destroy scyscraper)
@@ -108,12 +121,16 @@ public class CarnivalDestroyableSystem : MonoBehaviour, ICarnivalDestroyable
             return;
         
         _latestTimeOfPartiallyDestructed=DateTime.Now;
+        _isDamaged = true;
         _initialMeshRenderers.ForEach(x=>x.enabled = false);
         _initialCollisionCollider.enabled = false;
 
         int howManyPartialled = 0;
         for (int i = 0; i < _fragments.Count; i++)
         {
+            if (_fragments[i].IsRemoved)
+                continue;
+
             _fragments[i].gameObject.SetActive(true);
             if (Random.Range(0, 1.0f) <= _probabilityPartialDesctruction)
             {
@@ -138,6 +155,7 @@ public class CarnivalDestroyableSystem : MonoBehaviour, ICarnivalDestroyable
     void DestroyTheObject(Vector3 collisionPoint,float force,bool addsToDebreeMeter)
     {
         _isDestroying = true;
+        _isDamaged = true;
         _initialMeshRenderers.ForEach(x => x.enabled = false);
         _initialCollisionCollider.enabled = false;
 
@@ -180,13 +198,59 @@ public class CarnivalDestroyableSystem : MonoBehaviour, ICarnivalDestroyable
     }
     void OnDebreeDeleted(CarnivalDebris debree)
     {
-        if (debree != null)
-        {
-            _fragments.Remove(debree);
-            Destroy(debree.gameObject);
+        if (debree == null || debree.IsRemoved)
+            return;
 
-            if (_fragments.Count == 0)
-                Destroy(gameObject);
+        debree.Remove();
+
+        if (_fragments.All(x => x.IsRemoved))
+            gameObject.SetActive(false);
+    }
+
+    /// <summary>
+    /// Puts the object back the way it was before it was damaged. Used when a map tile is recycled.
+    /// </summary>
+    public void ResetDestroyable()
+    {
+        // Never woke up, so nothing can have happened to it
+        if (_initialFragmentActive == null)
+            return;
+
+        if (_initialCollisionCollider != null)
+            _initialCollisionCollider.enabled = _initialColliderEnabled;
+
+        if (!_isDamaged)
+            return;
+
+        StopAllCoroutines();
+
+        for (int i = 0; i < _fragments.Count; i++)
+        {
+            CarnivalDebris fragment = _fragments[i];
+
+            // Make whatever is still pulling on it let go
+            if (fragment.AlreadyExploded && !fragment.IsRemoved)
+                fragment.DebreeDeleteMessage?.Invoke(fragment);
+
+            fragment.DebreeDeleteMessage = OnDebreeDeleted;
+            fragment.ResetFragment(_initialFragmentActive[i]);
         }
+
+        for (int i = 0; i < _initialMeshRenderers.Count; i++)
+        {
+            if (_initialMeshRenderers[i] != null)
+                _initialMeshRenderers[i].enabled = _initialRendererEnabled[i];
+        }
+
+        if (_destroyParticles != null)
+            _destroyParticles.gameObject.SetActive(false);
+
+        _playerColliderTouching.Clear();
+        _numberOfPartialDestructions = 0;
+        _latestTimeOfPartiallyDestructed = DateTime.MinValue;
+        _isDestroying = false;
+        _isDamaged = false;
+
+        gameObject.SetActive(true);
     }
 }

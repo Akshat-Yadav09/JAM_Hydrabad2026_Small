@@ -17,7 +17,11 @@ MonoBehaviour:
   rearDistanceOffset: 60
   rearCameraHeightOffset: 25
   cameraTilt: -10
-  positionSmoothing: 10
-  rotationSmoothing: 10
+  positionSmoothing: 12
+  rotationSmoothing: 12
   forwardLookAhead: 0.5
   turnLookAhead: 2
+  speedFovBoost: 10
+  fovFullSpeedRatio: 0.85
+  fovWidenTime: 0.6
+  fovNarrowTime: 1.5

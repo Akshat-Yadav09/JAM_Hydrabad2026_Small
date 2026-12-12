@@ -21,6 +21,10 @@ public class CarnivalEnvironmentManager : MonoBehaviour
     [SerializeField] TMP_Text _loadingText;
     [SerializeField] UnityEngine.UI.Image loadingIcon;
     [SerializeField] GameObject _loadingObject;
+    [Tooltip("Fuel pickups used on each map tile, out of those placed in the tile prefab.")]
+    [SerializeField] int _fuelPerTile = 6;
+    [Tooltip("Pickups on a tile are kept at least this far apart where possible.")]
+    [SerializeField] float _fuelSpacing = 60f;
     
     Dictionary<Vector2, PoolValue> _placedEnvironmentsMap = new Dictionary<Vector2, PoolValue>();
     Queue<PoolValue> _objectPool=new Queue<PoolValue>();
@@ -43,6 +47,7 @@ public class CarnivalEnvironmentManager : MonoBehaviour
     {
         Time.timeScale = 0;
         CarnivalThemeStyler.StyleTileOnce(_startingArea);
+        ScatterFuel(_startingArea);
         PoolValue startingPool = new PoolValue() { PoolObject = _startingArea, CanBeReused = true };
         _placedEnvironmentsMap.Add(new Vector2(0, 0), startingPool);
         LoadingBg.SetActive(true);
@@ -55,6 +60,7 @@ public class CarnivalEnvironmentManager : MonoBehaviour
             _loadingText.text = $"STEP RIGHT UP! SETTING UP CARNIVAL...\n{i+1}/{targetPrepool}";
             GameObject poolObj = Instantiate(_environmentPiece, transform);
             CarnivalThemeStyler.StyleTileOnce(poolObj);
+            ScatterFuel(poolObj);
             poolObj.SetActive(false);
             poolObj.name = i.ToString();
             _objectPool.Enqueue(new PoolValue() { PoolObject = poolObj, CanBeReused = true });
@@ -186,16 +192,53 @@ public class CarnivalEnvironmentManager : MonoBehaviour
                         activate.Item1.PoolObject.SetActive(false);
                         
                         if(activate.Item1.CanBeReused)
+                        {
+                            RestoreTile(activate.Item1.PoolObject);
                             _objectPool.Enqueue(activate.Item1);
+                        }
                     }
                 }
             }
-            catch
+            catch (Exception e)
             {
-                Debug.Log("Error in command queue");
+                Debug.LogException(e);
             }
         }
     }
+    // Puts smashed props back and deals out new fuel before the tile is used somewhere else
+    void RestoreTile(GameObject tile)
+    {
+        foreach (var destroyable in tile.GetComponentsInChildren<CarnivalDestroyableSystem>(true))
+            destroyable.ResetDestroyable();
+
+        ScatterFuel(tile);
+    }
+
+    // Uses only a few of the tile's pickups, a different spread each time
+    void ScatterFuel(GameObject tile)
+    {
+        List<CarnivalFuelPickup> spare = tile.GetComponentsInChildren<CarnivalFuelPickup>(true)
+            .OrderBy(x => Random.value).ToList();
+        var chosen = new List<CarnivalFuelPickup>();
+
+        // First only ones well away from those already chosen, then any if that was not enough
+        foreach (float spacing in new[] { _fuelSpacing, 0f })
+        {
+            for (int i = 0; i < spare.Count && chosen.Count < _fuelPerTile; i++)
+            {
+                Vector3 position = spare[i].transform.position;
+                if (chosen.Any(x => Vector3.Distance(x.transform.position, position) < spacing))
+                    continue;
+
+                chosen.Add(spare[i]);
+                spare.RemoveAt(i--);
+            }
+        }
+
+        chosen.ForEach(x => x.Place(true));
+        spare.ForEach(x => x.Place(false));
+    }
+
     PoolValue SetNewTilePositionAndRotation(Vector3 pos,Vector3 rotation)
     {
         PoolValue poolObj = GetNextPool();

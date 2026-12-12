@@ -10,9 +10,6 @@ public class CarnivalVehicleSelector : MonoBehaviour
     [SerializeField] private CarnivalPlayerInput playerInputRef;
     [SerializeField] private CarnivalCameraController cameraControllerRef;
 
-    [SerializeField] private int policePerLevel = 1;
-
-
     [SerializeField] private Transform levelVFX;
 
     private CarnivalPatrolSpawner _policeSpawner;
@@ -33,6 +30,10 @@ public class CarnivalVehicleSelector : MonoBehaviour
         _policeSpawner.SetTarget(LatestController.transform);
 
         CarnivalGameManager.Instance.SetActiveVehicle(LatestController);
+
+        // Police numbers follow the wanted level
+        if (!TryGetComponent<CarnivalWantedSystem>(out _))
+            gameObject.AddComponent<CarnivalWantedSystem>();
     }
     void OnPlayerLeveledUp()
     {
@@ -51,10 +52,6 @@ public class CarnivalVehicleSelector : MonoBehaviour
         _policeSpawner.SetTarget(LatestController.transform);
 
         CarnivalGameManager.Instance.SetActiveVehicle(LatestController);
-
-        // 0, 2, 4, 6
-        int spawn_count = policePerLevel * (CarnivalGameManager.Instance.CurrentPlayerLevel - 1);
-        _policeSpawner.SetMaxSpawnCount(spawn_count);
 
         if (levelVFX)
         {

@@ -95,6 +95,8 @@ public class CarnivalScoreManager : MonoBehaviour
     /// </summary>
     public void RegisterDamage(CarnivalDestroyableSystem.DestructionType type, int objectLevel, int fragmentsDamaged, bool fullDestruction)
     {
+        CarnivalWantedSystem.Instance?.ReportCrime(type, fullDestruction);
+
         // If a Wi-Fi match has finished, freeze score until next match
         if (CarnivalWifiMultiplayer.Instance != null && CarnivalWifiMultiplayer.Instance.IsMatchFinished)
             return;

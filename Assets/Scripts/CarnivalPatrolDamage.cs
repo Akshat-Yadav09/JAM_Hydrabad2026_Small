@@ -19,6 +19,20 @@ public class CarnivalPatrolDamage : MonoBehaviour
         _cooldownTimer = Mathf.Clamp(_cooldownTimer - Time.deltaTime, 0, cooldown);
     }
 
+    // While you are moving, police let go after touching you. Once you have stopped they hold you there.
+    private void OnCollisionStay(Collision collision)
+    {
+        if (!collision.gameObject.CompareTag("Player"))
+            return;
+
+        if (collision.gameObject.TryGetComponent(out CarnivalVehicleController player) &&
+            player.GetRigidBody().velocity.magnitude > player.TopSpeed * 0.25f &&
+            TryGetComponent(out CarnivalPatrolLogic police))
+        {
+            police.BackOff(1.2f);
+        }
+    }
+
     private void OnCollisionEnter(Collision collision)
     {
         if (_cooldownTimer > 0)
@@ -26,6 +40,10 @@ public class CarnivalPatrolDamage : MonoBehaviour
 
         if (collision.gameObject.CompareTag("Player"))
         {
+            // Several police hitting at once only cost fuel once
+            if (CarnivalWantedSystem.Instance != null && !CarnivalWantedSystem.Instance.TryTakeCopHit())
+                return;
+
             CarnivalGameManager.Instance.CurrentFuelAmount -= damage;
             _cooldownTimer = cooldown;
 

@@ -24,6 +24,9 @@ public class CarnivalPatrolLogic : MonoBehaviour
 
     private bool isStuck = false;
     private int timesStuck = 0;
+    private float _backOffUntil;
+    private float _nextLook;
+    private bool _clearRun;
 
     // Cache
     private CarnivalVehicleController vehicle;
@@ -46,7 +49,10 @@ public class CarnivalPatrolLogic : MonoBehaviour
             return;
 
         float velocity_ratio = vehicle.GetVelocityRatio();
-        if (velocity_ratio <= 0.1f)
+        if (velocity_ratio > 0.5f)
+            timesStuck = 0;
+
+        if (velocity_ratio <= 0.1f && Time.time >= _backOffUntil)
         {
             resetPathTimer += Time.deltaTime;
 
@@ -56,6 +62,10 @@ public class CarnivalPatrolLogic : MonoBehaviour
                 path.Clear();
                 resetPathTimer = 0f;
                 timesStuck++;
+
+                // Back away from whatever is in the way, unless it is the player being boxed in
+                if (Vector3.Distance(transform.position, target.position) > 8f)
+                    _backOffUntil = Time.time + 1.2f;
 
                 if (timesStuck >= 3)
                 {
@@ -74,8 +84,21 @@ public class CarnivalPatrolLogic : MonoBehaviour
         // If the Target is within the threshold, clear the Path and move towards them
         bool inView = TargetInView();
 
+        // With nothing in the way, drive straight there instead of wandering along a path
+        if (Time.time >= _nextLook)
+        {
+            _nextLook = Time.time + 0.3f;
+            _clearRun = CarnivalPatrolSpawner.HasClearRun(transform.position, target, LayerMask.GetMask("Ground"));
+        }
+
+        if (_clearRun)
+        {
+            path.Clear();
+            distance_to_target = target_direction.magnitude;
+        }
+
         // Generate a Path to the Target.
-        if (!inView)
+        if (!inView && !_clearRun)
         {
             // Add to pathing.
             GeneratePath();
@@ -127,6 +150,13 @@ public class CarnivalPatrolLogic : MonoBehaviour
 
         // Steer towards the next Path Point. (reverse flips the steering sign).
         // Update Vehicle Input.
+
+        if (Time.time < _backOffUntil)
+        {
+            acceleration = -1f;
+            steering = -Mathf.Clamp(next_angle / 90f, -1f, 1f);
+            is_braking = false;
+        }
 
         vehicle.SetTurnInput(steering);
         vehicle.SetForwardInput(acceleration);
@@ -278,6 +308,12 @@ public class CarnivalPatrolLogic : MonoBehaviour
         {
             path.RemoveAt(index + 1);
         }
+    }
+
+    /// <summary>Reverses for a moment, so a police car rams and pulls away instead of latching on.</summary>
+    public void BackOff(float seconds)
+    {
+        _backOffUntil = Mathf.Max(_backOffUntil, Time.time + seconds);
     }
 
     public void SetTarget(Transform target)

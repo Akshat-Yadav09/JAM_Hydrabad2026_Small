@@ -18,6 +18,8 @@ public class CarnivalAudioManager : MonoBehaviour
     [SerializeField] bool logMessages = false;
 
     double nextEventTime = Double.PositiveInfinity;
+    // When the pending level-up is due, on the same clock as the music
+    double upgradeTime = Double.PositiveInfinity;
 
     public AudioSource music_1_start;
     public AudioSource music_1_main;
@@ -85,9 +87,16 @@ public class CarnivalAudioManager : MonoBehaviour
         if(time + 0.3d >= nextEventTime){
             ChooseNextAudio();
         }
+
+        // The music keeps playing while paused, so a level-up that fell due then happens on resume
+        if(time >= upgradeTime && Time.timeScale > 0f){
+            upgradeTime = Double.PositiveInfinity;
+            TriggerUpgrade();
+        }
     }
 
-    private void Start()
+    // Set in Awake so that other objects can use Instance from their Start
+    private void Awake()
     {
         if (Instance != null && Instance != this)
         {
@@ -95,10 +104,17 @@ public class CarnivalAudioManager : MonoBehaviour
         }
         else
         {
-            StartMusic(1);
-            Debug.Log("StartMusic was called here by " + gameObject.name);
             Instance = this;
         }
+    }
+
+    private void Start()
+    {
+        if (Instance != this)
+            return;
+
+        StartMusic(1);
+        Debug.Log("StartMusic was called here by " + gameObject.name);
     }
 
 
@@ -125,7 +141,7 @@ public class CarnivalAudioManager : MonoBehaviour
                 PlayNext(music_1_main);
             }else{
                 if(requestingCarChange){
-                    Invoke("TriggerUpgrade", (float)(nextEventTime + 0.8d - AudioSettings.dspTime));
+                    upgradeTime = nextEventTime + 0.8d;
                     PlayNext(music_2_start);
                     PlayNext(music_2_main_a);
                     currentMusic = 2;
@@ -142,7 +158,7 @@ public class CarnivalAudioManager : MonoBehaviour
                 currentMusicPart = 'a';
             }else{
                 if(requestingCarChange){
-                    Invoke("TriggerUpgrade", (float)(nextEventTime + 0.75d - AudioSettings.dspTime));
+                    upgradeTime = nextEventTime + 0.75d;
                     if(currentMusicPart == 'a'){
                         PlayNext(music_2_end_a);
                     }else if(currentMusicPart == 'b'){
@@ -174,7 +190,7 @@ public class CarnivalAudioManager : MonoBehaviour
                 currentMusicPart = 'a';
             }else{
                 if(requestingCarChange){
-                    Invoke("TriggerUpgrade", (float)(nextEventTime + 0.66666666d - AudioSettings.dspTime));
+                    upgradeTime = nextEventTime + 0.66666666d;
                     if(currentMusicPart == 'a'){
                         PlayNext(music_3_end_a);
                     }else if(currentMusicPart == 'b'){
@@ -206,7 +222,7 @@ public class CarnivalAudioManager : MonoBehaviour
                 currentMusicPart = 'a';
             }else{
                 if(requestingCarChange){
-                    Invoke("TriggerUpgrade", (float)(nextEventTime + 0.66666666d - AudioSettings.dspTime));
+                    upgradeTime = nextEventTime + 0.66666666d;
                     if(currentMusicPart == 'a'){
                         PlayNext(music_4_end_a);
                     }else if(currentMusicPart == 'b'){
