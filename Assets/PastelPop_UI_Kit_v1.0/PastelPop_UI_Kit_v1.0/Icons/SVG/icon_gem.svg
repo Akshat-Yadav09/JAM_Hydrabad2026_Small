@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="1456 1666 32 32">
+	<title>pp_icons</title>
+	<g id="x1_gem">
+		<path id="x1_gem--icon_gem_1.fill" d="M1464.55,1672.52 C1464.82,1672.21 1465.28,1672 1465.69,1672 L1478.31,1672 C1478.72,1672 1479.18,1672.21 1479.45,1672.52 L1484.16,1678.02 C1484.66,1678.61 1484.66,1679.39 1484.15,1679.98 L1473.13,1692.69 C1472.45,1693.48 1471.55,1693.48 1470.87,1692.69 L1459.85,1679.98 C1459.34,1679.39 1459.34,1678.61 1459.84,1678.02 Z" fill="#83be9c"/>
+		<path id="x1_gem--icon_gem_1.outline" d="M1464.55,1672.52 C1464.82,1672.21 1465.28,1672 1465.69,1672 L1478.31,1672 C1478.72,1672 1479.18,1672.21 1479.45,1672.52 L1484.16,1678.02 C1484.66,1678.61 1484.66,1679.39 1484.15,1679.98 L1473.13,1692.69 C1472.45,1693.48 1471.55,1693.48 1470.87,1692.69 L1459.85,1679.98 C1459.34,1679.39 1459.34,1678.61 1459.84,1678.02 Z" fill="none" stroke="#191919" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+		<path id="x1_gem--icon_gem_2.outline" d="M1460,1679 L1484,1679" fill="none" stroke="#191919" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+		<path id="x1_gem--icon_gem_3.outline" d="M1467,1679 L1472,1693" fill="none" stroke="#191919" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+		<path id="x1_gem--icon_gem_4.outline" d="M1477,1679 L1472,1693" fill="none" stroke="#191919" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+	</g>
+</svg>

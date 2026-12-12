@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="48 646 80 80">
+	<title>pp_progress</title>
+	<g id="g_ring_yellow_25">
+		<g id="g_ring_yellow_25_ti">
+			<path id="g_ring_yellow_25_ti.outline" d="M88,653 C106.23,653 121,667.77 121,686 C121,704.23 106.23,719 88,719 C69.77,719 55,704.23 55,686 C55,667.77 69.77,653 88,653 Z" fill="none" stroke="#191919" stroke-width="14" stroke-linejoin="round" stroke-linecap="round"/>
+		</g>
+		<g id="g_ring_yellow_25_t">
+			<path id="g_ring_yellow_25_t.outline" d="M88,653 C106.23,653 121,667.77 121,686 C121,704.23 106.23,719 88,719 C69.77,719 55,704.23 55,686 C55,667.77 69.77,653 88,653 Z" fill="none" stroke="#fff9ed" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+		</g>
+		<g id="g_ring_yellow_25_arc_0">
+			<path id="g_ring_yellow_25_arc_0.outline" d="M88,653 L89.73,653.05 L91.45,653.18 L93.16,653.41 L94.86,653.72 L96.54,654.12 L98.2,654.62 L99.83,655.19 L101.42,655.85 L102.98,656.6 L104.5,657.42 L105.97,658.32 L107.4,659.3 L108.77,660.35 L110.08,661.48 L111.33,662.67 L112.52,663.92 L113.65,665.23 L114.7,666.6 L115.68,668.03 L116.58,669.5 L117.4,671.02 L118.15,672.58 L118.81,674.17 L119.38,675.8 L119.88,677.46 L120.28,679.14 L120.59,680.84 L120.82,682.55 L120.95,684.27 L121,686" fill="none" stroke="#191919" stroke-width="14" stroke-linejoin="round" stroke-linecap="round"/>
+		</g>
+		<g id="g_ring_yellow_25_arc_1">
+			<path id="g_ring_yellow_25_arc_1.outline" d="M88,653 L89.73,653.05 L91.45,653.18 L93.16,653.41 L94.86,653.72 L96.54,654.12 L98.2,654.62 L99.83,655.19 L101.42,655.85 L102.98,656.6 L104.5,657.42 L105.97,658.32 L107.4,659.3 L108.77,660.35 L110.08,661.48 L111.33,662.67 L112.52,663.92 L113.65,665.23 L114.7,666.6 L115.68,668.03 L116.58,669.5 L117.4,671.02 L118.15,672.58 L118.81,674.17 L119.38,675.8 L119.88,677.46 L120.28,679.14 L120.59,680.84 L120.82,682.55 L120.95,684.27 L121,686" fill="none" stroke="#ffdb9b" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+		</g>
+	</g>
+</svg>

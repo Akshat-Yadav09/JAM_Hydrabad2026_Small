@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="56" height="56" viewBox="777 1048 56 56">
+	<title>pp_decorations</title>
+	<g id="g_corner_0">
+		<g id="g_corner_0_a">
+			<path id="g_corner_0_a.outline" d="M781,1092 C781,1092 779.56,1067.76 781,1062 C781.68,1059.28 788.28,1052.68 791,1052 C796.76,1050.56 821,1052 821,1052" fill="none" stroke="#191919" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+		</g>
+		<g id="g_corner_0_d1">
+			<path id="g_corner_0_d1.fill" d="M795,1062 C797.21,1062 799,1063.79 799,1066 C799,1068.21 797.21,1070 795,1070 C792.79,1070 791,1068.21 791,1066 C791,1063.79 792.79,1062 795,1062 Z" fill="#ffdb9b"/>
+			<path id="g_corner_0_d1.outline" d="M795,1062 C797.21,1062 799,1063.79 799,1066 C799,1068.21 797.21,1070 795,1070 C792.79,1070 791,1068.21 791,1066 C791,1063.79 792.79,1062 795,1062 Z" fill="none" stroke="#191919" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+		</g>
+		<g id="g_corner_0_d2">
+			<path id="g_corner_0_d2.fill" d="M807,1057.5 C808.38,1057.5 809.5,1058.62 809.5,1060 C809.5,1061.38 808.38,1062.5 807,1062.5 C805.62,1062.5 804.5,1061.38 804.5,1060 C804.5,1058.62 805.62,1057.5 807,1057.5 Z" fill="#f48d93"/>
+		</g>
+		<g id="g_corner_0_d3">
+			<path id="g_corner_0_d3.fill" d="M789,1075.5 C790.38,1075.5 791.5,1076.62 791.5,1078 C791.5,1079.38 790.38,1080.5 789,1080.5 C787.62,1080.5 786.5,1079.38 786.5,1078 C786.5,1076.62 787.62,1075.5 789,1075.5 Z" fill="#c6c2fa"/>
+		</g>
+	</g>
+</svg>

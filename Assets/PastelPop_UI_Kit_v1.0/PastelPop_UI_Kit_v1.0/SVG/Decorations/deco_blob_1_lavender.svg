@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="140" height="140" viewBox="48 176 140 140">
+	<title>pp_decorations</title>
+	<g id="g_blob_0_lavender">
+		<g id="g_blob_0_lavender_p">
+			<path id="g_blob_0_lavender_p.fill" d="M169.9,246 C170.1,268.61 157.01,299.18 135.18,305.07 C111.34,311.5 79.06,295.37 67.26,273.68 C56.31,253.56 66.05,222.94 81.09,205.66 C92.76,192.25 118.03,189.39 134.22,196.74 C152.49,205.04 169.72,225.93 169.9,246 Z" fill="#c6c2fa"/>
+			<path id="g_blob_0_lavender_p.outline" d="M169.9,246 C170.1,268.61 157.01,299.18 135.18,305.07 C111.34,311.5 79.06,295.37 67.26,273.68 C56.31,253.56 66.05,222.94 81.09,205.66 C92.76,192.25 118.03,189.39 134.22,196.74 C152.49,205.04 169.72,225.93 169.9,246 Z" fill="none" stroke="#191919" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+		</g>
+	</g>
+</svg>

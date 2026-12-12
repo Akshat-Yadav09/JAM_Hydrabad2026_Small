@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="40" viewBox="999 756 180 40">
+	<title>pp_decorations</title>
+	<g id="g_line_arc">
+		<g id="g_line_arc_c">
+			<path id="g_line_arc_c.outline" d="M1008.25,794.1 C1008.25,794.1 1014.03,785.84 1017.99,783 C1023.46,779.07 1029.93,776.16 1036.29,773.95 C1044.19,771.2 1052.68,769.3 1060.95,768.05 C1070.13,766.67 1079.72,766 1089,766 C1098.28,766 1107.87,766.67 1117.05,768.05 C1125.32,769.3 1133.81,771.2 1141.71,773.95 C1148.07,776.16 1154.54,779.07 1160.01,783 C1163.97,785.84 1169.75,794.1 1169.75,794.1" fill="none" stroke="#f48d93" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+		</g>
+	</g>
+</svg>

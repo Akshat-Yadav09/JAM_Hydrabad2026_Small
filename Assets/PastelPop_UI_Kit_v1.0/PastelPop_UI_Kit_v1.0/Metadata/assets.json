@@ -1,0 +1,14130 @@
+[
+ {
+  "name": "button_primary_yellow_lg_default",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   228,
+   67
+  ],
+  "nine_slice_px": [
+   32,
+   32,
+   32,
+   34
+  ],
+  "face_px": [
+   4,
+   4,
+   220,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_yellow_lg_hover",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   228,
+   67
+  ],
+  "nine_slice_px": [
+   32,
+   32,
+   32,
+   34
+  ],
+  "face_px": [
+   4,
+   4,
+   220,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_yellow_lg_pressed",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   228,
+   67
+  ],
+  "nine_slice_px": [
+   32,
+   32,
+   32,
+   34
+  ],
+  "face_px": [
+   4,
+   4,
+   220,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_yellow_lg_selected",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   228,
+   67
+  ],
+  "nine_slice_px": [
+   32,
+   32,
+   32,
+   34
+  ],
+  "face_px": [
+   4,
+   4,
+   220,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_yellow_lg_disabled",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   228,
+   67
+  ],
+  "nine_slice_px": [
+   32,
+   32,
+   32,
+   34
+  ],
+  "face_px": [
+   4,
+   4,
+   220,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_yellow_lg_focused",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   228,
+   67
+  ],
+  "nine_slice_px": [
+   32,
+   32,
+   32,
+   34
+  ],
+  "face_px": [
+   4,
+   4,
+   220,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_yellow_lg_loading",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   228,
+   67
+  ],
+  "nine_slice_px": [
+   32,
+   32,
+   32,
+   34
+  ],
+  "face_px": [
+   4,
+   4,
+   220,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_mint_lg_default",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   228,
+   67
+  ],
+  "nine_slice_px": [
+   32,
+   32,
+   32,
+   34
+  ],
+  "face_px": [
+   4,
+   4,
+   220,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_mint_lg_hover",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   228,
+   67
+  ],
+  "nine_slice_px": [
+   32,
+   32,
+   32,
+   34
+  ],
+  "face_px": [
+   4,
+   4,
+   220,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_mint_lg_pressed",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   228,
+   67
+  ],
+  "nine_slice_px": [
+   32,
+   32,
+   32,
+   34
+  ],
+  "face_px": [
+   4,
+   4,
+   220,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_mint_lg_selected",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   228,
+   67
+  ],
+  "nine_slice_px": [
+   32,
+   32,
+   32,
+   34
+  ],
+  "face_px": [
+   4,
+   4,
+   220,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_mint_lg_disabled",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   228,
+   67
+  ],
+  "nine_slice_px": [
+   32,
+   32,
+   32,
+   34
+  ],
+  "face_px": [
+   4,
+   4,
+   220,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_mint_lg_focused",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   228,
+   67
+  ],
+  "nine_slice_px": [
+   32,
+   32,
+   32,
+   34
+  ],
+  "face_px": [
+   4,
+   4,
+   220,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_mint_lg_loading",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   228,
+   67
+  ],
+  "nine_slice_px": [
+   32,
+   32,
+   32,
+   34
+  ],
+  "face_px": [
+   4,
+   4,
+   220,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_lavender_lg_default",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   228,
+   67
+  ],
+  "nine_slice_px": [
+   32,
+   32,
+   32,
+   34
+  ],
+  "face_px": [
+   4,
+   4,
+   220,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_lavender_lg_hover",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   228,
+   67
+  ],
+  "nine_slice_px": [
+   32,
+   32,
+   32,
+   34
+  ],
+  "face_px": [
+   4,
+   4,
+   220,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_lavender_lg_pressed",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   228,
+   67
+  ],
+  "nine_slice_px": [
+   32,
+   32,
+   32,
+   34
+  ],
+  "face_px": [
+   4,
+   4,
+   220,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_lavender_lg_selected",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   228,
+   67
+  ],
+  "nine_slice_px": [
+   32,
+   32,
+   32,
+   34
+  ],
+  "face_px": [
+   4,
+   4,
+   220,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_lavender_lg_disabled",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   228,
+   67
+  ],
+  "nine_slice_px": [
+   32,
+   32,
+   32,
+   34
+  ],
+  "face_px": [
+   4,
+   4,
+   220,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_lavender_lg_focused",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   228,
+   67
+  ],
+  "nine_slice_px": [
+   32,
+   32,
+   32,
+   34
+  ],
+  "face_px": [
+   4,
+   4,
+   220,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_lavender_lg_loading",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   228,
+   67
+  ],
+  "nine_slice_px": [
+   32,
+   32,
+   32,
+   34
+  ],
+  "face_px": [
+   4,
+   4,
+   220,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_coral_lg_default",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   228,
+   67
+  ],
+  "nine_slice_px": [
+   32,
+   32,
+   32,
+   34
+  ],
+  "face_px": [
+   4,
+   4,
+   220,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_coral_lg_hover",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   228,
+   67
+  ],
+  "nine_slice_px": [
+   32,
+   32,
+   32,
+   34
+  ],
+  "face_px": [
+   4,
+   4,
+   220,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_coral_lg_pressed",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   228,
+   67
+  ],
+  "nine_slice_px": [
+   32,
+   32,
+   32,
+   34
+  ],
+  "face_px": [
+   4,
+   4,
+   220,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_coral_lg_selected",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   228,
+   67
+  ],
+  "nine_slice_px": [
+   32,
+   32,
+   32,
+   34
+  ],
+  "face_px": [
+   4,
+   4,
+   220,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_coral_lg_disabled",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   228,
+   67
+  ],
+  "nine_slice_px": [
+   32,
+   32,
+   32,
+   34
+  ],
+  "face_px": [
+   4,
+   4,
+   220,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_coral_lg_focused",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   228,
+   67
+  ],
+  "nine_slice_px": [
+   32,
+   32,
+   32,
+   34
+  ],
+  "face_px": [
+   4,
+   4,
+   220,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_coral_lg_loading",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   228,
+   67
+  ],
+  "nine_slice_px": [
+   32,
+   32,
+   32,
+   34
+  ],
+  "face_px": [
+   4,
+   4,
+   220,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_peach_lg_default",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   228,
+   67
+  ],
+  "nine_slice_px": [
+   32,
+   32,
+   32,
+   34
+  ],
+  "face_px": [
+   4,
+   4,
+   220,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_peach_lg_hover",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   228,
+   67
+  ],
+  "nine_slice_px": [
+   32,
+   32,
+   32,
+   34
+  ],
+  "face_px": [
+   4,
+   4,
+   220,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_peach_lg_pressed",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   228,
+   67
+  ],
+  "nine_slice_px": [
+   32,
+   32,
+   32,
+   34
+  ],
+  "face_px": [
+   4,
+   4,
+   220,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_peach_lg_selected",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   228,
+   67
+  ],
+  "nine_slice_px": [
+   32,
+   32,
+   32,
+   34
+  ],
+  "face_px": [
+   4,
+   4,
+   220,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_peach_lg_disabled",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   228,
+   67
+  ],
+  "nine_slice_px": [
+   32,
+   32,
+   32,
+   34
+  ],
+  "face_px": [
+   4,
+   4,
+   220,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_peach_lg_focused",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   228,
+   67
+  ],
+  "nine_slice_px": [
+   32,
+   32,
+   32,
+   34
+  ],
+  "face_px": [
+   4,
+   4,
+   220,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_peach_lg_loading",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   228,
+   67
+  ],
+  "nine_slice_px": [
+   32,
+   32,
+   32,
+   34
+  ],
+  "face_px": [
+   4,
+   4,
+   220,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_blue_lg_default",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   228,
+   67
+  ],
+  "nine_slice_px": [
+   32,
+   32,
+   32,
+   34
+  ],
+  "face_px": [
+   4,
+   4,
+   220,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_blue_lg_hover",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   228,
+   67
+  ],
+  "nine_slice_px": [
+   32,
+   32,
+   32,
+   34
+  ],
+  "face_px": [
+   4,
+   4,
+   220,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_blue_lg_pressed",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   228,
+   67
+  ],
+  "nine_slice_px": [
+   32,
+   32,
+   32,
+   34
+  ],
+  "face_px": [
+   4,
+   4,
+   220,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_blue_lg_selected",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   228,
+   67
+  ],
+  "nine_slice_px": [
+   32,
+   32,
+   32,
+   34
+  ],
+  "face_px": [
+   4,
+   4,
+   220,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_blue_lg_disabled",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   228,
+   67
+  ],
+  "nine_slice_px": [
+   32,
+   32,
+   32,
+   34
+  ],
+  "face_px": [
+   4,
+   4,
+   220,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_blue_lg_focused",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   228,
+   67
+  ],
+  "nine_slice_px": [
+   32,
+   32,
+   32,
+   34
+  ],
+  "face_px": [
+   4,
+   4,
+   220,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_blue_lg_loading",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   228,
+   67
+  ],
+  "nine_slice_px": [
+   32,
+   32,
+   32,
+   34
+  ],
+  "face_px": [
+   4,
+   4,
+   220,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_yellow_md_default",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   176,
+   55
+  ],
+  "nine_slice_px": [
+   26,
+   26,
+   26,
+   28
+  ],
+  "face_px": [
+   4,
+   4,
+   168,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_yellow_md_hover",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   176,
+   55
+  ],
+  "nine_slice_px": [
+   26,
+   26,
+   26,
+   28
+  ],
+  "face_px": [
+   4,
+   4,
+   168,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_yellow_md_pressed",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   176,
+   55
+  ],
+  "nine_slice_px": [
+   26,
+   26,
+   26,
+   28
+  ],
+  "face_px": [
+   4,
+   4,
+   168,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_yellow_md_selected",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   176,
+   55
+  ],
+  "nine_slice_px": [
+   26,
+   26,
+   26,
+   28
+  ],
+  "face_px": [
+   4,
+   4,
+   168,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_yellow_md_disabled",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   176,
+   55
+  ],
+  "nine_slice_px": [
+   26,
+   26,
+   26,
+   28
+  ],
+  "face_px": [
+   4,
+   4,
+   168,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_yellow_md_focused",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   176,
+   55
+  ],
+  "nine_slice_px": [
+   26,
+   26,
+   26,
+   28
+  ],
+  "face_px": [
+   4,
+   4,
+   168,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_yellow_md_loading",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   176,
+   55
+  ],
+  "nine_slice_px": [
+   26,
+   26,
+   26,
+   28
+  ],
+  "face_px": [
+   4,
+   4,
+   168,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_mint_md_default",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   176,
+   55
+  ],
+  "nine_slice_px": [
+   26,
+   26,
+   26,
+   28
+  ],
+  "face_px": [
+   4,
+   4,
+   168,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_mint_md_hover",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   176,
+   55
+  ],
+  "nine_slice_px": [
+   26,
+   26,
+   26,
+   28
+  ],
+  "face_px": [
+   4,
+   4,
+   168,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_mint_md_pressed",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   176,
+   55
+  ],
+  "nine_slice_px": [
+   26,
+   26,
+   26,
+   28
+  ],
+  "face_px": [
+   4,
+   4,
+   168,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_mint_md_selected",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   176,
+   55
+  ],
+  "nine_slice_px": [
+   26,
+   26,
+   26,
+   28
+  ],
+  "face_px": [
+   4,
+   4,
+   168,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_mint_md_disabled",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   176,
+   55
+  ],
+  "nine_slice_px": [
+   26,
+   26,
+   26,
+   28
+  ],
+  "face_px": [
+   4,
+   4,
+   168,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_mint_md_focused",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   176,
+   55
+  ],
+  "nine_slice_px": [
+   26,
+   26,
+   26,
+   28
+  ],
+  "face_px": [
+   4,
+   4,
+   168,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_mint_md_loading",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   176,
+   55
+  ],
+  "nine_slice_px": [
+   26,
+   26,
+   26,
+   28
+  ],
+  "face_px": [
+   4,
+   4,
+   168,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_lavender_md_default",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   176,
+   55
+  ],
+  "nine_slice_px": [
+   26,
+   26,
+   26,
+   28
+  ],
+  "face_px": [
+   4,
+   4,
+   168,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_lavender_md_hover",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   176,
+   55
+  ],
+  "nine_slice_px": [
+   26,
+   26,
+   26,
+   28
+  ],
+  "face_px": [
+   4,
+   4,
+   168,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_lavender_md_pressed",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   176,
+   55
+  ],
+  "nine_slice_px": [
+   26,
+   26,
+   26,
+   28
+  ],
+  "face_px": [
+   4,
+   4,
+   168,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_lavender_md_selected",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   176,
+   55
+  ],
+  "nine_slice_px": [
+   26,
+   26,
+   26,
+   28
+  ],
+  "face_px": [
+   4,
+   4,
+   168,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_lavender_md_disabled",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   176,
+   55
+  ],
+  "nine_slice_px": [
+   26,
+   26,
+   26,
+   28
+  ],
+  "face_px": [
+   4,
+   4,
+   168,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_lavender_md_focused",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   176,
+   55
+  ],
+  "nine_slice_px": [
+   26,
+   26,
+   26,
+   28
+  ],
+  "face_px": [
+   4,
+   4,
+   168,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_lavender_md_loading",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   176,
+   55
+  ],
+  "nine_slice_px": [
+   26,
+   26,
+   26,
+   28
+  ],
+  "face_px": [
+   4,
+   4,
+   168,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_coral_md_default",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   176,
+   55
+  ],
+  "nine_slice_px": [
+   26,
+   26,
+   26,
+   28
+  ],
+  "face_px": [
+   4,
+   4,
+   168,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_coral_md_hover",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   176,
+   55
+  ],
+  "nine_slice_px": [
+   26,
+   26,
+   26,
+   28
+  ],
+  "face_px": [
+   4,
+   4,
+   168,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_coral_md_pressed",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   176,
+   55
+  ],
+  "nine_slice_px": [
+   26,
+   26,
+   26,
+   28
+  ],
+  "face_px": [
+   4,
+   4,
+   168,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_coral_md_selected",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   176,
+   55
+  ],
+  "nine_slice_px": [
+   26,
+   26,
+   26,
+   28
+  ],
+  "face_px": [
+   4,
+   4,
+   168,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_coral_md_disabled",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   176,
+   55
+  ],
+  "nine_slice_px": [
+   26,
+   26,
+   26,
+   28
+  ],
+  "face_px": [
+   4,
+   4,
+   168,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_coral_md_focused",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   176,
+   55
+  ],
+  "nine_slice_px": [
+   26,
+   26,
+   26,
+   28
+  ],
+  "face_px": [
+   4,
+   4,
+   168,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_coral_md_loading",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   176,
+   55
+  ],
+  "nine_slice_px": [
+   26,
+   26,
+   26,
+   28
+  ],
+  "face_px": [
+   4,
+   4,
+   168,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_peach_md_default",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   176,
+   55
+  ],
+  "nine_slice_px": [
+   26,
+   26,
+   26,
+   28
+  ],
+  "face_px": [
+   4,
+   4,
+   168,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_peach_md_hover",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   176,
+   55
+  ],
+  "nine_slice_px": [
+   26,
+   26,
+   26,
+   28
+  ],
+  "face_px": [
+   4,
+   4,
+   168,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_peach_md_pressed",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   176,
+   55
+  ],
+  "nine_slice_px": [
+   26,
+   26,
+   26,
+   28
+  ],
+  "face_px": [
+   4,
+   4,
+   168,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_peach_md_selected",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   176,
+   55
+  ],
+  "nine_slice_px": [
+   26,
+   26,
+   26,
+   28
+  ],
+  "face_px": [
+   4,
+   4,
+   168,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_peach_md_disabled",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   176,
+   55
+  ],
+  "nine_slice_px": [
+   26,
+   26,
+   26,
+   28
+  ],
+  "face_px": [
+   4,
+   4,
+   168,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_peach_md_focused",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   176,
+   55
+  ],
+  "nine_slice_px": [
+   26,
+   26,
+   26,
+   28
+  ],
+  "face_px": [
+   4,
+   4,
+   168,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_peach_md_loading",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   176,
+   55
+  ],
+  "nine_slice_px": [
+   26,
+   26,
+   26,
+   28
+  ],
+  "face_px": [
+   4,
+   4,
+   168,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_blue_md_default",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   176,
+   55
+  ],
+  "nine_slice_px": [
+   26,
+   26,
+   26,
+   28
+  ],
+  "face_px": [
+   4,
+   4,
+   168,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_blue_md_hover",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   176,
+   55
+  ],
+  "nine_slice_px": [
+   26,
+   26,
+   26,
+   28
+  ],
+  "face_px": [
+   4,
+   4,
+   168,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_blue_md_pressed",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   176,
+   55
+  ],
+  "nine_slice_px": [
+   26,
+   26,
+   26,
+   28
+  ],
+  "face_px": [
+   4,
+   4,
+   168,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_blue_md_selected",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   176,
+   55
+  ],
+  "nine_slice_px": [
+   26,
+   26,
+   26,
+   28
+  ],
+  "face_px": [
+   4,
+   4,
+   168,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_blue_md_disabled",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   176,
+   55
+  ],
+  "nine_slice_px": [
+   26,
+   26,
+   26,
+   28
+  ],
+  "face_px": [
+   4,
+   4,
+   168,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_blue_md_focused",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   176,
+   55
+  ],
+  "nine_slice_px": [
+   26,
+   26,
+   26,
+   28
+  ],
+  "face_px": [
+   4,
+   4,
+   168,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_blue_md_loading",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   176,
+   55
+  ],
+  "nine_slice_px": [
+   26,
+   26,
+   26,
+   28
+  ],
+  "face_px": [
+   4,
+   4,
+   168,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_yellow_sm_default",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   120,
+   43
+  ],
+  "nine_slice_px": [
+   20,
+   20,
+   20,
+   22
+  ],
+  "face_px": [
+   4,
+   4,
+   112,
+   32
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_yellow_sm_hover",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   120,
+   43
+  ],
+  "nine_slice_px": [
+   20,
+   20,
+   20,
+   22
+  ],
+  "face_px": [
+   4,
+   4,
+   112,
+   32
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_yellow_sm_pressed",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   120,
+   43
+  ],
+  "nine_slice_px": [
+   20,
+   20,
+   20,
+   22
+  ],
+  "face_px": [
+   4,
+   4,
+   112,
+   32
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_yellow_sm_selected",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   120,
+   43
+  ],
+  "nine_slice_px": [
+   20,
+   20,
+   20,
+   22
+  ],
+  "face_px": [
+   4,
+   4,
+   112,
+   32
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_yellow_sm_disabled",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   120,
+   43
+  ],
+  "nine_slice_px": [
+   20,
+   20,
+   20,
+   22
+  ],
+  "face_px": [
+   4,
+   4,
+   112,
+   32
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_yellow_sm_focused",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   120,
+   43
+  ],
+  "nine_slice_px": [
+   20,
+   20,
+   20,
+   22
+  ],
+  "face_px": [
+   4,
+   4,
+   112,
+   32
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_yellow_sm_loading",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   120,
+   43
+  ],
+  "nine_slice_px": [
+   20,
+   20,
+   20,
+   22
+  ],
+  "face_px": [
+   4,
+   4,
+   112,
+   32
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_mint_sm_default",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   120,
+   43
+  ],
+  "nine_slice_px": [
+   20,
+   20,
+   20,
+   22
+  ],
+  "face_px": [
+   4,
+   4,
+   112,
+   32
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_mint_sm_hover",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   120,
+   43
+  ],
+  "nine_slice_px": [
+   20,
+   20,
+   20,
+   22
+  ],
+  "face_px": [
+   4,
+   4,
+   112,
+   32
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_mint_sm_pressed",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   120,
+   43
+  ],
+  "nine_slice_px": [
+   20,
+   20,
+   20,
+   22
+  ],
+  "face_px": [
+   4,
+   4,
+   112,
+   32
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_mint_sm_selected",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   120,
+   43
+  ],
+  "nine_slice_px": [
+   20,
+   20,
+   20,
+   22
+  ],
+  "face_px": [
+   4,
+   4,
+   112,
+   32
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_mint_sm_disabled",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   120,
+   43
+  ],
+  "nine_slice_px": [
+   20,
+   20,
+   20,
+   22
+  ],
+  "face_px": [
+   4,
+   4,
+   112,
+   32
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_mint_sm_focused",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   120,
+   43
+  ],
+  "nine_slice_px": [
+   20,
+   20,
+   20,
+   22
+  ],
+  "face_px": [
+   4,
+   4,
+   112,
+   32
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_mint_sm_loading",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   120,
+   43
+  ],
+  "nine_slice_px": [
+   20,
+   20,
+   20,
+   22
+  ],
+  "face_px": [
+   4,
+   4,
+   112,
+   32
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_lavender_sm_default",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   120,
+   43
+  ],
+  "nine_slice_px": [
+   20,
+   20,
+   20,
+   22
+  ],
+  "face_px": [
+   4,
+   4,
+   112,
+   32
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_lavender_sm_hover",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   120,
+   43
+  ],
+  "nine_slice_px": [
+   20,
+   20,
+   20,
+   22
+  ],
+  "face_px": [
+   4,
+   4,
+   112,
+   32
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_lavender_sm_pressed",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   120,
+   43
+  ],
+  "nine_slice_px": [
+   20,
+   20,
+   20,
+   22
+  ],
+  "face_px": [
+   4,
+   4,
+   112,
+   32
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_lavender_sm_selected",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   120,
+   43
+  ],
+  "nine_slice_px": [
+   20,
+   20,
+   20,
+   22
+  ],
+  "face_px": [
+   4,
+   4,
+   112,
+   32
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_lavender_sm_disabled",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   120,
+   43
+  ],
+  "nine_slice_px": [
+   20,
+   20,
+   20,
+   22
+  ],
+  "face_px": [
+   4,
+   4,
+   112,
+   32
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_lavender_sm_focused",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   120,
+   43
+  ],
+  "nine_slice_px": [
+   20,
+   20,
+   20,
+   22
+  ],
+  "face_px": [
+   4,
+   4,
+   112,
+   32
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_lavender_sm_loading",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   120,
+   43
+  ],
+  "nine_slice_px": [
+   20,
+   20,
+   20,
+   22
+  ],
+  "face_px": [
+   4,
+   4,
+   112,
+   32
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_coral_sm_default",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   120,
+   43
+  ],
+  "nine_slice_px": [
+   20,
+   20,
+   20,
+   22
+  ],
+  "face_px": [
+   4,
+   4,
+   112,
+   32
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_coral_sm_hover",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   120,
+   43
+  ],
+  "nine_slice_px": [
+   20,
+   20,
+   20,
+   22
+  ],
+  "face_px": [
+   4,
+   4,
+   112,
+   32
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_coral_sm_pressed",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   120,
+   43
+  ],
+  "nine_slice_px": [
+   20,
+   20,
+   20,
+   22
+  ],
+  "face_px": [
+   4,
+   4,
+   112,
+   32
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_coral_sm_selected",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   120,
+   43
+  ],
+  "nine_slice_px": [
+   20,
+   20,
+   20,
+   22
+  ],
+  "face_px": [
+   4,
+   4,
+   112,
+   32
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_coral_sm_disabled",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   120,
+   43
+  ],
+  "nine_slice_px": [
+   20,
+   20,
+   20,
+   22
+  ],
+  "face_px": [
+   4,
+   4,
+   112,
+   32
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_coral_sm_focused",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   120,
+   43
+  ],
+  "nine_slice_px": [
+   20,
+   20,
+   20,
+   22
+  ],
+  "face_px": [
+   4,
+   4,
+   112,
+   32
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_coral_sm_loading",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   120,
+   43
+  ],
+  "nine_slice_px": [
+   20,
+   20,
+   20,
+   22
+  ],
+  "face_px": [
+   4,
+   4,
+   112,
+   32
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_peach_sm_default",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   120,
+   43
+  ],
+  "nine_slice_px": [
+   20,
+   20,
+   20,
+   22
+  ],
+  "face_px": [
+   4,
+   4,
+   112,
+   32
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_peach_sm_hover",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   120,
+   43
+  ],
+  "nine_slice_px": [
+   20,
+   20,
+   20,
+   22
+  ],
+  "face_px": [
+   4,
+   4,
+   112,
+   32
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_peach_sm_pressed",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   120,
+   43
+  ],
+  "nine_slice_px": [
+   20,
+   20,
+   20,
+   22
+  ],
+  "face_px": [
+   4,
+   4,
+   112,
+   32
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_peach_sm_selected",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   120,
+   43
+  ],
+  "nine_slice_px": [
+   20,
+   20,
+   20,
+   22
+  ],
+  "face_px": [
+   4,
+   4,
+   112,
+   32
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_peach_sm_disabled",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   120,
+   43
+  ],
+  "nine_slice_px": [
+   20,
+   20,
+   20,
+   22
+  ],
+  "face_px": [
+   4,
+   4,
+   112,
+   32
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_peach_sm_focused",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   120,
+   43
+  ],
+  "nine_slice_px": [
+   20,
+   20,
+   20,
+   22
+  ],
+  "face_px": [
+   4,
+   4,
+   112,
+   32
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_peach_sm_loading",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   120,
+   43
+  ],
+  "nine_slice_px": [
+   20,
+   20,
+   20,
+   22
+  ],
+  "face_px": [
+   4,
+   4,
+   112,
+   32
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_blue_sm_default",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   120,
+   43
+  ],
+  "nine_slice_px": [
+   20,
+   20,
+   20,
+   22
+  ],
+  "face_px": [
+   4,
+   4,
+   112,
+   32
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_blue_sm_hover",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   120,
+   43
+  ],
+  "nine_slice_px": [
+   20,
+   20,
+   20,
+   22
+  ],
+  "face_px": [
+   4,
+   4,
+   112,
+   32
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_blue_sm_pressed",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   120,
+   43
+  ],
+  "nine_slice_px": [
+   20,
+   20,
+   20,
+   22
+  ],
+  "face_px": [
+   4,
+   4,
+   112,
+   32
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_blue_sm_selected",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   120,
+   43
+  ],
+  "nine_slice_px": [
+   20,
+   20,
+   20,
+   22
+  ],
+  "face_px": [
+   4,
+   4,
+   112,
+   32
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_blue_sm_disabled",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   120,
+   43
+  ],
+  "nine_slice_px": [
+   20,
+   20,
+   20,
+   22
+  ],
+  "face_px": [
+   4,
+   4,
+   112,
+   32
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_blue_sm_focused",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   120,
+   43
+  ],
+  "nine_slice_px": [
+   20,
+   20,
+   20,
+   22
+  ],
+  "face_px": [
+   4,
+   4,
+   112,
+   32
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_primary_blue_sm_loading",
+  "category": "Buttons",
+  "group": "primary",
+  "size_px": [
+   120,
+   43
+  ],
+  "nine_slice_px": [
+   20,
+   20,
+   20,
+   22
+  ],
+  "face_px": [
+   4,
+   4,
+   112,
+   32
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_secondary_lg_default",
+  "category": "Buttons",
+  "group": "secondary",
+  "size_px": [
+   228,
+   67
+  ],
+  "nine_slice_px": [
+   32,
+   32,
+   32,
+   34
+  ],
+  "face_px": [
+   4,
+   4,
+   220,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_secondary_lg_hover",
+  "category": "Buttons",
+  "group": "secondary",
+  "size_px": [
+   228,
+   67
+  ],
+  "nine_slice_px": [
+   32,
+   32,
+   32,
+   34
+  ],
+  "face_px": [
+   4,
+   4,
+   220,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_secondary_lg_pressed",
+  "category": "Buttons",
+  "group": "secondary",
+  "size_px": [
+   228,
+   67
+  ],
+  "nine_slice_px": [
+   32,
+   32,
+   32,
+   34
+  ],
+  "face_px": [
+   4,
+   4,
+   220,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_secondary_lg_selected",
+  "category": "Buttons",
+  "group": "secondary",
+  "size_px": [
+   228,
+   67
+  ],
+  "nine_slice_px": [
+   32,
+   32,
+   32,
+   34
+  ],
+  "face_px": [
+   4,
+   4,
+   220,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_secondary_lg_disabled",
+  "category": "Buttons",
+  "group": "secondary",
+  "size_px": [
+   228,
+   67
+  ],
+  "nine_slice_px": [
+   32,
+   32,
+   32,
+   34
+  ],
+  "face_px": [
+   4,
+   4,
+   220,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_secondary_lg_focused",
+  "category": "Buttons",
+  "group": "secondary",
+  "size_px": [
+   228,
+   67
+  ],
+  "nine_slice_px": [
+   32,
+   32,
+   32,
+   34
+  ],
+  "face_px": [
+   4,
+   4,
+   220,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_secondary_lg_loading",
+  "category": "Buttons",
+  "group": "secondary",
+  "size_px": [
+   228,
+   67
+  ],
+  "nine_slice_px": [
+   32,
+   32,
+   32,
+   34
+  ],
+  "face_px": [
+   4,
+   4,
+   220,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_secondary_md_default",
+  "category": "Buttons",
+  "group": "secondary",
+  "size_px": [
+   176,
+   55
+  ],
+  "nine_slice_px": [
+   26,
+   26,
+   26,
+   28
+  ],
+  "face_px": [
+   4,
+   4,
+   168,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_secondary_md_hover",
+  "category": "Buttons",
+  "group": "secondary",
+  "size_px": [
+   176,
+   55
+  ],
+  "nine_slice_px": [
+   26,
+   26,
+   26,
+   28
+  ],
+  "face_px": [
+   4,
+   4,
+   168,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_secondary_md_pressed",
+  "category": "Buttons",
+  "group": "secondary",
+  "size_px": [
+   176,
+   55
+  ],
+  "nine_slice_px": [
+   26,
+   26,
+   26,
+   28
+  ],
+  "face_px": [
+   4,
+   4,
+   168,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_secondary_md_selected",
+  "category": "Buttons",
+  "group": "secondary",
+  "size_px": [
+   176,
+   55
+  ],
+  "nine_slice_px": [
+   26,
+   26,
+   26,
+   28
+  ],
+  "face_px": [
+   4,
+   4,
+   168,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_secondary_md_disabled",
+  "category": "Buttons",
+  "group": "secondary",
+  "size_px": [
+   176,
+   55
+  ],
+  "nine_slice_px": [
+   26,
+   26,
+   26,
+   28
+  ],
+  "face_px": [
+   4,
+   4,
+   168,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_secondary_md_focused",
+  "category": "Buttons",
+  "group": "secondary",
+  "size_px": [
+   176,
+   55
+  ],
+  "nine_slice_px": [
+   26,
+   26,
+   26,
+   28
+  ],
+  "face_px": [
+   4,
+   4,
+   168,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_secondary_md_loading",
+  "category": "Buttons",
+  "group": "secondary",
+  "size_px": [
+   176,
+   55
+  ],
+  "nine_slice_px": [
+   26,
+   26,
+   26,
+   28
+  ],
+  "face_px": [
+   4,
+   4,
+   168,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_secondary_sm_default",
+  "category": "Buttons",
+  "group": "secondary",
+  "size_px": [
+   120,
+   43
+  ],
+  "nine_slice_px": [
+   20,
+   20,
+   20,
+   22
+  ],
+  "face_px": [
+   4,
+   4,
+   112,
+   32
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_secondary_sm_hover",
+  "category": "Buttons",
+  "group": "secondary",
+  "size_px": [
+   120,
+   43
+  ],
+  "nine_slice_px": [
+   20,
+   20,
+   20,
+   22
+  ],
+  "face_px": [
+   4,
+   4,
+   112,
+   32
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_secondary_sm_pressed",
+  "category": "Buttons",
+  "group": "secondary",
+  "size_px": [
+   120,
+   43
+  ],
+  "nine_slice_px": [
+   20,
+   20,
+   20,
+   22
+  ],
+  "face_px": [
+   4,
+   4,
+   112,
+   32
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_secondary_sm_selected",
+  "category": "Buttons",
+  "group": "secondary",
+  "size_px": [
+   120,
+   43
+  ],
+  "nine_slice_px": [
+   20,
+   20,
+   20,
+   22
+  ],
+  "face_px": [
+   4,
+   4,
+   112,
+   32
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_secondary_sm_disabled",
+  "category": "Buttons",
+  "group": "secondary",
+  "size_px": [
+   120,
+   43
+  ],
+  "nine_slice_px": [
+   20,
+   20,
+   20,
+   22
+  ],
+  "face_px": [
+   4,
+   4,
+   112,
+   32
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_secondary_sm_focused",
+  "category": "Buttons",
+  "group": "secondary",
+  "size_px": [
+   120,
+   43
+  ],
+  "nine_slice_px": [
+   20,
+   20,
+   20,
+   22
+  ],
+  "face_px": [
+   4,
+   4,
+   112,
+   32
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_secondary_sm_loading",
+  "category": "Buttons",
+  "group": "secondary",
+  "size_px": [
+   120,
+   43
+  ],
+  "nine_slice_px": [
+   20,
+   20,
+   20,
+   22
+  ],
+  "face_px": [
+   4,
+   4,
+   112,
+   32
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_tertiary_md_hover",
+  "category": "Buttons",
+  "group": "tertiary",
+  "size_px": [
+   176,
+   55
+  ],
+  "nine_slice_px": [
+   26,
+   26,
+   26,
+   28
+  ],
+  "face_px": [
+   4,
+   4,
+   168,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_tertiary_md_pressed",
+  "category": "Buttons",
+  "group": "tertiary",
+  "size_px": [
+   176,
+   55
+  ],
+  "nine_slice_px": [
+   26,
+   26,
+   26,
+   28
+  ],
+  "face_px": [
+   4,
+   4,
+   168,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_tertiary_md_selected",
+  "category": "Buttons",
+  "group": "tertiary",
+  "size_px": [
+   176,
+   55
+  ],
+  "nine_slice_px": [
+   26,
+   26,
+   26,
+   28
+  ],
+  "face_px": [
+   4,
+   4,
+   168,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_tertiary_md_focused",
+  "category": "Buttons",
+  "group": "tertiary",
+  "size_px": [
+   176,
+   55
+  ],
+  "nine_slice_px": [
+   26,
+   26,
+   26,
+   28
+  ],
+  "face_px": [
+   4,
+   4,
+   168,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_text_hover",
+  "category": "Buttons",
+  "group": "text",
+  "size_px": [
+   128,
+   40
+  ],
+  "nine_slice_px": [
+   16,
+   20,
+   16,
+   19
+  ]
+ },
+ {
+  "name": "button_text_focused",
+  "category": "Buttons",
+  "group": "text",
+  "size_px": [
+   128,
+   40
+  ],
+  "nine_slice_px": [
+   16,
+   20,
+   16,
+   19
+  ]
+ },
+ {
+  "name": "button_round_yellow_default",
+  "category": "Buttons",
+  "group": "icon_round",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_round_yellow_hover",
+  "category": "Buttons",
+  "group": "icon_round",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_round_yellow_pressed",
+  "category": "Buttons",
+  "group": "icon_round",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_round_yellow_disabled",
+  "category": "Buttons",
+  "group": "icon_round",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_round_yellow_focused",
+  "category": "Buttons",
+  "group": "icon_round",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_round_mint_default",
+  "category": "Buttons",
+  "group": "icon_round",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_round_mint_hover",
+  "category": "Buttons",
+  "group": "icon_round",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_round_mint_pressed",
+  "category": "Buttons",
+  "group": "icon_round",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_round_mint_disabled",
+  "category": "Buttons",
+  "group": "icon_round",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_round_mint_focused",
+  "category": "Buttons",
+  "group": "icon_round",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_round_lavender_default",
+  "category": "Buttons",
+  "group": "icon_round",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_round_lavender_hover",
+  "category": "Buttons",
+  "group": "icon_round",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_round_lavender_pressed",
+  "category": "Buttons",
+  "group": "icon_round",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_round_lavender_disabled",
+  "category": "Buttons",
+  "group": "icon_round",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_round_lavender_focused",
+  "category": "Buttons",
+  "group": "icon_round",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_round_coral_default",
+  "category": "Buttons",
+  "group": "icon_round",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_round_coral_hover",
+  "category": "Buttons",
+  "group": "icon_round",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_round_coral_pressed",
+  "category": "Buttons",
+  "group": "icon_round",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_round_coral_disabled",
+  "category": "Buttons",
+  "group": "icon_round",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_round_coral_focused",
+  "category": "Buttons",
+  "group": "icon_round",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_round_peach_default",
+  "category": "Buttons",
+  "group": "icon_round",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_round_peach_hover",
+  "category": "Buttons",
+  "group": "icon_round",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_round_peach_pressed",
+  "category": "Buttons",
+  "group": "icon_round",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_round_peach_disabled",
+  "category": "Buttons",
+  "group": "icon_round",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_round_peach_focused",
+  "category": "Buttons",
+  "group": "icon_round",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_round_blue_default",
+  "category": "Buttons",
+  "group": "icon_round",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_round_blue_hover",
+  "category": "Buttons",
+  "group": "icon_round",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_round_blue_pressed",
+  "category": "Buttons",
+  "group": "icon_round",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_round_blue_disabled",
+  "category": "Buttons",
+  "group": "icon_round",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_round_blue_focused",
+  "category": "Buttons",
+  "group": "icon_round",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_round_white_default",
+  "category": "Buttons",
+  "group": "icon_round",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_round_white_hover",
+  "category": "Buttons",
+  "group": "icon_round",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_round_white_pressed",
+  "category": "Buttons",
+  "group": "icon_round",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_round_white_disabled",
+  "category": "Buttons",
+  "group": "icon_round",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_round_white_focused",
+  "category": "Buttons",
+  "group": "icon_round",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_round36_yellow_default",
+  "category": "Buttons",
+  "group": "icon_compact",
+  "size_px": [
+   44,
+   47
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   36,
+   36
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_round36_yellow_pressed",
+  "category": "Buttons",
+  "group": "icon_compact",
+  "size_px": [
+   44,
+   47
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   36,
+   36
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_round36_mint_default",
+  "category": "Buttons",
+  "group": "icon_compact",
+  "size_px": [
+   44,
+   47
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   36,
+   36
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_round36_mint_pressed",
+  "category": "Buttons",
+  "group": "icon_compact",
+  "size_px": [
+   44,
+   47
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   36,
+   36
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_round36_lavender_default",
+  "category": "Buttons",
+  "group": "icon_compact",
+  "size_px": [
+   44,
+   47
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   36,
+   36
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_round36_lavender_pressed",
+  "category": "Buttons",
+  "group": "icon_compact",
+  "size_px": [
+   44,
+   47
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   36,
+   36
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_round36_coral_default",
+  "category": "Buttons",
+  "group": "icon_compact",
+  "size_px": [
+   44,
+   47
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   36,
+   36
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_round36_coral_pressed",
+  "category": "Buttons",
+  "group": "icon_compact",
+  "size_px": [
+   44,
+   47
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   36,
+   36
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_round36_peach_default",
+  "category": "Buttons",
+  "group": "icon_compact",
+  "size_px": [
+   44,
+   47
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   36,
+   36
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_round36_peach_pressed",
+  "category": "Buttons",
+  "group": "icon_compact",
+  "size_px": [
+   44,
+   47
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   36,
+   36
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_round36_blue_default",
+  "category": "Buttons",
+  "group": "icon_compact",
+  "size_px": [
+   44,
+   47
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   36,
+   36
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_round36_blue_pressed",
+  "category": "Buttons",
+  "group": "icon_compact",
+  "size_px": [
+   44,
+   47
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   36,
+   36
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_round36_white_default",
+  "category": "Buttons",
+  "group": "icon_compact",
+  "size_px": [
+   44,
+   47
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   36,
+   36
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_round36_white_pressed",
+  "category": "Buttons",
+  "group": "icon_compact",
+  "size_px": [
+   44,
+   47
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   36,
+   36
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_square_yellow_default",
+  "category": "Buttons",
+  "group": "icon_square",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_square_yellow_pressed",
+  "category": "Buttons",
+  "group": "icon_square",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_square_mint_default",
+  "category": "Buttons",
+  "group": "icon_square",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_square_mint_pressed",
+  "category": "Buttons",
+  "group": "icon_square",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_square_lavender_default",
+  "category": "Buttons",
+  "group": "icon_square",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_square_lavender_pressed",
+  "category": "Buttons",
+  "group": "icon_square",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_square_coral_default",
+  "category": "Buttons",
+  "group": "icon_square",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_square_coral_pressed",
+  "category": "Buttons",
+  "group": "icon_square",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_square_peach_default",
+  "category": "Buttons",
+  "group": "icon_square",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_square_peach_pressed",
+  "category": "Buttons",
+  "group": "icon_square",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_square_blue_default",
+  "category": "Buttons",
+  "group": "icon_square",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_square_blue_pressed",
+  "category": "Buttons",
+  "group": "icon_square",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_square_white_default",
+  "category": "Buttons",
+  "group": "icon_square",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_square_white_pressed",
+  "category": "Buttons",
+  "group": "icon_square",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_icon_close_default",
+  "category": "Buttons",
+  "group": "icon_glyph",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_icon_close_pressed",
+  "category": "Buttons",
+  "group": "icon_glyph",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_icon_close_disabled",
+  "category": "Buttons",
+  "group": "icon_glyph",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_icon_back_default",
+  "category": "Buttons",
+  "group": "icon_glyph",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_icon_back_pressed",
+  "category": "Buttons",
+  "group": "icon_glyph",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_icon_back_disabled",
+  "category": "Buttons",
+  "group": "icon_glyph",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_icon_forward_default",
+  "category": "Buttons",
+  "group": "icon_glyph",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_icon_forward_pressed",
+  "category": "Buttons",
+  "group": "icon_glyph",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_icon_forward_disabled",
+  "category": "Buttons",
+  "group": "icon_glyph",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_icon_confirm_default",
+  "category": "Buttons",
+  "group": "icon_glyph",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_icon_confirm_pressed",
+  "category": "Buttons",
+  "group": "icon_glyph",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_icon_confirm_disabled",
+  "category": "Buttons",
+  "group": "icon_glyph",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_icon_cancel_default",
+  "category": "Buttons",
+  "group": "icon_glyph",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_icon_cancel_pressed",
+  "category": "Buttons",
+  "group": "icon_glyph",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_icon_cancel_disabled",
+  "category": "Buttons",
+  "group": "icon_glyph",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_icon_pause_default",
+  "category": "Buttons",
+  "group": "icon_glyph",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_icon_pause_pressed",
+  "category": "Buttons",
+  "group": "icon_glyph",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_icon_pause_disabled",
+  "category": "Buttons",
+  "group": "icon_glyph",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_icon_play_default",
+  "category": "Buttons",
+  "group": "icon_glyph",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_icon_play_pressed",
+  "category": "Buttons",
+  "group": "icon_glyph",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_icon_play_disabled",
+  "category": "Buttons",
+  "group": "icon_glyph",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_icon_settings_default",
+  "category": "Buttons",
+  "group": "icon_glyph",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_icon_settings_pressed",
+  "category": "Buttons",
+  "group": "icon_glyph",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_icon_settings_disabled",
+  "category": "Buttons",
+  "group": "icon_glyph",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_icon_menu_default",
+  "category": "Buttons",
+  "group": "icon_glyph",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_icon_menu_pressed",
+  "category": "Buttons",
+  "group": "icon_glyph",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_icon_menu_disabled",
+  "category": "Buttons",
+  "group": "icon_glyph",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_icon_home_default",
+  "category": "Buttons",
+  "group": "icon_glyph",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_icon_home_pressed",
+  "category": "Buttons",
+  "group": "icon_glyph",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_icon_home_disabled",
+  "category": "Buttons",
+  "group": "icon_glyph",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_icon_info_default",
+  "category": "Buttons",
+  "group": "icon_glyph",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_icon_info_pressed",
+  "category": "Buttons",
+  "group": "icon_glyph",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_icon_info_disabled",
+  "category": "Buttons",
+  "group": "icon_glyph",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_icon_help_default",
+  "category": "Buttons",
+  "group": "icon_glyph",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_icon_help_pressed",
+  "category": "Buttons",
+  "group": "icon_glyph",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_icon_help_disabled",
+  "category": "Buttons",
+  "group": "icon_glyph",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_icon_shop_default",
+  "category": "Buttons",
+  "group": "icon_glyph",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_icon_shop_pressed",
+  "category": "Buttons",
+  "group": "icon_glyph",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_icon_shop_disabled",
+  "category": "Buttons",
+  "group": "icon_glyph",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_icon_sound_on_default",
+  "category": "Buttons",
+  "group": "icon_glyph",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_icon_sound_on_pressed",
+  "category": "Buttons",
+  "group": "icon_glyph",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_icon_sound_on_disabled",
+  "category": "Buttons",
+  "group": "icon_glyph",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_icon_sound_off_default",
+  "category": "Buttons",
+  "group": "icon_glyph",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_icon_sound_off_pressed",
+  "category": "Buttons",
+  "group": "icon_glyph",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_icon_sound_off_disabled",
+  "category": "Buttons",
+  "group": "icon_glyph",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_icon_plus_default",
+  "category": "Buttons",
+  "group": "icon_glyph",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_icon_plus_pressed",
+  "category": "Buttons",
+  "group": "icon_glyph",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_icon_plus_disabled",
+  "category": "Buttons",
+  "group": "icon_glyph",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_icon_restart_default",
+  "category": "Buttons",
+  "group": "icon_glyph",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_icon_restart_pressed",
+  "category": "Buttons",
+  "group": "icon_glyph",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_icon_restart_disabled",
+  "category": "Buttons",
+  "group": "icon_glyph",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_icon_share_default",
+  "category": "Buttons",
+  "group": "icon_glyph",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_icon_share_pressed",
+  "category": "Buttons",
+  "group": "icon_glyph",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_icon_share_disabled",
+  "category": "Buttons",
+  "group": "icon_glyph",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_icon_leaderboard_default",
+  "category": "Buttons",
+  "group": "icon_glyph",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_icon_leaderboard_pressed",
+  "category": "Buttons",
+  "group": "icon_glyph",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_icon_leaderboard_disabled",
+  "category": "Buttons",
+  "group": "icon_glyph",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_icon_profile_default",
+  "category": "Buttons",
+  "group": "icon_glyph",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_icon_profile_pressed",
+  "category": "Buttons",
+  "group": "icon_glyph",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_icon_profile_disabled",
+  "category": "Buttons",
+  "group": "icon_glyph",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   44,
+   44
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_confirm_round56_default",
+  "category": "Buttons",
+  "group": "confirm_cancel",
+  "size_px": [
+   64,
+   67
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   56,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_confirm_round56_pressed",
+  "category": "Buttons",
+  "group": "confirm_cancel",
+  "size_px": [
+   64,
+   67
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   56,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_cancel_round56_default",
+  "category": "Buttons",
+  "group": "confirm_cancel",
+  "size_px": [
+   64,
+   67
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   56,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_cancel_round56_pressed",
+  "category": "Buttons",
+  "group": "confirm_cancel",
+  "size_px": [
+   64,
+   67
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   56,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_fab_yellow_default",
+  "category": "Buttons",
+  "group": "fab",
+  "size_px": [
+   72,
+   75
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   64,
+   64
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_fab_yellow_pressed",
+  "category": "Buttons",
+  "group": "fab",
+  "size_px": [
+   72,
+   75
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   64,
+   64
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_fab_mint_default",
+  "category": "Buttons",
+  "group": "fab",
+  "size_px": [
+   72,
+   75
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   64,
+   64
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_fab_mint_pressed",
+  "category": "Buttons",
+  "group": "fab",
+  "size_px": [
+   72,
+   75
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   64,
+   64
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_fab_coral_default",
+  "category": "Buttons",
+  "group": "fab",
+  "size_px": [
+   72,
+   75
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   64,
+   64
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_fab_coral_pressed",
+  "category": "Buttons",
+  "group": "fab",
+  "size_px": [
+   72,
+   75
+  ],
+  "nine_slice_px": null,
+  "face_px": [
+   4,
+   4,
+   64,
+   64
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_iconleft_yellow_default",
+  "category": "Buttons",
+  "group": "icon_text",
+  "size_px": [
+   228,
+   67
+  ],
+  "nine_slice_px": [
+   32,
+   32,
+   32,
+   34
+  ],
+  "face_px": [
+   4,
+   4,
+   220,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_iconleft_yellow_hover",
+  "category": "Buttons",
+  "group": "icon_text",
+  "size_px": [
+   228,
+   67
+  ],
+  "nine_slice_px": [
+   32,
+   32,
+   32,
+   34
+  ],
+  "face_px": [
+   4,
+   4,
+   220,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_iconleft_yellow_pressed",
+  "category": "Buttons",
+  "group": "icon_text",
+  "size_px": [
+   228,
+   67
+  ],
+  "nine_slice_px": [
+   32,
+   32,
+   32,
+   34
+  ],
+  "face_px": [
+   4,
+   4,
+   220,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_iconleft_yellow_disabled",
+  "category": "Buttons",
+  "group": "icon_text",
+  "size_px": [
+   228,
+   67
+  ],
+  "nine_slice_px": [
+   32,
+   32,
+   32,
+   34
+  ],
+  "face_px": [
+   4,
+   4,
+   220,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_iconleft_mint_default",
+  "category": "Buttons",
+  "group": "icon_text",
+  "size_px": [
+   228,
+   67
+  ],
+  "nine_slice_px": [
+   32,
+   32,
+   32,
+   34
+  ],
+  "face_px": [
+   4,
+   4,
+   220,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_iconleft_mint_hover",
+  "category": "Buttons",
+  "group": "icon_text",
+  "size_px": [
+   228,
+   67
+  ],
+  "nine_slice_px": [
+   32,
+   32,
+   32,
+   34
+  ],
+  "face_px": [
+   4,
+   4,
+   220,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_iconleft_mint_pressed",
+  "category": "Buttons",
+  "group": "icon_text",
+  "size_px": [
+   228,
+   67
+  ],
+  "nine_slice_px": [
+   32,
+   32,
+   32,
+   34
+  ],
+  "face_px": [
+   4,
+   4,
+   220,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_iconleft_mint_disabled",
+  "category": "Buttons",
+  "group": "icon_text",
+  "size_px": [
+   228,
+   67
+  ],
+  "nine_slice_px": [
+   32,
+   32,
+   32,
+   34
+  ],
+  "face_px": [
+   4,
+   4,
+   220,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_iconleft_lavender_default",
+  "category": "Buttons",
+  "group": "icon_text",
+  "size_px": [
+   228,
+   67
+  ],
+  "nine_slice_px": [
+   32,
+   32,
+   32,
+   34
+  ],
+  "face_px": [
+   4,
+   4,
+   220,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_iconleft_lavender_hover",
+  "category": "Buttons",
+  "group": "icon_text",
+  "size_px": [
+   228,
+   67
+  ],
+  "nine_slice_px": [
+   32,
+   32,
+   32,
+   34
+  ],
+  "face_px": [
+   4,
+   4,
+   220,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_iconleft_lavender_pressed",
+  "category": "Buttons",
+  "group": "icon_text",
+  "size_px": [
+   228,
+   67
+  ],
+  "nine_slice_px": [
+   32,
+   32,
+   32,
+   34
+  ],
+  "face_px": [
+   4,
+   4,
+   220,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_iconleft_lavender_disabled",
+  "category": "Buttons",
+  "group": "icon_text",
+  "size_px": [
+   228,
+   67
+  ],
+  "nine_slice_px": [
+   32,
+   32,
+   32,
+   34
+  ],
+  "face_px": [
+   4,
+   4,
+   220,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_iconleft_coral_default",
+  "category": "Buttons",
+  "group": "icon_text",
+  "size_px": [
+   228,
+   67
+  ],
+  "nine_slice_px": [
+   32,
+   32,
+   32,
+   34
+  ],
+  "face_px": [
+   4,
+   4,
+   220,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_iconleft_coral_hover",
+  "category": "Buttons",
+  "group": "icon_text",
+  "size_px": [
+   228,
+   67
+  ],
+  "nine_slice_px": [
+   32,
+   32,
+   32,
+   34
+  ],
+  "face_px": [
+   4,
+   4,
+   220,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_iconleft_coral_pressed",
+  "category": "Buttons",
+  "group": "icon_text",
+  "size_px": [
+   228,
+   67
+  ],
+  "nine_slice_px": [
+   32,
+   32,
+   32,
+   34
+  ],
+  "face_px": [
+   4,
+   4,
+   220,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_iconleft_coral_disabled",
+  "category": "Buttons",
+  "group": "icon_text",
+  "size_px": [
+   228,
+   67
+  ],
+  "nine_slice_px": [
+   32,
+   32,
+   32,
+   34
+  ],
+  "face_px": [
+   4,
+   4,
+   220,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_iconleft_peach_default",
+  "category": "Buttons",
+  "group": "icon_text",
+  "size_px": [
+   228,
+   67
+  ],
+  "nine_slice_px": [
+   32,
+   32,
+   32,
+   34
+  ],
+  "face_px": [
+   4,
+   4,
+   220,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_iconleft_peach_hover",
+  "category": "Buttons",
+  "group": "icon_text",
+  "size_px": [
+   228,
+   67
+  ],
+  "nine_slice_px": [
+   32,
+   32,
+   32,
+   34
+  ],
+  "face_px": [
+   4,
+   4,
+   220,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_iconleft_peach_pressed",
+  "category": "Buttons",
+  "group": "icon_text",
+  "size_px": [
+   228,
+   67
+  ],
+  "nine_slice_px": [
+   32,
+   32,
+   32,
+   34
+  ],
+  "face_px": [
+   4,
+   4,
+   220,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_iconleft_peach_disabled",
+  "category": "Buttons",
+  "group": "icon_text",
+  "size_px": [
+   228,
+   67
+  ],
+  "nine_slice_px": [
+   32,
+   32,
+   32,
+   34
+  ],
+  "face_px": [
+   4,
+   4,
+   220,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_iconleft_blue_default",
+  "category": "Buttons",
+  "group": "icon_text",
+  "size_px": [
+   228,
+   67
+  ],
+  "nine_slice_px": [
+   32,
+   32,
+   32,
+   34
+  ],
+  "face_px": [
+   4,
+   4,
+   220,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_iconleft_blue_hover",
+  "category": "Buttons",
+  "group": "icon_text",
+  "size_px": [
+   228,
+   67
+  ],
+  "nine_slice_px": [
+   32,
+   32,
+   32,
+   34
+  ],
+  "face_px": [
+   4,
+   4,
+   220,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_iconleft_blue_pressed",
+  "category": "Buttons",
+  "group": "icon_text",
+  "size_px": [
+   228,
+   67
+  ],
+  "nine_slice_px": [
+   32,
+   32,
+   32,
+   34
+  ],
+  "face_px": [
+   4,
+   4,
+   220,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_iconleft_blue_disabled",
+  "category": "Buttons",
+  "group": "icon_text",
+  "size_px": [
+   228,
+   67
+  ],
+  "nine_slice_px": [
+   32,
+   32,
+   32,
+   34
+  ],
+  "face_px": [
+   4,
+   4,
+   220,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_buy_default",
+  "category": "Buttons",
+  "group": "buy",
+  "size_px": [
+   228,
+   67
+  ],
+  "nine_slice_px": [
+   32,
+   32,
+   32,
+   34
+  ],
+  "face_px": [
+   4,
+   4,
+   220,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_buy_hover",
+  "category": "Buttons",
+  "group": "buy",
+  "size_px": [
+   228,
+   67
+  ],
+  "nine_slice_px": [
+   32,
+   32,
+   32,
+   34
+  ],
+  "face_px": [
+   4,
+   4,
+   220,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_buy_pressed",
+  "category": "Buttons",
+  "group": "buy",
+  "size_px": [
+   228,
+   67
+  ],
+  "nine_slice_px": [
+   32,
+   32,
+   32,
+   34
+  ],
+  "face_px": [
+   4,
+   4,
+   220,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_buy_disabled",
+  "category": "Buttons",
+  "group": "buy",
+  "size_px": [
+   228,
+   67
+  ],
+  "nine_slice_px": [
+   32,
+   32,
+   32,
+   34
+  ],
+  "face_px": [
+   4,
+   4,
+   220,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_upgrade_default",
+  "category": "Buttons",
+  "group": "upgrade",
+  "size_px": [
+   228,
+   67
+  ],
+  "nine_slice_px": [
+   32,
+   32,
+   32,
+   34
+  ],
+  "face_px": [
+   4,
+   4,
+   220,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_upgrade_hover",
+  "category": "Buttons",
+  "group": "upgrade",
+  "size_px": [
+   228,
+   67
+  ],
+  "nine_slice_px": [
+   32,
+   32,
+   32,
+   34
+  ],
+  "face_px": [
+   4,
+   4,
+   220,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_upgrade_pressed",
+  "category": "Buttons",
+  "group": "upgrade",
+  "size_px": [
+   228,
+   67
+  ],
+  "nine_slice_px": [
+   32,
+   32,
+   32,
+   34
+  ],
+  "face_px": [
+   4,
+   4,
+   220,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_upgrade_disabled",
+  "category": "Buttons",
+  "group": "upgrade",
+  "size_px": [
+   228,
+   67
+  ],
+  "nine_slice_px": [
+   32,
+   32,
+   32,
+   34
+  ],
+  "face_px": [
+   4,
+   4,
+   220,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_unlocked_default",
+  "category": "Buttons",
+  "group": "unlocked",
+  "size_px": [
+   228,
+   67
+  ],
+  "nine_slice_px": [
+   32,
+   32,
+   32,
+   34
+  ],
+  "face_px": [
+   4,
+   4,
+   220,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_unlocked_hover",
+  "category": "Buttons",
+  "group": "unlocked",
+  "size_px": [
+   228,
+   67
+  ],
+  "nine_slice_px": [
+   32,
+   32,
+   32,
+   34
+  ],
+  "face_px": [
+   4,
+   4,
+   220,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_unlocked_pressed",
+  "category": "Buttons",
+  "group": "unlocked",
+  "size_px": [
+   228,
+   67
+  ],
+  "nine_slice_px": [
+   32,
+   32,
+   32,
+   34
+  ],
+  "face_px": [
+   4,
+   4,
+   220,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_unlocked_disabled",
+  "category": "Buttons",
+  "group": "unlocked",
+  "size_px": [
+   228,
+   67
+  ],
+  "nine_slice_px": [
+   32,
+   32,
+   32,
+   34
+  ],
+  "face_px": [
+   4,
+   4,
+   220,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_locked_default",
+  "category": "Buttons",
+  "group": "locked",
+  "size_px": [
+   228,
+   67
+  ],
+  "nine_slice_px": [
+   32,
+   32,
+   32,
+   34
+  ],
+  "face_px": [
+   4,
+   4,
+   220,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_locked_hover",
+  "category": "Buttons",
+  "group": "locked",
+  "size_px": [
+   228,
+   67
+  ],
+  "nine_slice_px": [
+   32,
+   32,
+   32,
+   34
+  ],
+  "face_px": [
+   4,
+   4,
+   220,
+   56
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_cta_yellow_default",
+  "category": "Buttons",
+  "group": "cta",
+  "size_px": [
+   308,
+   83
+  ],
+  "nine_slice_px": [
+   40,
+   40,
+   40,
+   42
+  ],
+  "face_px": [
+   4,
+   4,
+   300,
+   72
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_cta_yellow_hover",
+  "category": "Buttons",
+  "group": "cta",
+  "size_px": [
+   308,
+   83
+  ],
+  "nine_slice_px": [
+   40,
+   40,
+   40,
+   42
+  ],
+  "face_px": [
+   4,
+   4,
+   300,
+   72
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_cta_yellow_pressed",
+  "category": "Buttons",
+  "group": "cta",
+  "size_px": [
+   308,
+   83
+  ],
+  "nine_slice_px": [
+   40,
+   40,
+   40,
+   42
+  ],
+  "face_px": [
+   4,
+   4,
+   300,
+   72
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_cta_yellow_disabled",
+  "category": "Buttons",
+  "group": "cta",
+  "size_px": [
+   308,
+   83
+  ],
+  "nine_slice_px": [
+   40,
+   40,
+   40,
+   42
+  ],
+  "face_px": [
+   4,
+   4,
+   300,
+   72
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_cta_mint_default",
+  "category": "Buttons",
+  "group": "cta",
+  "size_px": [
+   308,
+   83
+  ],
+  "nine_slice_px": [
+   40,
+   40,
+   40,
+   42
+  ],
+  "face_px": [
+   4,
+   4,
+   300,
+   72
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_cta_mint_hover",
+  "category": "Buttons",
+  "group": "cta",
+  "size_px": [
+   308,
+   83
+  ],
+  "nine_slice_px": [
+   40,
+   40,
+   40,
+   42
+  ],
+  "face_px": [
+   4,
+   4,
+   300,
+   72
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_cta_mint_pressed",
+  "category": "Buttons",
+  "group": "cta",
+  "size_px": [
+   308,
+   83
+  ],
+  "nine_slice_px": [
+   40,
+   40,
+   40,
+   42
+  ],
+  "face_px": [
+   4,
+   4,
+   300,
+   72
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_cta_mint_disabled",
+  "category": "Buttons",
+  "group": "cta",
+  "size_px": [
+   308,
+   83
+  ],
+  "nine_slice_px": [
+   40,
+   40,
+   40,
+   42
+  ],
+  "face_px": [
+   4,
+   4,
+   300,
+   72
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_cta_coral_default",
+  "category": "Buttons",
+  "group": "cta",
+  "size_px": [
+   308,
+   83
+  ],
+  "nine_slice_px": [
+   40,
+   40,
+   40,
+   42
+  ],
+  "face_px": [
+   4,
+   4,
+   300,
+   72
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_cta_coral_hover",
+  "category": "Buttons",
+  "group": "cta",
+  "size_px": [
+   308,
+   83
+  ],
+  "nine_slice_px": [
+   40,
+   40,
+   40,
+   42
+  ],
+  "face_px": [
+   4,
+   4,
+   300,
+   72
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_cta_coral_pressed",
+  "category": "Buttons",
+  "group": "cta",
+  "size_px": [
+   308,
+   83
+  ],
+  "nine_slice_px": [
+   40,
+   40,
+   40,
+   42
+  ],
+  "face_px": [
+   4,
+   4,
+   300,
+   72
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_cta_coral_disabled",
+  "category": "Buttons",
+  "group": "cta",
+  "size_px": [
+   308,
+   83
+  ],
+  "nine_slice_px": [
+   40,
+   40,
+   40,
+   42
+  ],
+  "face_px": [
+   4,
+   4,
+   300,
+   72
+  ],
+  "pressed_offset_y": 3
+ },
+ {
+  "name": "button_split_main_yellow_default",
+  "category": "Buttons",
+  "group": "split",
+  "size_px": [
+   176,
+   55
+  ],
+  "nine_slice_px": [
+   26,
+   26,
+   8,
+   28
+  ]
+ },
+ {
+  "name": "button_split_toggle_yellow_default",
+  "category": "Buttons",
+  "group": "split",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "button_split_main_yellow_hover",
+  "category": "Buttons",
+  "group": "split",
+  "size_px": [
+   176,
+   55
+  ],
+  "nine_slice_px": [
+   26,
+   26,
+   8,
+   28
+  ]
+ },
+ {
+  "name": "button_split_toggle_yellow_hover",
+  "category": "Buttons",
+  "group": "split",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "button_split_main_yellow_pressed",
+  "category": "Buttons",
+  "group": "split",
+  "size_px": [
+   176,
+   55
+  ],
+  "nine_slice_px": [
+   26,
+   26,
+   8,
+   28
+  ]
+ },
+ {
+  "name": "button_split_toggle_yellow_pressed",
+  "category": "Buttons",
+  "group": "split",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "button_split_main_lavender_default",
+  "category": "Buttons",
+  "group": "split",
+  "size_px": [
+   176,
+   55
+  ],
+  "nine_slice_px": [
+   26,
+   26,
+   8,
+   28
+  ]
+ },
+ {
+  "name": "button_split_toggle_lavender_default",
+  "category": "Buttons",
+  "group": "split",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "button_split_main_lavender_hover",
+  "category": "Buttons",
+  "group": "split",
+  "size_px": [
+   176,
+   55
+  ],
+  "nine_slice_px": [
+   26,
+   26,
+   8,
+   28
+  ]
+ },
+ {
+  "name": "button_split_toggle_lavender_hover",
+  "category": "Buttons",
+  "group": "split",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "button_split_main_lavender_pressed",
+  "category": "Buttons",
+  "group": "split",
+  "size_px": [
+   176,
+   55
+  ],
+  "nine_slice_px": [
+   26,
+   26,
+   8,
+   28
+  ]
+ },
+ {
+  "name": "button_split_toggle_lavender_pressed",
+  "category": "Buttons",
+  "group": "split",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "button_split_main_mint_default",
+  "category": "Buttons",
+  "group": "split",
+  "size_px": [
+   176,
+   55
+  ],
+  "nine_slice_px": [
+   26,
+   26,
+   8,
+   28
+  ]
+ },
+ {
+  "name": "button_split_toggle_mint_default",
+  "category": "Buttons",
+  "group": "split",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "button_split_main_mint_hover",
+  "category": "Buttons",
+  "group": "split",
+  "size_px": [
+   176,
+   55
+  ],
+  "nine_slice_px": [
+   26,
+   26,
+   8,
+   28
+  ]
+ },
+ {
+  "name": "button_split_toggle_mint_hover",
+  "category": "Buttons",
+  "group": "split",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "button_split_main_mint_pressed",
+  "category": "Buttons",
+  "group": "split",
+  "size_px": [
+   176,
+   55
+  ],
+  "nine_slice_px": [
+   26,
+   26,
+   8,
+   28
+  ]
+ },
+ {
+  "name": "button_split_toggle_mint_pressed",
+  "category": "Buttons",
+  "group": "split",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "input_text_default",
+  "category": "Forms",
+  "group": "input_text",
+  "size_px": [
+   288,
+   52
+  ],
+  "nine_slice_px": [
+   16,
+   26,
+   16,
+   25
+  ],
+  "text_left_px": 18,
+  "text_right_px": 18
+ },
+ {
+  "name": "input_text_hover",
+  "category": "Forms",
+  "group": "input_text",
+  "size_px": [
+   288,
+   52
+  ],
+  "nine_slice_px": [
+   16,
+   26,
+   16,
+   25
+  ],
+  "text_left_px": 18,
+  "text_right_px": 18
+ },
+ {
+  "name": "input_text_focused",
+  "category": "Forms",
+  "group": "input_text",
+  "size_px": [
+   288,
+   52
+  ],
+  "nine_slice_px": [
+   16,
+   26,
+   16,
+   25
+  ],
+  "text_left_px": 18,
+  "text_right_px": 18
+ },
+ {
+  "name": "input_text_disabled",
+  "category": "Forms",
+  "group": "input_text",
+  "size_px": [
+   288,
+   52
+  ],
+  "nine_slice_px": [
+   16,
+   26,
+   16,
+   25
+  ],
+  "text_left_px": 18,
+  "text_right_px": 18
+ },
+ {
+  "name": "input_text_error",
+  "category": "Forms",
+  "group": "input_text",
+  "size_px": [
+   288,
+   52
+  ],
+  "nine_slice_px": [
+   16,
+   26,
+   48,
+   25
+  ],
+  "text_left_px": 18,
+  "text_right_px": 48
+ },
+ {
+  "name": "input_text_success",
+  "category": "Forms",
+  "group": "input_text",
+  "size_px": [
+   288,
+   52
+  ],
+  "nine_slice_px": [
+   16,
+   26,
+   48,
+   25
+  ],
+  "text_left_px": 18,
+  "text_right_px": 48
+ },
+ {
+  "name": "input_search_default",
+  "category": "Forms",
+  "group": "input_search",
+  "size_px": [
+   288,
+   52
+  ],
+  "nine_slice_px": [
+   58,
+   26,
+   26,
+   25
+  ],
+  "text_left_px": 48,
+  "text_right_px": 18
+ },
+ {
+  "name": "input_search_focused",
+  "category": "Forms",
+  "group": "input_search",
+  "size_px": [
+   288,
+   52
+  ],
+  "nine_slice_px": [
+   58,
+   26,
+   26,
+   25
+  ],
+  "text_left_px": 48,
+  "text_right_px": 18
+ },
+ {
+  "name": "input_search_disabled",
+  "category": "Forms",
+  "group": "input_search",
+  "size_px": [
+   288,
+   52
+  ],
+  "nine_slice_px": [
+   58,
+   26,
+   26,
+   25
+  ],
+  "text_left_px": 48,
+  "text_right_px": 18
+ },
+ {
+  "name": "textarea_default",
+  "category": "Forms",
+  "group": "textarea",
+  "size_px": [
+   288,
+   128
+  ],
+  "nine_slice_px": [
+   18,
+   64,
+   18,
+   63
+  ],
+  "text_left_px": 18,
+  "text_right_px": 18
+ },
+ {
+  "name": "textarea_focused",
+  "category": "Forms",
+  "group": "textarea",
+  "size_px": [
+   288,
+   128
+  ],
+  "nine_slice_px": [
+   18,
+   64,
+   18,
+   63
+  ],
+  "text_left_px": 18,
+  "text_right_px": 18
+ },
+ {
+  "name": "textarea_disabled",
+  "category": "Forms",
+  "group": "textarea",
+  "size_px": [
+   288,
+   128
+  ],
+  "nine_slice_px": [
+   18,
+   64,
+   18,
+   63
+  ],
+  "text_left_px": 18,
+  "text_right_px": 18
+ },
+ {
+  "name": "input_number_default",
+  "category": "Forms",
+  "group": "input_number",
+  "size_px": [
+   136,
+   52
+  ],
+  "nine_slice_px": null,
+  "text_left_px": 18,
+  "text_right_px": 18
+ },
+ {
+  "name": "input_number_focused",
+  "category": "Forms",
+  "group": "input_number",
+  "size_px": [
+   136,
+   52
+  ],
+  "nine_slice_px": null,
+  "text_left_px": 18,
+  "text_right_px": 18
+ },
+ {
+  "name": "input_number_disabled",
+  "category": "Forms",
+  "group": "input_number",
+  "size_px": [
+   136,
+   52
+  ],
+  "nine_slice_px": null,
+  "text_left_px": 18,
+  "text_right_px": 18
+ },
+ {
+  "name": "form_message_error",
+  "category": "Forms",
+  "group": "validation",
+  "size_px": [
+   300,
+   36
+  ],
+  "nine_slice_px": [
+   40,
+   18,
+   18,
+   17
+  ],
+  "text_left_px": 38
+ },
+ {
+  "name": "form_message_success",
+  "category": "Forms",
+  "group": "validation",
+  "size_px": [
+   300,
+   36
+  ],
+  "nine_slice_px": [
+   40,
+   18,
+   18,
+   17
+  ],
+  "text_left_px": 38
+ },
+ {
+  "name": "form_message_warning",
+  "category": "Forms",
+  "group": "validation",
+  "size_px": [
+   300,
+   36
+  ],
+  "nine_slice_px": [
+   40,
+   18,
+   18,
+   17
+  ],
+  "text_left_px": 38
+ },
+ {
+  "name": "form_message_info",
+  "category": "Forms",
+  "group": "validation",
+  "size_px": [
+   300,
+   36
+  ],
+  "nine_slice_px": [
+   40,
+   18,
+   18,
+   17
+  ],
+  "text_left_px": 38
+ },
+ {
+  "name": "checkbox_off",
+  "category": "Forms",
+  "group": "checkbox",
+  "size_px": [
+   36,
+   36
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "checkbox_on",
+  "category": "Forms",
+  "group": "checkbox",
+  "size_px": [
+   36,
+   36
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "checkbox_indeterminate",
+  "category": "Forms",
+  "group": "checkbox",
+  "size_px": [
+   36,
+   36
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "checkbox_disabled_off",
+  "category": "Forms",
+  "group": "checkbox",
+  "size_px": [
+   36,
+   36
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "checkbox_disabled_on",
+  "category": "Forms",
+  "group": "checkbox",
+  "size_px": [
+   36,
+   36
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "checkbox_focused_off",
+  "category": "Forms",
+  "group": "checkbox",
+  "size_px": [
+   36,
+   36
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "checkbox_focused_on",
+  "category": "Forms",
+  "group": "checkbox",
+  "size_px": [
+   36,
+   36
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "radio_off",
+  "category": "Forms",
+  "group": "radio",
+  "size_px": [
+   36,
+   36
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "radio_on",
+  "category": "Forms",
+  "group": "radio",
+  "size_px": [
+   36,
+   36
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "radio_disabled_off",
+  "category": "Forms",
+  "group": "radio",
+  "size_px": [
+   36,
+   36
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "radio_disabled_on",
+  "category": "Forms",
+  "group": "radio",
+  "size_px": [
+   36,
+   36
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "radio_focused_on",
+  "category": "Forms",
+  "group": "radio",
+  "size_px": [
+   36,
+   36
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "toggle_off",
+  "category": "Forms",
+  "group": "toggle",
+  "size_px": [
+   64,
+   40
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "toggle_on",
+  "category": "Forms",
+  "group": "toggle",
+  "size_px": [
+   64,
+   40
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "toggle_disabled_off",
+  "category": "Forms",
+  "group": "toggle",
+  "size_px": [
+   64,
+   40
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "toggle_disabled_on",
+  "category": "Forms",
+  "group": "toggle",
+  "size_px": [
+   64,
+   40
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "toggle_focused_on",
+  "category": "Forms",
+  "group": "toggle",
+  "size_px": [
+   64,
+   40
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "dropdown_default",
+  "category": "Forms",
+  "group": "dropdown",
+  "size_px": [
+   248,
+   52
+  ],
+  "nine_slice_px": [
+   16,
+   26,
+   48,
+   25
+  ],
+  "text_left_px": 18,
+  "text_right_px": 48
+ },
+ {
+  "name": "dropdown_hover",
+  "category": "Forms",
+  "group": "dropdown",
+  "size_px": [
+   248,
+   52
+  ],
+  "nine_slice_px": [
+   16,
+   26,
+   48,
+   25
+  ],
+  "text_left_px": 18,
+  "text_right_px": 48
+ },
+ {
+  "name": "dropdown_focused",
+  "category": "Forms",
+  "group": "dropdown",
+  "size_px": [
+   248,
+   52
+  ],
+  "nine_slice_px": [
+   16,
+   26,
+   48,
+   25
+  ],
+  "text_left_px": 18,
+  "text_right_px": 48
+ },
+ {
+  "name": "dropdown_disabled",
+  "category": "Forms",
+  "group": "dropdown",
+  "size_px": [
+   248,
+   52
+  ],
+  "nine_slice_px": [
+   16,
+   26,
+   48,
+   25
+  ],
+  "text_left_px": 18,
+  "text_right_px": 48
+ },
+ {
+  "name": "dropdown_open",
+  "category": "Forms",
+  "group": "dropdown",
+  "size_px": [
+   248,
+   52
+  ],
+  "nine_slice_px": [
+   16,
+   26,
+   48,
+   25
+  ],
+  "text_left_px": 18,
+  "text_right_px": 48
+ },
+ {
+  "name": "dropdown_list_panel_9slice",
+  "category": "Forms",
+  "group": "dropdown",
+  "size_px": [
+   248,
+   188
+  ],
+  "nine_slice_px": [
+   16,
+   16,
+   16,
+   16
+  ]
+ },
+ {
+  "name": "dropdown_item_hover",
+  "category": "Forms",
+  "group": "dropdown",
+  "size_px": [
+   232,
+   40
+  ],
+  "nine_slice_px": [
+   12,
+   20,
+   12,
+   19
+  ]
+ },
+ {
+  "name": "dropdown_item_selected",
+  "category": "Forms",
+  "group": "dropdown",
+  "size_px": [
+   232,
+   40
+  ],
+  "nine_slice_px": [
+   12,
+   20,
+   40,
+   19
+  ]
+ },
+ {
+  "name": "select_default",
+  "category": "Forms",
+  "group": "select",
+  "size_px": [
+   248,
+   52
+  ],
+  "nine_slice_px": [
+   26,
+   26,
+   26,
+   25
+  ],
+  "text_left_px": 18,
+  "text_right_px": 18
+ },
+ {
+  "name": "select_disabled",
+  "category": "Forms",
+  "group": "select",
+  "size_px": [
+   248,
+   52
+  ],
+  "nine_slice_px": [
+   26,
+   26,
+   26,
+   25
+  ],
+  "text_left_px": 18,
+  "text_right_px": 18
+ },
+ {
+  "name": "stepper_minus_default",
+  "category": "Forms",
+  "group": "stepper",
+  "size_px": [
+   44,
+   47
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "stepper_minus_pressed",
+  "category": "Forms",
+  "group": "stepper",
+  "size_px": [
+   44,
+   47
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "stepper_minus_disabled",
+  "category": "Forms",
+  "group": "stepper",
+  "size_px": [
+   44,
+   47
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "stepper_plus_default",
+  "category": "Forms",
+  "group": "stepper",
+  "size_px": [
+   44,
+   47
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "stepper_plus_pressed",
+  "category": "Forms",
+  "group": "stepper",
+  "size_px": [
+   44,
+   47
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "stepper_plus_disabled",
+  "category": "Forms",
+  "group": "stepper",
+  "size_px": [
+   44,
+   47
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "stepper_field_9slice",
+  "category": "Forms",
+  "group": "stepper",
+  "size_px": [
+   80,
+   44
+  ],
+  "nine_slice_px": [
+   14,
+   22,
+   14,
+   21
+  ]
+ },
+ {
+  "name": "segmented_track_9slice",
+  "category": "Forms",
+  "group": "segmented",
+  "size_px": [
+   312,
+   52
+  ],
+  "nine_slice_px": [
+   26,
+   26,
+   26,
+   25
+  ]
+ },
+ {
+  "name": "segment_selected",
+  "category": "Forms",
+  "group": "segmented",
+  "size_px": [
+   100,
+   43
+  ],
+  "nine_slice_px": [
+   20,
+   20,
+   20,
+   22
+  ]
+ },
+ {
+  "name": "segment_hover",
+  "category": "Forms",
+  "group": "segmented",
+  "size_px": [
+   100,
+   43
+  ],
+  "nine_slice_px": [
+   20,
+   20,
+   20,
+   22
+  ]
+ },
+ {
+  "name": "tab_default",
+  "category": "Forms",
+  "group": "tab",
+  "size_px": [
+   128,
+   44
+  ],
+  "nine_slice_px": [
+   16,
+   22,
+   16,
+   21
+  ]
+ },
+ {
+  "name": "tab_hover",
+  "category": "Forms",
+  "group": "tab",
+  "size_px": [
+   128,
+   44
+  ],
+  "nine_slice_px": [
+   16,
+   22,
+   16,
+   21
+  ]
+ },
+ {
+  "name": "tab_selected",
+  "category": "Forms",
+  "group": "tab",
+  "size_px": [
+   128,
+   44
+  ],
+  "nine_slice_px": [
+   16,
+   22,
+   16,
+   21
+  ]
+ },
+ {
+  "name": "tab_disabled",
+  "category": "Forms",
+  "group": "tab",
+  "size_px": [
+   128,
+   44
+  ],
+  "nine_slice_px": [
+   16,
+   22,
+   16,
+   21
+  ]
+ },
+ {
+  "name": "slider_track_9slice",
+  "category": "Forms",
+  "group": "slider",
+  "size_px": [
+   240,
+   12
+  ],
+  "nine_slice_px": [
+   6,
+   6,
+   6,
+   5
+  ]
+ },
+ {
+  "name": "slider_fill_yellow_9slice",
+  "category": "Forms",
+  "group": "slider",
+  "size_px": [
+   120,
+   12
+  ],
+  "nine_slice_px": [
+   6,
+   6,
+   6,
+   5
+  ]
+ },
+ {
+  "name": "slider_fill_mint_9slice",
+  "category": "Forms",
+  "group": "slider",
+  "size_px": [
+   120,
+   12
+  ],
+  "nine_slice_px": [
+   6,
+   6,
+   6,
+   5
+  ]
+ },
+ {
+  "name": "slider_fill_lavender_9slice",
+  "category": "Forms",
+  "group": "slider",
+  "size_px": [
+   120,
+   12
+  ],
+  "nine_slice_px": [
+   6,
+   6,
+   6,
+   5
+  ]
+ },
+ {
+  "name": "slider_fill_coral_9slice",
+  "category": "Forms",
+  "group": "slider",
+  "size_px": [
+   120,
+   12
+  ],
+  "nine_slice_px": [
+   6,
+   6,
+   6,
+   5
+  ]
+ },
+ {
+  "name": "slider_fill_peach_9slice",
+  "category": "Forms",
+  "group": "slider",
+  "size_px": [
+   120,
+   12
+  ],
+  "nine_slice_px": [
+   6,
+   6,
+   6,
+   5
+  ]
+ },
+ {
+  "name": "slider_fill_blue_9slice",
+  "category": "Forms",
+  "group": "slider",
+  "size_px": [
+   120,
+   12
+  ],
+  "nine_slice_px": [
+   6,
+   6,
+   6,
+   5
+  ]
+ },
+ {
+  "name": "slider_handle_default",
+  "category": "Forms",
+  "group": "slider",
+  "size_px": [
+   36,
+   39
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "slider_handle_hover",
+  "category": "Forms",
+  "group": "slider",
+  "size_px": [
+   36,
+   39
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "slider_handle_pressed",
+  "category": "Forms",
+  "group": "slider",
+  "size_px": [
+   36,
+   39
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "slider_handle_disabled",
+  "category": "Forms",
+  "group": "slider",
+  "size_px": [
+   36,
+   39
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "slider_handle_focused",
+  "category": "Forms",
+  "group": "slider",
+  "size_px": [
+   36,
+   39
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "volume_control_bg_9slice",
+  "category": "Forms",
+  "group": "volume",
+  "size_px": [
+   320,
+   56
+  ],
+  "nine_slice_px": [
+   60,
+   28,
+   28,
+   27
+  ],
+  "slider_area_px": [
+   60,
+   22,
+   240,
+   12
+  ]
+ },
+ {
+  "name": "scrollbar_track_v_9slice",
+  "category": "Forms",
+  "group": "scrollbar",
+  "size_px": [
+   14,
+   200
+  ],
+  "nine_slice_px": [
+   7,
+   7,
+   7,
+   7
+  ]
+ },
+ {
+  "name": "scrollbar_thumb_v_default_9slice",
+  "category": "Forms",
+  "group": "scrollbar",
+  "size_px": [
+   14,
+   64
+  ],
+  "nine_slice_px": [
+   7,
+   7,
+   7,
+   7
+  ]
+ },
+ {
+  "name": "scrollbar_thumb_v_hover_9slice",
+  "category": "Forms",
+  "group": "scrollbar",
+  "size_px": [
+   14,
+   64
+  ],
+  "nine_slice_px": [
+   7,
+   7,
+   7,
+   7
+  ]
+ },
+ {
+  "name": "scrollbar_thumb_v_pressed_9slice",
+  "category": "Forms",
+  "group": "scrollbar",
+  "size_px": [
+   14,
+   64
+  ],
+  "nine_slice_px": [
+   7,
+   7,
+   7,
+   7
+  ]
+ },
+ {
+  "name": "scrollbar_track_h_9slice",
+  "category": "Forms",
+  "group": "scrollbar",
+  "size_px": [
+   200,
+   14
+  ],
+  "nine_slice_px": [
+   7,
+   7,
+   7,
+   7
+  ]
+ },
+ {
+  "name": "scrollbar_thumb_h_default_9slice",
+  "category": "Forms",
+  "group": "scrollbar",
+  "size_px": [
+   64,
+   14
+  ],
+  "nine_slice_px": [
+   7,
+   7,
+   7,
+   7
+  ]
+ },
+ {
+  "name": "scrollbar_thumb_h_hover_9slice",
+  "category": "Forms",
+  "group": "scrollbar",
+  "size_px": [
+   64,
+   14
+  ],
+  "nine_slice_px": [
+   7,
+   7,
+   7,
+   7
+  ]
+ },
+ {
+  "name": "scrollbar_thumb_h_pressed_9slice",
+  "category": "Forms",
+  "group": "scrollbar",
+  "size_px": [
+   64,
+   14
+  ],
+  "nine_slice_px": [
+   7,
+   7,
+   7,
+   7
+  ]
+ },
+ {
+  "name": "slider_vertical_track_9slice",
+  "category": "Forms",
+  "group": "slider_vertical",
+  "size_px": [
+   12,
+   200
+  ],
+  "nine_slice_px": [
+   6,
+   6,
+   6,
+   6
+  ]
+ },
+ {
+  "name": "slider_vertical_fill_9slice",
+  "category": "Forms",
+  "group": "slider_vertical",
+  "size_px": [
+   12,
+   100
+  ],
+  "nine_slice_px": [
+   6,
+   6,
+   6,
+   6
+  ]
+ },
+ {
+  "name": "dialogue_choice_default",
+  "category": "Forms",
+  "group": "dialogue_choice",
+  "size_px": [
+   368,
+   63
+  ],
+  "nine_slice_px": [
+   56,
+   30,
+   20,
+   31
+  ],
+  "number_center_px": [
+   32,
+   30
+  ],
+  "text_left_px": 60
+ },
+ {
+  "name": "dialogue_choice_hover",
+  "category": "Forms",
+  "group": "dialogue_choice",
+  "size_px": [
+   368,
+   63
+  ],
+  "nine_slice_px": [
+   56,
+   30,
+   20,
+   31
+  ],
+  "number_center_px": [
+   32,
+   30
+  ],
+  "text_left_px": 60
+ },
+ {
+  "name": "dialogue_choice_selected",
+  "category": "Forms",
+  "group": "dialogue_choice",
+  "size_px": [
+   368,
+   63
+  ],
+  "nine_slice_px": [
+   56,
+   30,
+   20,
+   31
+  ],
+  "number_center_px": [
+   32,
+   30
+  ],
+  "text_left_px": 60
+ },
+ {
+  "name": "dialogue_choice_disabled",
+  "category": "Forms",
+  "group": "dialogue_choice",
+  "size_px": [
+   368,
+   63
+  ],
+  "nine_slice_px": [
+   56,
+   30,
+   20,
+   31
+  ],
+  "number_center_px": [
+   32,
+   30
+  ],
+  "text_left_px": 60
+ },
+ {
+  "name": "keybind_default",
+  "category": "Forms",
+  "group": "keybind",
+  "size_px": [
+   56,
+   59
+  ],
+  "nine_slice_px": [
+   14,
+   24,
+   14,
+   27
+  ]
+ },
+ {
+  "name": "keybind_hover",
+  "category": "Forms",
+  "group": "keybind",
+  "size_px": [
+   56,
+   59
+  ],
+  "nine_slice_px": [
+   14,
+   24,
+   14,
+   27
+  ]
+ },
+ {
+  "name": "keybind_pressed",
+  "category": "Forms",
+  "group": "keybind",
+  "size_px": [
+   56,
+   59
+  ],
+  "nine_slice_px": [
+   14,
+   24,
+   14,
+   27
+  ]
+ },
+ {
+  "name": "keybind_listening",
+  "category": "Forms",
+  "group": "keybind",
+  "size_px": [
+   56,
+   59
+  ],
+  "nine_slice_px": [
+   14,
+   24,
+   14,
+   27
+  ]
+ },
+ {
+  "name": "keybind_conflict",
+  "category": "Forms",
+  "group": "keybind",
+  "size_px": [
+   56,
+   59
+  ],
+  "nine_slice_px": [
+   14,
+   24,
+   14,
+   27
+  ]
+ },
+ {
+  "name": "keybind_wide_default",
+  "category": "Forms",
+  "group": "keybind",
+  "size_px": [
+   136,
+   59
+  ],
+  "nine_slice_px": [
+   14,
+   24,
+   14,
+   27
+  ]
+ },
+ {
+  "name": "keybind_wide_listening",
+  "category": "Forms",
+  "group": "keybind",
+  "size_px": [
+   136,
+   59
+  ],
+  "nine_slice_px": [
+   14,
+   24,
+   14,
+   27
+  ]
+ },
+ {
+  "name": "color_swatch_ink",
+  "category": "Forms",
+  "group": "color_selector",
+  "size_px": [
+   40,
+   40
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "color_swatch_white",
+  "category": "Forms",
+  "group": "color_selector",
+  "size_px": [
+   40,
+   40
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "color_swatch_cream",
+  "category": "Forms",
+  "group": "color_selector",
+  "size_px": [
+   40,
+   40
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "color_swatch_yellow",
+  "category": "Forms",
+  "group": "color_selector",
+  "size_px": [
+   40,
+   40
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "color_swatch_mint",
+  "category": "Forms",
+  "group": "color_selector",
+  "size_px": [
+   40,
+   40
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "color_swatch_lavender",
+  "category": "Forms",
+  "group": "color_selector",
+  "size_px": [
+   40,
+   40
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "color_swatch_coral",
+  "category": "Forms",
+  "group": "color_selector",
+  "size_px": [
+   40,
+   40
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "color_swatch_peach",
+  "category": "Forms",
+  "group": "color_selector",
+  "size_px": [
+   40,
+   40
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "color_swatch_blue",
+  "category": "Forms",
+  "group": "color_selector",
+  "size_px": [
+   40,
+   40
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "color_swatch_grey",
+  "category": "Forms",
+  "group": "color_selector",
+  "size_px": [
+   40,
+   40
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "color_swatch_selected_ring",
+  "category": "Forms",
+  "group": "color_selector",
+  "size_px": [
+   40,
+   40
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "spinner_24",
+  "category": "Forms",
+  "group": "spinner",
+  "size_px": [
+   24,
+   24
+  ],
+  "nine_slice_px": null,
+  "usage": "rotate in engine"
+ },
+ {
+  "name": "spinner_40",
+  "category": "Forms",
+  "group": "spinner",
+  "size_px": [
+   40,
+   40
+  ],
+  "nine_slice_px": null,
+  "usage": "rotate in engine"
+ },
+ {
+  "name": "navbar_bottom_9slice",
+  "category": "Navigation",
+  "group": "bottom_nav",
+  "size_px": [
+   368,
+   76
+  ],
+  "nine_slice_px": [
+   30,
+   38,
+   30,
+   37
+  ]
+ },
+ {
+  "name": "navbar_item_active_yellow",
+  "category": "Navigation",
+  "group": "bottom_nav",
+  "size_px": [
+   72,
+   59
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "navbar_item_active_lavender",
+  "category": "Navigation",
+  "group": "bottom_nav",
+  "size_px": [
+   72,
+   59
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "navbar_item_active_mint",
+  "category": "Navigation",
+  "group": "bottom_nav",
+  "size_px": [
+   72,
+   59
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "navbar_item_hover",
+  "category": "Navigation",
+  "group": "bottom_nav",
+  "size_px": [
+   64,
+   48
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "badge_dot",
+  "category": "Navigation",
+  "group": "badge",
+  "size_px": [
+   20,
+   20
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "badge_count_9slice",
+  "category": "Navigation",
+  "group": "badge",
+  "size_px": [
+   36,
+   22
+  ],
+  "nine_slice_px": [
+   11,
+   11,
+   11,
+   10
+  ]
+ },
+ {
+  "name": "navbar_top_9slice",
+  "category": "Navigation",
+  "group": "top_nav",
+  "size_px": [
+   640,
+   68
+  ],
+  "nine_slice_px": [
+   28,
+   30,
+   28,
+   34
+  ]
+ },
+ {
+  "name": "dock_floating_9slice",
+  "category": "Navigation",
+  "group": "dock",
+  "size_px": [
+   432,
+   88
+  ],
+  "nine_slice_px": [
+   42,
+   44,
+   42,
+   43
+  ]
+ },
+ {
+  "name": "dock_item_default",
+  "category": "Navigation",
+  "group": "dock",
+  "size_px": [
+   56,
+   56
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "dock_item_active",
+  "category": "Navigation",
+  "group": "dock",
+  "size_px": [
+   56,
+   56
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "sidebar_9slice",
+  "category": "Navigation",
+  "group": "sidebar",
+  "size_px": [
+   248,
+   420
+  ],
+  "nine_slice_px": [
+   28,
+   28,
+   28,
+   28
+  ]
+ },
+ {
+  "name": "sidebar_item_hover",
+  "category": "Navigation",
+  "group": "sidebar",
+  "size_px": [
+   216,
+   48
+  ],
+  "nine_slice_px": [
+   20,
+   24,
+   16,
+   23
+  ]
+ },
+ {
+  "name": "sidebar_item_active",
+  "category": "Navigation",
+  "group": "sidebar",
+  "size_px": [
+   216,
+   48
+  ],
+  "nine_slice_px": [
+   20,
+   24,
+   16,
+   23
+  ]
+ },
+ {
+  "name": "category_vertical_default",
+  "category": "Navigation",
+  "group": "category_vertical",
+  "size_px": [
+   224,
+   56
+  ],
+  "nine_slice_px": [
+   52,
+   28,
+   32,
+   27
+  ],
+  "icon_center_px": [
+   28,
+   28
+  ],
+  "text_left_px": 56
+ },
+ {
+  "name": "category_vertical_hover",
+  "category": "Navigation",
+  "group": "category_vertical",
+  "size_px": [
+   224,
+   56
+  ],
+  "nine_slice_px": [
+   52,
+   28,
+   32,
+   27
+  ],
+  "icon_center_px": [
+   28,
+   28
+  ],
+  "text_left_px": 56
+ },
+ {
+  "name": "category_vertical_selected",
+  "category": "Navigation",
+  "group": "category_vertical",
+  "size_px": [
+   224,
+   56
+  ],
+  "nine_slice_px": [
+   52,
+   28,
+   32,
+   27
+  ],
+  "icon_center_px": [
+   28,
+   28
+  ],
+  "text_left_px": 56
+ },
+ {
+  "name": "tabbar_track_9slice",
+  "category": "Navigation",
+  "group": "tabs",
+  "size_px": [
+   372,
+   56
+  ],
+  "nine_slice_px": [
+   28,
+   28,
+   28,
+   27
+  ]
+ },
+ {
+  "name": "tab_pill_active",
+  "category": "Navigation",
+  "group": "tabs",
+  "size_px": [
+   116,
+   47
+  ],
+  "nine_slice_px": [
+   22,
+   22,
+   22,
+   24
+  ]
+ },
+ {
+  "name": "tab_pill_hover",
+  "category": "Navigation",
+  "group": "tabs",
+  "size_px": [
+   116,
+   47
+  ],
+  "nine_slice_px": [
+   22,
+   22,
+   22,
+   24
+  ]
+ },
+ {
+  "name": "tab_underline_9slice",
+  "category": "Navigation",
+  "group": "tabs",
+  "size_px": [
+   56,
+   8
+  ],
+  "nine_slice_px": [
+   4,
+   4,
+   4,
+   3
+  ]
+ },
+ {
+  "name": "category_chip_default",
+  "category": "Navigation",
+  "group": "chips",
+  "size_px": [
+   112,
+   40
+  ],
+  "nine_slice_px": [
+   20,
+   20,
+   20,
+   19
+  ]
+ },
+ {
+  "name": "category_chip_hover",
+  "category": "Navigation",
+  "group": "chips",
+  "size_px": [
+   112,
+   40
+  ],
+  "nine_slice_px": [
+   20,
+   20,
+   20,
+   19
+  ]
+ },
+ {
+  "name": "category_chip_selected",
+  "category": "Navigation",
+  "group": "chips",
+  "size_px": [
+   112,
+   40
+  ],
+  "nine_slice_px": [
+   20,
+   20,
+   20,
+   19
+  ]
+ },
+ {
+  "name": "category_chip_disabled",
+  "category": "Navigation",
+  "group": "chips",
+  "size_px": [
+   112,
+   40
+  ],
+  "nine_slice_px": [
+   20,
+   20,
+   20,
+   19
+  ]
+ },
+ {
+  "name": "breadcrumb_default",
+  "category": "Navigation",
+  "group": "breadcrumb",
+  "size_px": [
+   104,
+   30
+  ],
+  "nine_slice_px": [
+   15,
+   15,
+   15,
+   14
+  ]
+ },
+ {
+  "name": "breadcrumb_hover",
+  "category": "Navigation",
+  "group": "breadcrumb",
+  "size_px": [
+   104,
+   30
+  ],
+  "nine_slice_px": [
+   15,
+   15,
+   15,
+   14
+  ]
+ },
+ {
+  "name": "breadcrumb_current",
+  "category": "Navigation",
+  "group": "breadcrumb",
+  "size_px": [
+   104,
+   30
+  ],
+  "nine_slice_px": [
+   15,
+   15,
+   15,
+   14
+  ]
+ },
+ {
+  "name": "breadcrumb_separator",
+  "category": "Navigation",
+  "group": "breadcrumb",
+  "size_px": [
+   20,
+   20
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "step_done",
+  "category": "Navigation",
+  "group": "steps",
+  "size_px": [
+   40,
+   40
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "step_current",
+  "category": "Navigation",
+  "group": "steps",
+  "size_px": [
+   40,
+   40
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "step_todo",
+  "category": "Navigation",
+  "group": "steps",
+  "size_px": [
+   40,
+   40
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "step_connector_done",
+  "category": "Navigation",
+  "group": "steps",
+  "size_px": [
+   64,
+   8
+  ],
+  "nine_slice_px": null,
+  "tile": "horizontal"
+ },
+ {
+  "name": "step_connector_todo",
+  "category": "Navigation",
+  "group": "steps",
+  "size_px": [
+   64,
+   8
+  ],
+  "nine_slice_px": null,
+  "tile": "horizontal"
+ },
+ {
+  "name": "pagination_default",
+  "category": "Navigation",
+  "group": "pagination",
+  "size_px": [
+   44,
+   47
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "pagination_hover",
+  "category": "Navigation",
+  "group": "pagination",
+  "size_px": [
+   44,
+   47
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "pagination_active",
+  "category": "Navigation",
+  "group": "pagination",
+  "size_px": [
+   44,
+   47
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "pagination_prev",
+  "category": "Navigation",
+  "group": "pagination",
+  "size_px": [
+   44,
+   47
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "pagination_next",
+  "category": "Navigation",
+  "group": "pagination",
+  "size_px": [
+   44,
+   47
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "page_dot_inactive",
+  "category": "Navigation",
+  "group": "page_dots",
+  "size_px": [
+   12,
+   12
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "page_dot_active",
+  "category": "Navigation",
+  "group": "page_dots",
+  "size_px": [
+   28,
+   12
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "page_dot_hover",
+  "category": "Navigation",
+  "group": "page_dots",
+  "size_px": [
+   12,
+   12
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "nav_arrow_left_default",
+  "category": "Navigation",
+  "group": "nav_arrows",
+  "size_px": [
+   60,
+   87
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "nav_arrow_left_pressed",
+  "category": "Navigation",
+  "group": "nav_arrows",
+  "size_px": [
+   60,
+   87
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "nav_arrow_left_disabled",
+  "category": "Navigation",
+  "group": "nav_arrows",
+  "size_px": [
+   60,
+   87
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "nav_arrow_right_default",
+  "category": "Navigation",
+  "group": "nav_arrows",
+  "size_px": [
+   60,
+   87
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "nav_arrow_right_pressed",
+  "category": "Navigation",
+  "group": "nav_arrows",
+  "size_px": [
+   60,
+   87
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "nav_arrow_right_disabled",
+  "category": "Navigation",
+  "group": "nav_arrows",
+  "size_px": [
+   60,
+   87
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "control_expand",
+  "category": "Navigation",
+  "group": "expand_collapse",
+  "size_px": [
+   40,
+   43
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "control_collapse",
+  "category": "Navigation",
+  "group": "expand_collapse",
+  "size_px": [
+   40,
+   43
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "accordion_header_closed",
+  "category": "Navigation",
+  "group": "accordion",
+  "size_px": [
+   320,
+   52
+  ],
+  "nine_slice_px": [
+   18,
+   26,
+   48,
+   25
+  ]
+ },
+ {
+  "name": "accordion_header_open",
+  "category": "Navigation",
+  "group": "accordion",
+  "size_px": [
+   320,
+   52
+  ],
+  "nine_slice_px": [
+   18,
+   26,
+   48,
+   25
+  ]
+ },
+ {
+  "name": "menu_nested_9slice",
+  "category": "Navigation",
+  "group": "nested_menu",
+  "size_px": [
+   212,
+   180
+  ],
+  "nine_slice_px": [
+   48,
+   28,
+   18,
+   18
+  ]
+ },
+ {
+  "name": "menu_item_submenu_hover",
+  "category": "Navigation",
+  "group": "nested_menu",
+  "size_px": [
+   196,
+   40
+  ],
+  "nine_slice_px": [
+   12,
+   20,
+   32,
+   19
+  ]
+ },
+ {
+  "name": "menu_divider",
+  "category": "Navigation",
+  "group": "nested_menu",
+  "size_px": [
+   180,
+   4
+  ],
+  "nine_slice_px": [
+   2,
+   2,
+   2,
+   1
+  ]
+ },
+ {
+  "name": "panel_standard_9slice",
+  "category": "Panels",
+  "group": "standard",
+  "size_px": [
+   320,
+   220
+  ],
+  "nine_slice_px": [
+   26,
+   26,
+   26,
+   26
+  ]
+ },
+ {
+  "name": "panel_standard_fill_9slice",
+  "category": "Panels",
+  "group": "standard",
+  "size_px": [
+   320,
+   220
+  ],
+  "nine_slice_px": [
+   26,
+   26,
+   26,
+   26
+  ]
+ },
+ {
+  "name": "panel_standard_border_9slice",
+  "category": "Panels",
+  "group": "standard",
+  "size_px": [
+   320,
+   220
+  ],
+  "nine_slice_px": [
+   26,
+   26,
+   26,
+   26
+  ]
+ },
+ {
+  "name": "panel_floating_9slice",
+  "category": "Panels",
+  "group": "floating",
+  "size_px": [
+   244,
+   164
+  ],
+  "nine_slice_px": [
+   22,
+   22,
+   26,
+   26
+  ]
+ },
+ {
+  "name": "overlay_dim_9slice",
+  "category": "Panels",
+  "group": "overlay",
+  "size_px": [
+   64,
+   64
+  ],
+  "nine_slice_px": [
+   8,
+   8,
+   8,
+   8
+  ],
+  "usage": "stretch over the screen"
+ },
+ {
+  "name": "panel_modal_yellow_9slice",
+  "category": "Panels",
+  "group": "modal",
+  "size_px": [
+   300,
+   220
+  ],
+  "nine_slice_px": [
+   26,
+   60,
+   26,
+   26
+  ],
+  "header_px": 56
+ },
+ {
+  "name": "panel_modal_mint_9slice",
+  "category": "Panels",
+  "group": "modal",
+  "size_px": [
+   300,
+   220
+  ],
+  "nine_slice_px": [
+   26,
+   60,
+   26,
+   26
+  ],
+  "header_px": 56
+ },
+ {
+  "name": "panel_modal_lavender_9slice",
+  "category": "Panels",
+  "group": "modal",
+  "size_px": [
+   300,
+   220
+  ],
+  "nine_slice_px": [
+   26,
+   60,
+   26,
+   26
+  ],
+  "header_px": 56
+ },
+ {
+  "name": "panel_modal_coral_9slice",
+  "category": "Panels",
+  "group": "modal",
+  "size_px": [
+   300,
+   220
+  ],
+  "nine_slice_px": [
+   26,
+   60,
+   26,
+   26
+  ],
+  "header_px": 56
+ },
+ {
+  "name": "panel_modal_peach_9slice",
+  "category": "Panels",
+  "group": "modal",
+  "size_px": [
+   300,
+   220
+  ],
+  "nine_slice_px": [
+   26,
+   60,
+   26,
+   26
+  ],
+  "header_px": 56
+ },
+ {
+  "name": "panel_modal_blue_9slice",
+  "category": "Panels",
+  "group": "modal",
+  "size_px": [
+   300,
+   220
+  ],
+  "nine_slice_px": [
+   26,
+   60,
+   26,
+   26
+  ],
+  "header_px": 56
+ },
+ {
+  "name": "panel_settings_9slice",
+  "category": "Panels",
+  "group": "settings",
+  "size_px": [
+   360,
+   300
+  ],
+  "nine_slice_px": [
+   40,
+   90,
+   40,
+   40
+  ],
+  "content_px": [
+   16,
+   72,
+   328,
+   212
+  ]
+ },
+ {
+  "name": "panel_inventory_9slice",
+  "category": "Panels",
+  "group": "inventory",
+  "size_px": [
+   400,
+   340
+  ],
+  "nine_slice_px": [
+   40,
+   90,
+   40,
+   40
+  ],
+  "content_px": [
+   16,
+   72,
+   368,
+   252
+  ]
+ },
+ {
+  "name": "panel_shop_9slice",
+  "category": "Panels",
+  "group": "shop",
+  "size_px": [
+   400,
+   340
+  ],
+  "nine_slice_px": [
+   40,
+   64,
+   150,
+   40
+  ],
+  "currency_text_px": [
+   296,
+   12,
+   84,
+   32
+  ]
+ },
+ {
+  "name": "panel_character_9slice",
+  "category": "Panels",
+  "group": "character",
+  "size_px": [
+   420,
+   300
+  ],
+  "nine_slice_px": [
+   172,
+   90,
+   40,
+   40
+  ],
+  "portrait_px": [
+   16,
+   72,
+   140,
+   212
+  ]
+ },
+ {
+  "name": "panel_quest_paper",
+  "category": "Panels",
+  "group": "quest",
+  "size_px": [
+   300,
+   300
+  ],
+  "nine_slice_px": [
+   24,
+   60,
+   60,
+   26
+  ],
+  "content_from_y": 70
+ },
+ {
+  "name": "panel_profile",
+  "category": "Panels",
+  "group": "profile",
+  "size_px": [
+   320,
+   300
+  ],
+  "nine_slice_px": null,
+  "avatar_center_px": [
+   160,
+   92
+  ],
+  "avatar_r": 38
+ },
+ {
+  "name": "panel_achievement",
+  "category": "Panels",
+  "group": "achievement",
+  "size_px": [
+   320,
+   300
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "panel_pause_menu",
+  "category": "Panels",
+  "group": "pause_menu",
+  "size_px": [
+   300,
+   380
+  ],
+  "nine_slice_px": [
+   26,
+   110,
+   26,
+   26
+  ]
+ },
+ {
+  "name": "panel_game_over",
+  "category": "Panels",
+  "group": "game_over",
+  "size_px": [
+   320,
+   340
+  ],
+  "nine_slice_px": [
+   26,
+   110,
+   26,
+   26
+  ]
+ },
+ {
+  "name": "panel_victory",
+  "category": "Panels",
+  "group": "victory",
+  "size_px": [
+   360,
+   348
+  ],
+  "nine_slice_px": null,
+  "star_slots_px": [
+   [
+    124,
+    148
+   ],
+   [
+    180,
+    138
+   ],
+   [
+    236,
+    148
+   ]
+  ]
+ },
+ {
+  "name": "panel_reward",
+  "category": "Panels",
+  "group": "reward",
+  "size_px": [
+   320,
+   300
+  ],
+  "nine_slice_px": null,
+  "item_center_px": [
+   160,
+   150
+  ]
+ },
+ {
+  "name": "panel_confirmation",
+  "category": "Panels",
+  "group": "confirmation",
+  "size_px": [
+   320,
+   230
+  ],
+  "nine_slice_px": [
+   26,
+   76,
+   26,
+   26
+  ]
+ },
+ {
+  "name": "panel_tutorial",
+  "category": "Panels",
+  "group": "tutorial",
+  "size_px": [
+   320,
+   220
+  ],
+  "nine_slice_px": [
+   30,
+   30,
+   30,
+   30
+  ]
+ },
+ {
+  "name": "panel_dialog",
+  "category": "Panels",
+  "group": "dialog",
+  "size_px": [
+   600,
+   168
+  ],
+  "nine_slice_px": [
+   200,
+   60,
+   50,
+   40
+  ],
+  "name_tag_px": [
+   24,
+   0,
+   160,
+   40
+  ]
+ },
+ {
+  "name": "section_header_yellow",
+  "category": "Panels",
+  "group": "section_header",
+  "size_px": [
+   260,
+   52
+  ],
+  "nine_slice_px": [
+   44,
+   26,
+   44,
+   25
+  ]
+ },
+ {
+  "name": "section_header_mint",
+  "category": "Panels",
+  "group": "section_header",
+  "size_px": [
+   260,
+   52
+  ],
+  "nine_slice_px": [
+   44,
+   26,
+   44,
+   25
+  ]
+ },
+ {
+  "name": "section_header_lavender",
+  "category": "Panels",
+  "group": "section_header",
+  "size_px": [
+   260,
+   52
+  ],
+  "nine_slice_px": [
+   44,
+   26,
+   44,
+   25
+  ]
+ },
+ {
+  "name": "section_header_coral",
+  "category": "Panels",
+  "group": "section_header",
+  "size_px": [
+   260,
+   52
+  ],
+  "nine_slice_px": [
+   44,
+   26,
+   44,
+   25
+  ]
+ },
+ {
+  "name": "notification_container_yellow_9slice",
+  "category": "Panels",
+  "group": "notification",
+  "size_px": [
+   300,
+   72
+  ],
+  "nine_slice_px": [
+   30,
+   36,
+   20,
+   35
+  ]
+ },
+ {
+  "name": "notification_container_mint_9slice",
+  "category": "Panels",
+  "group": "notification",
+  "size_px": [
+   300,
+   72
+  ],
+  "nine_slice_px": [
+   30,
+   36,
+   20,
+   35
+  ]
+ },
+ {
+  "name": "notification_container_lavender_9slice",
+  "category": "Panels",
+  "group": "notification",
+  "size_px": [
+   300,
+   72
+  ],
+  "nine_slice_px": [
+   30,
+   36,
+   20,
+   35
+  ]
+ },
+ {
+  "name": "notification_container_coral_9slice",
+  "category": "Panels",
+  "group": "notification",
+  "size_px": [
+   300,
+   72
+  ],
+  "nine_slice_px": [
+   30,
+   36,
+   20,
+   35
+  ]
+ },
+ {
+  "name": "notification_container_peach_9slice",
+  "category": "Panels",
+  "group": "notification",
+  "size_px": [
+   300,
+   72
+  ],
+  "nine_slice_px": [
+   30,
+   36,
+   20,
+   35
+  ]
+ },
+ {
+  "name": "notification_container_blue_9slice",
+  "category": "Panels",
+  "group": "notification",
+  "size_px": [
+   300,
+   72
+  ],
+  "nine_slice_px": [
+   30,
+   36,
+   20,
+   35
+  ]
+ },
+ {
+  "name": "panel_expandable_open_9slice",
+  "category": "Panels",
+  "group": "expandable",
+  "size_px": [
+   320,
+   220
+  ],
+  "nine_slice_px": [
+   20,
+   60,
+   50,
+   20
+  ]
+ },
+ {
+  "name": "panel_expandable_collapsed_9slice",
+  "category": "Panels",
+  "group": "expandable",
+  "size_px": [
+   320,
+   52
+  ],
+  "nine_slice_px": [
+   20,
+   26,
+   50,
+   25
+  ]
+ },
+ {
+  "name": "panel_tabbed",
+  "category": "Panels",
+  "group": "tabbed_panel",
+  "size_px": [
+   360,
+   260
+  ],
+  "nine_slice_px": [
+   160,
+   70,
+   26,
+   26
+  ],
+  "tab_px": [
+   16,
+   0,
+   128,
+   44
+  ]
+ },
+ {
+  "name": "chat_message_left_9slice",
+  "category": "Panels",
+  "group": "chat_message",
+  "size_px": [
+   260,
+   64
+  ],
+  "nine_slice_px": [
+   22,
+   22,
+   22,
+   21
+  ]
+ },
+ {
+  "name": "chat_message_right_9slice",
+  "category": "Panels",
+  "group": "chat_message",
+  "size_px": [
+   260,
+   64
+  ],
+  "nine_slice_px": [
+   22,
+   22,
+   22,
+   21
+  ]
+ },
+ {
+  "name": "chat_typing_indicator",
+  "category": "Panels",
+  "group": "chat_typing",
+  "size_px": [
+   76,
+   40
+  ],
+  "nine_slice_px": null,
+  "usage": "animate dot opacity in sequence"
+ },
+ {
+  "name": "tooltip_dark_down",
+  "category": "Panels",
+  "group": "tooltip",
+  "size_px": [
+   180,
+   60
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "tooltip_dark_up",
+  "category": "Panels",
+  "group": "tooltip",
+  "size_px": [
+   180,
+   60
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "tooltip_dark_left",
+  "category": "Panels",
+  "group": "tooltip",
+  "size_px": [
+   196,
+   48
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "tooltip_dark_right",
+  "category": "Panels",
+  "group": "tooltip",
+  "size_px": [
+   196,
+   48
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "tooltip_light_down",
+  "category": "Panels",
+  "group": "tooltip",
+  "size_px": [
+   180,
+   60
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "tooltip_light_up",
+  "category": "Panels",
+  "group": "tooltip",
+  "size_px": [
+   180,
+   60
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "tooltip_light_left",
+  "category": "Panels",
+  "group": "tooltip",
+  "size_px": [
+   196,
+   48
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "tooltip_light_right",
+  "category": "Panels",
+  "group": "tooltip",
+  "size_px": [
+   196,
+   48
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "card_standard",
+  "category": "Cards",
+  "group": "standard",
+  "size_px": [
+   200,
+   260
+  ],
+  "nine_slice_px": null,
+  "art_px": [
+   10,
+   10,
+   180,
+   120
+  ],
+  "text_top_px": 144
+ },
+ {
+  "name": "card_selected",
+  "category": "Cards",
+  "group": "standard",
+  "size_px": [
+   212,
+   272
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "card_locked",
+  "category": "Cards",
+  "group": "standard",
+  "size_px": [
+   200,
+   260
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "card_info",
+  "category": "Cards",
+  "group": "info",
+  "size_px": [
+   200,
+   260
+  ],
+  "nine_slice_px": [
+   24,
+   70,
+   24,
+   24
+  ],
+  "text_top_px": 72
+ },
+ {
+  "name": "card_tutorial",
+  "category": "Cards",
+  "group": "tutorial",
+  "size_px": [
+   200,
+   260
+  ],
+  "nine_slice_px": null,
+  "step_number_center_px": [
+   26,
+   26
+  ]
+ },
+ {
+  "name": "card_reward",
+  "category": "Cards",
+  "group": "reward",
+  "size_px": [
+   160,
+   200
+  ],
+  "nine_slice_px": null,
+  "item_center_px": [
+   80,
+   120
+  ]
+ },
+ {
+  "name": "card_upgrade",
+  "category": "Cards",
+  "group": "upgrade",
+  "size_px": [
+   180,
+   240
+  ],
+  "nine_slice_px": null,
+  "icon_center_px": [
+   84,
+   124
+  ]
+ },
+ {
+  "name": "card_ability",
+  "category": "Cards",
+  "group": "ability",
+  "size_px": [
+   180,
+   248
+  ],
+  "nine_slice_px": null,
+  "icon_center_px": [
+   90,
+   74
+  ],
+  "text_px": [
+   12,
+   134,
+   156,
+   70
+  ],
+  "cost_px": [
+   54,
+   214,
+   72,
+   26
+  ]
+ },
+ {
+  "name": "card_character",
+  "category": "Cards",
+  "group": "character",
+  "size_px": [
+   180,
+   264
+  ],
+  "nine_slice_px": null,
+  "portrait_px": [
+   16,
+   16,
+   148,
+   188
+  ],
+  "name_plate_px": [
+   12,
+   212,
+   156,
+   40
+  ]
+ },
+ {
+  "name": "card_quest",
+  "category": "Cards",
+  "group": "quest",
+  "size_px": [
+   176,
+   200
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "card_shop_item",
+  "category": "Cards",
+  "group": "shop_item",
+  "size_px": [
+   160,
+   240
+  ],
+  "nine_slice_px": null,
+  "item_center_px": [
+   80,
+   80
+  ],
+  "price_button_px": [
+   28,
+   186,
+   104,
+   32
+  ]
+ },
+ {
+  "name": "card_equipment_common",
+  "category": "Cards",
+  "group": "equipment",
+  "size_px": [
+   150,
+   190
+  ],
+  "nine_slice_px": null,
+  "rarity": "common",
+  "item_px": [
+   15,
+   28,
+   120,
+   110
+  ]
+ },
+ {
+  "name": "card_equipment_uncommon",
+  "category": "Cards",
+  "group": "equipment",
+  "size_px": [
+   150,
+   190
+  ],
+  "nine_slice_px": null,
+  "rarity": "uncommon",
+  "item_px": [
+   15,
+   28,
+   120,
+   110
+  ]
+ },
+ {
+  "name": "card_equipment_rare",
+  "category": "Cards",
+  "group": "equipment",
+  "size_px": [
+   150,
+   190
+  ],
+  "nine_slice_px": null,
+  "rarity": "rare",
+  "item_px": [
+   15,
+   28,
+   120,
+   110
+  ]
+ },
+ {
+  "name": "card_equipment_epic",
+  "category": "Cards",
+  "group": "equipment",
+  "size_px": [
+   150,
+   190
+  ],
+  "nine_slice_px": null,
+  "rarity": "epic",
+  "item_px": [
+   15,
+   28,
+   120,
+   110
+  ]
+ },
+ {
+  "name": "card_equipment_legendary",
+  "category": "Cards",
+  "group": "equipment",
+  "size_px": [
+   150,
+   190
+  ],
+  "nine_slice_px": null,
+  "rarity": "legendary",
+  "item_px": [
+   15,
+   28,
+   120,
+   110
+  ]
+ },
+ {
+  "name": "card_daily_reward_default",
+  "category": "Cards",
+  "group": "daily_reward",
+  "size_px": [
+   128,
+   160
+  ],
+  "nine_slice_px": null,
+  "item_center_px": [
+   64,
+   98
+  ]
+ },
+ {
+  "name": "card_daily_reward_today",
+  "category": "Cards",
+  "group": "daily_reward",
+  "size_px": [
+   128,
+   160
+  ],
+  "nine_slice_px": null,
+  "item_center_px": [
+   64,
+   98
+  ]
+ },
+ {
+  "name": "card_daily_reward_claimed",
+  "category": "Cards",
+  "group": "daily_reward",
+  "size_px": [
+   128,
+   160
+  ],
+  "nine_slice_px": null,
+  "item_center_px": [
+   64,
+   98
+  ]
+ },
+ {
+  "name": "card_achievement_progress",
+  "category": "Cards",
+  "group": "achievement",
+  "size_px": [
+   340,
+   96
+  ],
+  "nine_slice_px": null,
+  "title_px": [
+   92,
+   16,
+   228,
+   36
+  ],
+  "progress_px": [
+   92,
+   62,
+   228,
+   14
+  ]
+ },
+ {
+  "name": "card_achievement_complete",
+  "category": "Cards",
+  "group": "achievement",
+  "size_px": [
+   340,
+   96
+  ],
+  "nine_slice_px": null,
+  "title_px": [
+   92,
+   16,
+   228,
+   36
+  ],
+  "progress_px": [
+   92,
+   62,
+   228,
+   14
+  ]
+ },
+ {
+  "name": "card_corner_tag_coral",
+  "category": "Cards",
+  "group": "corner_tag",
+  "size_px": [
+   72,
+   72
+  ],
+  "nine_slice_px": null,
+  "usage": "top-right of a card; rotate text 45 degrees along the band"
+ },
+ {
+  "name": "card_corner_tag_mint",
+  "category": "Cards",
+  "group": "corner_tag",
+  "size_px": [
+   72,
+   72
+  ],
+  "nine_slice_px": null,
+  "usage": "top-right of a card; rotate text 45 degrees along the band"
+ },
+ {
+  "name": "card_corner_tag_yellow",
+  "category": "Cards",
+  "group": "corner_tag",
+  "size_px": [
+   72,
+   72
+  ],
+  "nine_slice_px": null,
+  "usage": "top-right of a card; rotate text 45 degrees along the band"
+ },
+ {
+  "name": "price_label_coin",
+  "category": "Cards",
+  "group": "price_label",
+  "size_px": [
+   112,
+   36
+  ],
+  "nine_slice_px": [
+   40,
+   18,
+   18,
+   17
+  ],
+  "text_left_px": 40
+ },
+ {
+  "name": "price_label_gem",
+  "category": "Cards",
+  "group": "price_label",
+  "size_px": [
+   112,
+   36
+  ],
+  "nine_slice_px": [
+   40,
+   18,
+   18,
+   17
+  ],
+  "text_left_px": 40
+ },
+ {
+  "name": "price_label_cash",
+  "category": "Cards",
+  "group": "price_label",
+  "size_px": [
+   112,
+   36
+  ],
+  "nine_slice_px": [
+   18,
+   18,
+   18,
+   17
+  ],
+  "text_left_px": 16
+ },
+ {
+  "name": "lock_overlay",
+  "category": "Cards",
+  "group": "lock_overlay",
+  "size_px": [
+   88,
+   91
+  ],
+  "nine_slice_px": null,
+  "usage": "centre over any locked item"
+ },
+ {
+  "name": "avatar_placeholder",
+  "category": "Cards",
+  "group": "avatar_placeholder",
+  "size_px": [
+   96,
+   96
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "card_leaderboard_first",
+  "category": "Cards",
+  "group": "leaderboard",
+  "size_px": [
+   420,
+   64
+  ],
+  "nine_slice_px": [
+   110,
+   32,
+   40,
+   31
+  ],
+  "rank_center_px": [
+   32,
+   32
+  ],
+  "avatar_center_px": [
+   84,
+   32
+  ],
+  "text_left_px": 116
+ },
+ {
+  "name": "card_leaderboard_second",
+  "category": "Cards",
+  "group": "leaderboard",
+  "size_px": [
+   420,
+   64
+  ],
+  "nine_slice_px": [
+   110,
+   32,
+   40,
+   31
+  ],
+  "rank_center_px": [
+   32,
+   32
+  ],
+  "avatar_center_px": [
+   84,
+   32
+  ],
+  "text_left_px": 116
+ },
+ {
+  "name": "card_leaderboard_third",
+  "category": "Cards",
+  "group": "leaderboard",
+  "size_px": [
+   420,
+   64
+  ],
+  "nine_slice_px": [
+   110,
+   32,
+   40,
+   31
+  ],
+  "rank_center_px": [
+   32,
+   32
+  ],
+  "avatar_center_px": [
+   84,
+   32
+  ],
+  "text_left_px": 116
+ },
+ {
+  "name": "card_leaderboard_default",
+  "category": "Cards",
+  "group": "leaderboard",
+  "size_px": [
+   420,
+   64
+  ],
+  "nine_slice_px": [
+   110,
+   32,
+   40,
+   31
+  ],
+  "rank_center_px": [
+   32,
+   32
+  ],
+  "avatar_center_px": [
+   84,
+   32
+  ],
+  "text_left_px": 116
+ },
+ {
+  "name": "card_leaderboard_self",
+  "category": "Cards",
+  "group": "leaderboard",
+  "size_px": [
+   420,
+   64
+  ],
+  "nine_slice_px": [
+   110,
+   32,
+   40,
+   31
+  ],
+  "rank_center_px": [
+   32,
+   32
+  ],
+  "avatar_center_px": [
+   84,
+   32
+  ],
+  "text_left_px": 116
+ },
+ {
+  "name": "card_profile",
+  "category": "Cards",
+  "group": "profile",
+  "size_px": [
+   340,
+   132
+  ],
+  "nine_slice_px": null,
+  "avatar_center_px": [
+   64,
+   72
+  ]
+ },
+ {
+  "name": "popup_achievement_unlocked",
+  "category": "Popups",
+  "group": "achievement_unlocked",
+  "size_px": [
+   320,
+   274
+  ],
+  "nine_slice_px": [
+   30,
+   110,
+   30,
+   30
+  ],
+  "title_y_px": 118,
+  "body_px": [
+   24,
+   140,
+   272,
+   70
+  ]
+ },
+ {
+  "name": "popup_level_up",
+  "category": "Popups",
+  "group": "level_up",
+  "size_px": [
+   320,
+   274
+  ],
+  "nine_slice_px": [
+   30,
+   110,
+   30,
+   30
+  ],
+  "title_y_px": 118,
+  "body_px": [
+   24,
+   140,
+   272,
+   70
+  ]
+ },
+ {
+  "name": "popup_reward_collected",
+  "category": "Popups",
+  "group": "reward_collected",
+  "size_px": [
+   320,
+   274
+  ],
+  "nine_slice_px": [
+   30,
+   110,
+   30,
+   30
+  ],
+  "title_y_px": 118,
+  "body_px": [
+   24,
+   140,
+   272,
+   70
+  ]
+ },
+ {
+  "name": "popup_purchase_confirm",
+  "category": "Popups",
+  "group": "purchase_confirm",
+  "size_px": [
+   320,
+   274
+  ],
+  "nine_slice_px": [
+   30,
+   110,
+   30,
+   30
+  ],
+  "title_y_px": 118,
+  "body_px": [
+   24,
+   140,
+   272,
+   70
+  ]
+ },
+ {
+  "name": "popup_item_unlocked",
+  "category": "Popups",
+  "group": "item_unlocked",
+  "size_px": [
+   320,
+   274
+  ],
+  "nine_slice_px": [
+   30,
+   110,
+   30,
+   30
+  ],
+  "title_y_px": 118,
+  "body_px": [
+   24,
+   140,
+   272,
+   70
+  ]
+ },
+ {
+  "name": "popup_insufficient_currency",
+  "category": "Popups",
+  "group": "insufficient_currency",
+  "size_px": [
+   320,
+   274
+  ],
+  "nine_slice_px": [
+   30,
+   110,
+   30,
+   30
+  ],
+  "title_y_px": 118,
+  "body_px": [
+   24,
+   140,
+   272,
+   70
+  ]
+ },
+ {
+  "name": "popup_connection_error",
+  "category": "Popups",
+  "group": "connection_error",
+  "size_px": [
+   320,
+   274
+  ],
+  "nine_slice_px": [
+   30,
+   110,
+   30,
+   30
+  ],
+  "title_y_px": 118,
+  "body_px": [
+   24,
+   140,
+   272,
+   70
+  ]
+ },
+ {
+  "name": "popup_info",
+  "category": "Popups",
+  "group": "info",
+  "size_px": [
+   320,
+   274
+  ],
+  "nine_slice_px": [
+   30,
+   110,
+   30,
+   30
+  ],
+  "title_y_px": 118,
+  "body_px": [
+   24,
+   140,
+   272,
+   70
+  ]
+ },
+ {
+  "name": "popup_warning",
+  "category": "Popups",
+  "group": "warning",
+  "size_px": [
+   320,
+   274
+  ],
+  "nine_slice_px": [
+   30,
+   110,
+   30,
+   30
+  ],
+  "title_y_px": 118,
+  "body_px": [
+   24,
+   140,
+   272,
+   70
+  ]
+ },
+ {
+  "name": "popup_daily_reward",
+  "category": "Popups",
+  "group": "daily_reward",
+  "size_px": [
+   320,
+   274
+  ],
+  "nine_slice_px": [
+   30,
+   110,
+   30,
+   30
+  ],
+  "title_y_px": 118,
+  "body_px": [
+   24,
+   140,
+   272,
+   70
+  ]
+ },
+ {
+  "name": "toast_default",
+  "category": "Popups",
+  "group": "toast",
+  "size_px": [
+   332,
+   76
+  ],
+  "nine_slice_px": [
+   36,
+   36,
+   36,
+   39
+  ],
+  "text_left_px": 24
+ },
+ {
+  "name": "toast_success",
+  "category": "Popups",
+  "group": "toast",
+  "size_px": [
+   332,
+   76
+  ],
+  "nine_slice_px": [
+   72,
+   36,
+   36,
+   39
+  ],
+  "text_left_px": 72
+ },
+ {
+  "name": "toast_error",
+  "category": "Popups",
+  "group": "toast",
+  "size_px": [
+   332,
+   76
+  ],
+  "nine_slice_px": [
+   72,
+   36,
+   36,
+   39
+  ],
+  "text_left_px": 72
+ },
+ {
+  "name": "toast_warning",
+  "category": "Popups",
+  "group": "toast",
+  "size_px": [
+   332,
+   76
+  ],
+  "nine_slice_px": [
+   72,
+   36,
+   36,
+   39
+  ],
+  "text_left_px": 72
+ },
+ {
+  "name": "toast_info",
+  "category": "Popups",
+  "group": "toast",
+  "size_px": [
+   332,
+   76
+  ],
+  "nine_slice_px": [
+   72,
+   36,
+   36,
+   39
+  ],
+  "text_left_px": 72
+ },
+ {
+  "name": "toast_achievement",
+  "category": "Popups",
+  "group": "toast",
+  "size_px": [
+   332,
+   76
+  ],
+  "nine_slice_px": [
+   72,
+   36,
+   36,
+   39
+  ],
+  "text_left_px": 72
+ },
+ {
+  "name": "toast_new_item",
+  "category": "Popups",
+  "group": "toast",
+  "size_px": [
+   332,
+   76
+  ],
+  "nine_slice_px": [
+   72,
+   36,
+   36,
+   39
+  ],
+  "text_left_px": 72
+ },
+ {
+  "name": "speech_bubble_left",
+  "category": "Popups",
+  "group": "speech_bubble",
+  "size_px": [
+   240,
+   140
+  ],
+  "nine_slice_px": null,
+  "text_px": [
+   20,
+   16,
+   200,
+   80
+  ]
+ },
+ {
+  "name": "speech_bubble_right",
+  "category": "Popups",
+  "group": "speech_bubble",
+  "size_px": [
+   240,
+   140
+  ],
+  "nine_slice_px": null,
+  "text_px": [
+   20,
+   16,
+   200,
+   80
+  ]
+ },
+ {
+  "name": "speech_bubble_thought",
+  "category": "Popups",
+  "group": "speech_bubble",
+  "size_px": [
+   220,
+   142
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "tutorial_pointer",
+  "category": "Popups",
+  "group": "tutorial_pointer",
+  "size_px": [
+   120,
+   120
+  ],
+  "nine_slice_px": null,
+  "hotspot_px": [
+   36,
+   36
+  ]
+ },
+ {
+  "name": "overlay_loading_panel",
+  "category": "Popups",
+  "group": "loading_overlay",
+  "size_px": [
+   220,
+   168
+  ],
+  "nine_slice_px": null,
+  "text_center_px": [
+   108,
+   130
+  ],
+  "usage": "place over overlay_dim; rotate spinner_40 or use this static frame"
+ },
+ {
+  "name": "overlay_success_burst",
+  "category": "Popups",
+  "group": "success_overlay",
+  "size_px": [
+   200,
+   200
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "reward_rays",
+  "category": "Popups",
+  "group": "reward_rays",
+  "size_px": [
+   320,
+   320
+  ],
+  "nine_slice_px": null,
+  "usage": "rotate slowly behind a reward"
+ },
+ {
+  "name": "hud_bar_health_frame",
+  "category": "HUD",
+  "group": "stat_bar",
+  "size_px": [
+   240,
+   44
+  ],
+  "nine_slice_px": [
+   46,
+   22,
+   16,
+   21
+  ],
+  "fill_area_px": [
+   26,
+   10,
+   210,
+   24
+  ],
+  "cap": "hud_bar_health_cap",
+  "draw_order": "frame, fill, cap"
+ },
+ {
+  "name": "hud_bar_health_fill",
+  "category": "HUD",
+  "group": "stat_bar",
+  "size_px": [
+   210,
+   24
+  ],
+  "nine_slice_px": [
+   28,
+   12,
+   12,
+   11
+  ],
+  "note": "place at fill_area_px; minimum width 28 px stays hidden under the cap"
+ },
+ {
+  "name": "hud_bar_health_cap",
+  "category": "HUD",
+  "group": "stat_bar",
+  "size_px": [
+   44,
+   44
+  ],
+  "nine_slice_px": null,
+  "place_at_px": [
+   0,
+   0
+  ]
+ },
+ {
+  "name": "hud_bar_shield_frame",
+  "category": "HUD",
+  "group": "stat_bar",
+  "size_px": [
+   240,
+   44
+  ],
+  "nine_slice_px": [
+   46,
+   22,
+   16,
+   21
+  ],
+  "fill_area_px": [
+   26,
+   10,
+   210,
+   24
+  ],
+  "cap": "hud_bar_shield_cap",
+  "draw_order": "frame, fill, cap"
+ },
+ {
+  "name": "hud_bar_shield_fill",
+  "category": "HUD",
+  "group": "stat_bar",
+  "size_px": [
+   210,
+   24
+  ],
+  "nine_slice_px": [
+   28,
+   12,
+   12,
+   11
+  ],
+  "note": "place at fill_area_px; minimum width 28 px stays hidden under the cap"
+ },
+ {
+  "name": "hud_bar_shield_cap",
+  "category": "HUD",
+  "group": "stat_bar",
+  "size_px": [
+   44,
+   44
+  ],
+  "nine_slice_px": null,
+  "place_at_px": [
+   0,
+   0
+  ]
+ },
+ {
+  "name": "hud_bar_mana_frame",
+  "category": "HUD",
+  "group": "stat_bar",
+  "size_px": [
+   240,
+   44
+  ],
+  "nine_slice_px": [
+   46,
+   22,
+   16,
+   21
+  ],
+  "fill_area_px": [
+   26,
+   10,
+   210,
+   24
+  ],
+  "cap": "hud_bar_mana_cap",
+  "draw_order": "frame, fill, cap"
+ },
+ {
+  "name": "hud_bar_mana_fill",
+  "category": "HUD",
+  "group": "stat_bar",
+  "size_px": [
+   210,
+   24
+  ],
+  "nine_slice_px": [
+   28,
+   12,
+   12,
+   11
+  ],
+  "note": "place at fill_area_px; minimum width 28 px stays hidden under the cap"
+ },
+ {
+  "name": "hud_bar_mana_cap",
+  "category": "HUD",
+  "group": "stat_bar",
+  "size_px": [
+   44,
+   44
+  ],
+  "nine_slice_px": null,
+  "place_at_px": [
+   0,
+   0
+  ]
+ },
+ {
+  "name": "hud_bar_stamina_frame",
+  "category": "HUD",
+  "group": "stat_bar",
+  "size_px": [
+   240,
+   44
+  ],
+  "nine_slice_px": [
+   46,
+   22,
+   16,
+   21
+  ],
+  "fill_area_px": [
+   26,
+   10,
+   210,
+   24
+  ],
+  "cap": "hud_bar_stamina_cap",
+  "draw_order": "frame, fill, cap"
+ },
+ {
+  "name": "hud_bar_stamina_fill",
+  "category": "HUD",
+  "group": "stat_bar",
+  "size_px": [
+   210,
+   24
+  ],
+  "nine_slice_px": [
+   28,
+   12,
+   12,
+   11
+  ],
+  "note": "place at fill_area_px; minimum width 28 px stays hidden under the cap"
+ },
+ {
+  "name": "hud_bar_stamina_cap",
+  "category": "HUD",
+  "group": "stat_bar",
+  "size_px": [
+   44,
+   44
+  ],
+  "nine_slice_px": null,
+  "place_at_px": [
+   0,
+   0
+  ]
+ },
+ {
+  "name": "hud_bar_energy_frame",
+  "category": "HUD",
+  "group": "stat_bar",
+  "size_px": [
+   240,
+   44
+  ],
+  "nine_slice_px": [
+   46,
+   22,
+   16,
+   21
+  ],
+  "fill_area_px": [
+   26,
+   10,
+   210,
+   24
+  ],
+  "cap": "hud_bar_energy_cap",
+  "draw_order": "frame, fill, cap"
+ },
+ {
+  "name": "hud_bar_energy_fill",
+  "category": "HUD",
+  "group": "stat_bar",
+  "size_px": [
+   210,
+   24
+  ],
+  "nine_slice_px": [
+   28,
+   12,
+   12,
+   11
+  ],
+  "note": "place at fill_area_px; minimum width 28 px stays hidden under the cap"
+ },
+ {
+  "name": "hud_bar_energy_cap",
+  "category": "HUD",
+  "group": "stat_bar",
+  "size_px": [
+   44,
+   44
+  ],
+  "nine_slice_px": null,
+  "place_at_px": [
+   0,
+   0
+  ]
+ },
+ {
+  "name": "hud_bar_experience_frame",
+  "category": "HUD",
+  "group": "stat_bar",
+  "size_px": [
+   240,
+   44
+  ],
+  "nine_slice_px": [
+   46,
+   22,
+   16,
+   21
+  ],
+  "fill_area_px": [
+   26,
+   10,
+   210,
+   24
+  ],
+  "cap": "hud_bar_experience_cap",
+  "draw_order": "frame, fill, cap"
+ },
+ {
+  "name": "hud_bar_experience_fill",
+  "category": "HUD",
+  "group": "stat_bar",
+  "size_px": [
+   210,
+   24
+  ],
+  "nine_slice_px": [
+   28,
+   12,
+   12,
+   11
+  ],
+  "note": "place at fill_area_px; minimum width 28 px stays hidden under the cap"
+ },
+ {
+  "name": "hud_bar_experience_cap",
+  "category": "HUD",
+  "group": "stat_bar",
+  "size_px": [
+   44,
+   44
+  ],
+  "nine_slice_px": null,
+  "place_at_px": [
+   0,
+   0
+  ]
+ },
+ {
+  "name": "hud_boss_bar_frame",
+  "category": "HUD",
+  "group": "boss_bar",
+  "size_px": [
+   520,
+   64
+  ],
+  "nine_slice_px": [
+   80,
+   32,
+   24,
+   31
+  ],
+  "fill_area_px": [
+   44,
+   18,
+   460,
+   30
+  ],
+  "cap": "hud_boss_bar_cap",
+  "draw_order": "frame, fill, cap"
+ },
+ {
+  "name": "hud_boss_bar_fill",
+  "category": "HUD",
+  "group": "boss_bar",
+  "size_px": [
+   460,
+   30
+  ],
+  "nine_slice_px": [
+   36,
+   15,
+   15,
+   14
+  ],
+  "note": "place at fill_area_px; minimum width 36 px stays hidden under the cap"
+ },
+ {
+  "name": "hud_boss_bar_cap",
+  "category": "HUD",
+  "group": "boss_bar",
+  "size_px": [
+   68,
+   68
+  ],
+  "nine_slice_px": null,
+  "place_at_px": [
+   0,
+   0
+  ]
+ },
+ {
+  "name": "hud_enemy_bar_track",
+  "category": "HUD",
+  "group": "enemy_bar",
+  "size_px": [
+   64,
+   12
+  ],
+  "nine_slice_px": [
+   6,
+   6,
+   6,
+   5
+  ]
+ },
+ {
+  "name": "hud_enemy_bar_fill",
+  "category": "HUD",
+  "group": "enemy_bar",
+  "size_px": [
+   64,
+   12
+  ],
+  "nine_slice_px": [
+   6,
+   6,
+   6,
+   5
+  ]
+ },
+ {
+  "name": "hud_counter_coin",
+  "category": "HUD",
+  "group": "counter",
+  "size_px": [
+   176,
+   48
+  ],
+  "nine_slice_px": [
+   48,
+   24,
+   40,
+   23
+  ],
+  "text_px": [
+   48,
+   6,
+   88,
+   36
+  ]
+ },
+ {
+  "name": "hud_counter_gem",
+  "category": "HUD",
+  "group": "counter",
+  "size_px": [
+   176,
+   48
+  ],
+  "nine_slice_px": [
+   48,
+   24,
+   40,
+   23
+  ],
+  "text_px": [
+   48,
+   6,
+   88,
+   36
+  ]
+ },
+ {
+  "name": "hud_counter_energy",
+  "category": "HUD",
+  "group": "counter",
+  "size_px": [
+   176,
+   48
+  ],
+  "nine_slice_px": [
+   48,
+   24,
+   40,
+   23
+  ],
+  "text_px": [
+   48,
+   6,
+   88,
+   36
+  ]
+ },
+ {
+  "name": "hud_counter_lives",
+  "category": "HUD",
+  "group": "counter",
+  "size_px": [
+   176,
+   48
+  ],
+  "nine_slice_px": [
+   48,
+   24,
+   40,
+   23
+  ],
+  "text_px": [
+   48,
+   6,
+   88,
+   36
+  ]
+ },
+ {
+  "name": "hud_counter_blank",
+  "category": "HUD",
+  "group": "counter",
+  "size_px": [
+   140,
+   48
+  ],
+  "nine_slice_px": [
+   48,
+   24,
+   24,
+   23
+  ],
+  "icon_center_px": [
+   22,
+   24
+  ]
+ },
+ {
+  "name": "hud_score",
+  "category": "HUD",
+  "group": "score",
+  "size_px": [
+   232,
+   56
+  ],
+  "nine_slice_px": [
+   56,
+   28,
+   26,
+   27
+  ],
+  "text_px": [
+   56,
+   8,
+   160,
+   42
+  ]
+ },
+ {
+  "name": "hud_highscore",
+  "category": "HUD",
+  "group": "score",
+  "size_px": [
+   232,
+   56
+  ],
+  "nine_slice_px": [
+   56,
+   28,
+   26,
+   27
+  ],
+  "text_px": [
+   56,
+   8,
+   160,
+   42
+  ]
+ },
+ {
+  "name": "hud_timer",
+  "category": "HUD",
+  "group": "timer",
+  "size_px": [
+   136,
+   44
+  ],
+  "nine_slice_px": [
+   44,
+   22,
+   22,
+   21
+  ],
+  "text_px": [
+   44,
+   0,
+   80,
+   44
+  ]
+ },
+ {
+  "name": "hud_timer_urgent",
+  "category": "HUD",
+  "group": "timer",
+  "size_px": [
+   136,
+   44
+  ],
+  "nine_slice_px": [
+   44,
+   22,
+   22,
+   21
+  ],
+  "text_px": [
+   44,
+   0,
+   80,
+   44
+  ]
+ },
+ {
+  "name": "hud_wave",
+  "category": "HUD",
+  "group": "wave",
+  "size_px": [
+   156,
+   44
+  ],
+  "nine_slice_px": null,
+  "pips": "3 of 5 shown; recolour at runtime"
+ },
+ {
+  "name": "hud_combo_yellow",
+  "category": "HUD",
+  "group": "combo",
+  "size_px": [
+   96,
+   96
+  ],
+  "nine_slice_px": null,
+  "text_center_px": [
+   48,
+   50
+  ]
+ },
+ {
+  "name": "hud_combo_coral",
+  "category": "HUD",
+  "group": "combo",
+  "size_px": [
+   96,
+   96
+  ],
+  "nine_slice_px": null,
+  "text_center_px": [
+   48,
+   50
+  ]
+ },
+ {
+  "name": "hud_damage_bg_normal",
+  "category": "HUD",
+  "group": "damage_number",
+  "size_px": [
+   84,
+   56
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "hud_damage_bg_critical",
+  "category": "HUD",
+  "group": "damage_number",
+  "size_px": [
+   84,
+   56
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "hud_damage_bg_heal",
+  "category": "HUD",
+  "group": "damage_number",
+  "size_px": [
+   84,
+   56
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "hud_quantity_badge_9slice",
+  "category": "HUD",
+  "group": "quantity_badge",
+  "size_px": [
+   32,
+   22
+  ],
+  "nine_slice_px": [
+   11,
+   11,
+   11,
+   10
+  ],
+  "text_color": "#FFFFFF"
+ },
+ {
+  "name": "hud_level_badge",
+  "category": "HUD",
+  "group": "level_badge",
+  "size_px": [
+   56,
+   60
+  ],
+  "nine_slice_px": null,
+  "text_center_px": [
+   28,
+   27
+  ]
+ },
+ {
+  "name": "hud_level_hex_lavender",
+  "category": "HUD",
+  "group": "level_badge",
+  "size_px": [
+   56,
+   60
+  ],
+  "nine_slice_px": null,
+  "text_center_px": [
+   28,
+   31
+  ]
+ },
+ {
+  "name": "hud_level_hex_yellow",
+  "category": "HUD",
+  "group": "level_badge",
+  "size_px": [
+   56,
+   60
+  ],
+  "nine_slice_px": null,
+  "text_center_px": [
+   28,
+   31
+  ]
+ },
+ {
+  "name": "hud_ability_slot_default",
+  "category": "HUD",
+  "group": "ability_slot",
+  "size_px": [
+   76,
+   79
+  ],
+  "nine_slice_px": null,
+  "icon_center_px": [
+   36,
+   36
+  ]
+ },
+ {
+  "name": "hud_ability_slot_ready",
+  "category": "HUD",
+  "group": "ability_slot",
+  "size_px": [
+   76,
+   79
+  ],
+  "nine_slice_px": null,
+  "icon_center_px": [
+   36,
+   36
+  ]
+ },
+ {
+  "name": "hud_ability_slot_cooldown",
+  "category": "HUD",
+  "group": "ability_slot",
+  "size_px": [
+   76,
+   79
+  ],
+  "nine_slice_px": null,
+  "icon_center_px": [
+   36,
+   36
+  ]
+ },
+ {
+  "name": "hud_ability_slot_locked",
+  "category": "HUD",
+  "group": "ability_slot",
+  "size_px": [
+   76,
+   79
+  ],
+  "nine_slice_px": null,
+  "icon_center_px": [
+   36,
+   36
+  ]
+ },
+ {
+  "name": "hud_ability_slot_selected",
+  "category": "HUD",
+  "group": "ability_slot",
+  "size_px": [
+   76,
+   79
+  ],
+  "nine_slice_px": null,
+  "icon_center_px": [
+   36,
+   36
+  ]
+ },
+ {
+  "name": "hud_skill_slot_default",
+  "category": "HUD",
+  "group": "skill_slot",
+  "size_px": [
+   64,
+   72
+  ],
+  "nine_slice_px": null,
+  "icon_center_px": [
+   32,
+   37
+  ]
+ },
+ {
+  "name": "hud_skill_slot_active",
+  "category": "HUD",
+  "group": "skill_slot",
+  "size_px": [
+   64,
+   72
+  ],
+  "nine_slice_px": null,
+  "icon_center_px": [
+   32,
+   37
+  ]
+ },
+ {
+  "name": "hud_skill_slot_locked",
+  "category": "HUD",
+  "group": "skill_slot",
+  "size_px": [
+   64,
+   72
+  ],
+  "nine_slice_px": null,
+  "icon_center_px": [
+   32,
+   37
+  ]
+ },
+ {
+  "name": "hud_inventory_slot_empty",
+  "category": "HUD",
+  "group": "inventory_slot",
+  "size_px": [
+   64,
+   64
+  ],
+  "nine_slice_px": [
+   16,
+   16,
+   16,
+   16
+  ]
+ },
+ {
+  "name": "hud_inventory_slot_hover",
+  "category": "HUD",
+  "group": "inventory_slot",
+  "size_px": [
+   64,
+   64
+  ],
+  "nine_slice_px": [
+   16,
+   16,
+   16,
+   16
+  ]
+ },
+ {
+  "name": "hud_inventory_slot_selected",
+  "category": "HUD",
+  "group": "inventory_slot",
+  "size_px": [
+   64,
+   64
+  ],
+  "nine_slice_px": [
+   16,
+   16,
+   16,
+   16
+  ]
+ },
+ {
+  "name": "hud_inventory_slot_locked",
+  "category": "HUD",
+  "group": "inventory_slot",
+  "size_px": [
+   64,
+   64
+  ],
+  "nine_slice_px": [
+   16,
+   16,
+   16,
+   16
+  ]
+ },
+ {
+  "name": "hud_inventory_slot_common",
+  "category": "HUD",
+  "group": "inventory_slot",
+  "size_px": [
+   64,
+   64
+  ],
+  "nine_slice_px": [
+   16,
+   16,
+   16,
+   16
+  ],
+  "rarity": "common"
+ },
+ {
+  "name": "hud_inventory_slot_uncommon",
+  "category": "HUD",
+  "group": "inventory_slot",
+  "size_px": [
+   64,
+   64
+  ],
+  "nine_slice_px": [
+   16,
+   16,
+   16,
+   16
+  ],
+  "rarity": "uncommon"
+ },
+ {
+  "name": "hud_inventory_slot_rare",
+  "category": "HUD",
+  "group": "inventory_slot",
+  "size_px": [
+   64,
+   64
+  ],
+  "nine_slice_px": [
+   16,
+   16,
+   16,
+   16
+  ],
+  "rarity": "rare"
+ },
+ {
+  "name": "hud_inventory_slot_epic",
+  "category": "HUD",
+  "group": "inventory_slot",
+  "size_px": [
+   64,
+   64
+  ],
+  "nine_slice_px": [
+   16,
+   16,
+   16,
+   16
+  ],
+  "rarity": "epic"
+ },
+ {
+  "name": "hud_inventory_slot_legendary",
+  "category": "HUD",
+  "group": "inventory_slot",
+  "size_px": [
+   64,
+   64
+  ],
+  "nine_slice_px": [
+   16,
+   16,
+   16,
+   16
+  ],
+  "rarity": "legendary"
+ },
+ {
+  "name": "hud_cooldown_overlay_00",
+  "category": "HUD",
+  "group": "cooldown",
+  "size_px": [
+   60,
+   60
+  ],
+  "nine_slice_px": null,
+  "remaining": "100%",
+  "usage": "draw over an ability slot face; or use a radial shader"
+ },
+ {
+  "name": "hud_cooldown_overlay_01",
+  "category": "HUD",
+  "group": "cooldown",
+  "size_px": [
+   60,
+   60
+  ],
+  "nine_slice_px": null,
+  "remaining": "87.5%",
+  "usage": "draw over an ability slot face; or use a radial shader"
+ },
+ {
+  "name": "hud_cooldown_overlay_02",
+  "category": "HUD",
+  "group": "cooldown",
+  "size_px": [
+   60,
+   60
+  ],
+  "nine_slice_px": null,
+  "remaining": "75%",
+  "usage": "draw over an ability slot face; or use a radial shader"
+ },
+ {
+  "name": "hud_cooldown_overlay_03",
+  "category": "HUD",
+  "group": "cooldown",
+  "size_px": [
+   60,
+   60
+  ],
+  "nine_slice_px": null,
+  "remaining": "62.5%",
+  "usage": "draw over an ability slot face; or use a radial shader"
+ },
+ {
+  "name": "hud_cooldown_overlay_04",
+  "category": "HUD",
+  "group": "cooldown",
+  "size_px": [
+   60,
+   60
+  ],
+  "nine_slice_px": null,
+  "remaining": "50%",
+  "usage": "draw over an ability slot face; or use a radial shader"
+ },
+ {
+  "name": "hud_cooldown_overlay_05",
+  "category": "HUD",
+  "group": "cooldown",
+  "size_px": [
+   60,
+   60
+  ],
+  "nine_slice_px": null,
+  "remaining": "37.5%",
+  "usage": "draw over an ability slot face; or use a radial shader"
+ },
+ {
+  "name": "hud_cooldown_overlay_06",
+  "category": "HUD",
+  "group": "cooldown",
+  "size_px": [
+   60,
+   60
+  ],
+  "nine_slice_px": null,
+  "remaining": "25%",
+  "usage": "draw over an ability slot face; or use a radial shader"
+ },
+ {
+  "name": "hud_cooldown_overlay_07",
+  "category": "HUD",
+  "group": "cooldown",
+  "size_px": [
+   60,
+   60
+  ],
+  "nine_slice_px": null,
+  "remaining": "12.5%",
+  "usage": "draw over an ability slot face; or use a radial shader"
+ },
+ {
+  "name": "hud_quick_toolbar_9slice",
+  "category": "HUD",
+  "group": "toolbar",
+  "size_px": [
+   392,
+   92
+  ],
+  "nine_slice_px": [
+   30,
+   30,
+   30,
+   34
+  ],
+  "usage": "place hud_inventory_slot_* inside, 12 px gap"
+ },
+ {
+  "name": "hud_quest_tracker_9slice",
+  "category": "HUD",
+  "group": "quest_tracker",
+  "size_px": [
+   272,
+   168
+  ],
+  "nine_slice_px": [
+   24,
+   52,
+   24,
+   24
+  ],
+  "title_px": [
+   40,
+   12,
+   92,
+   30
+  ]
+ },
+ {
+  "name": "hud_objective_check_todo",
+  "category": "HUD",
+  "group": "quest_tracker",
+  "size_px": [
+   24,
+   24
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "hud_objective_check_done",
+  "category": "HUD",
+  "group": "quest_tracker",
+  "size_px": [
+   24,
+   24
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "hud_objective_tracker_9slice",
+  "category": "HUD",
+  "group": "objective",
+  "size_px": [
+   276,
+   60
+  ],
+  "nine_slice_px": [
+   60,
+   30,
+   30,
+   29
+  ],
+  "text_left_px": 60
+ },
+ {
+  "name": "hud_minimap_frame_round",
+  "category": "HUD",
+  "group": "minimap",
+  "size_px": [
+   176,
+   176
+  ],
+  "nine_slice_px": null,
+  "map_circle_px": [
+   88,
+   88,
+   72
+  ]
+ },
+ {
+  "name": "hud_minimap_frame_square",
+  "category": "HUD",
+  "group": "minimap",
+  "size_px": [
+   176,
+   176
+  ],
+  "nine_slice_px": [
+   36,
+   36,
+   36,
+   36
+  ],
+  "map_rect_px": [
+   16,
+   16,
+   144,
+   144
+  ]
+ },
+ {
+  "name": "hud_portrait_frame_round",
+  "category": "HUD",
+  "group": "portrait",
+  "size_px": [
+   104,
+   104
+  ],
+  "nine_slice_px": null,
+  "portrait_inner_px": [
+   13,
+   13,
+   74,
+   74
+  ],
+  "level_center_px": [
+   84,
+   84
+  ]
+ },
+ {
+  "name": "hud_portrait_frame_square",
+  "category": "HUD",
+  "group": "portrait",
+  "size_px": [
+   104,
+   104
+  ],
+  "nine_slice_px": null,
+  "portrait_inner_px": [
+   13,
+   13,
+   74,
+   74
+  ],
+  "level_center_px": [
+   84,
+   84
+  ]
+ },
+ {
+  "name": "hud_joystick_base",
+  "category": "HUD",
+  "group": "joystick",
+  "size_px": [
+   144,
+   144
+  ],
+  "nine_slice_px": null,
+  "knob_travel_px": 44
+ },
+ {
+  "name": "hud_joystick_knob_default",
+  "category": "HUD",
+  "group": "joystick",
+  "size_px": [
+   72,
+   75
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "hud_joystick_knob_pressed",
+  "category": "HUD",
+  "group": "joystick",
+  "size_px": [
+   72,
+   75
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "hud_radial_menu_6",
+  "category": "HUD",
+  "group": "radial_menu",
+  "size_px": [
+   200,
+   200
+  ],
+  "nine_slice_px": null,
+  "usage": "segment 0 is shown selected; icon centres at radius 69"
+ },
+ {
+  "name": "input_prompt_face",
+  "category": "HUD",
+  "group": "input_prompt",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "usage": "put the button letter or key name on top as text"
+ },
+ {
+  "name": "input_prompt_shoulder",
+  "category": "HUD",
+  "group": "input_prompt",
+  "size_px": [
+   80,
+   47
+  ],
+  "nine_slice_px": null,
+  "usage": "put the button letter or key name on top as text"
+ },
+ {
+  "name": "input_prompt_trigger",
+  "category": "HUD",
+  "group": "input_prompt",
+  "size_px": [
+   72,
+   55
+  ],
+  "nine_slice_px": null,
+  "usage": "put the button letter or key name on top as text"
+ },
+ {
+  "name": "input_prompt_key",
+  "category": "HUD",
+  "group": "input_prompt",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": [
+   14,
+   27,
+   14,
+   26
+  ],
+  "usage": "put the button letter or key name on top as text"
+ },
+ {
+  "name": "hud_status_effect_buff",
+  "category": "HUD",
+  "group": "status_effect",
+  "size_px": [
+   48,
+   52
+  ],
+  "nine_slice_px": null,
+  "icon_center_px": [
+   24,
+   24
+  ],
+  "timer_text_px": [
+   26,
+   34,
+   22,
+   16
+  ]
+ },
+ {
+  "name": "hud_status_effect_debuff",
+  "category": "HUD",
+  "group": "status_effect",
+  "size_px": [
+   48,
+   52
+  ],
+  "nine_slice_px": null,
+  "icon_center_px": [
+   24,
+   24
+  ],
+  "timer_text_px": [
+   26,
+   34,
+   22,
+   16
+  ]
+ },
+ {
+  "name": "hud_notification_achievement",
+  "category": "HUD",
+  "group": "notification",
+  "size_px": [
+   340,
+   84
+  ],
+  "nine_slice_px": [
+   92,
+   40,
+   30,
+   43
+  ],
+  "text_left_px": 96
+ },
+ {
+  "name": "hud_notification_new_item",
+  "category": "HUD",
+  "group": "notification",
+  "size_px": [
+   340,
+   84
+  ],
+  "nine_slice_px": [
+   92,
+   40,
+   30,
+   43
+  ],
+  "text_left_px": 96
+ },
+ {
+  "name": "hud_notification_level_up",
+  "category": "HUD",
+  "group": "notification",
+  "size_px": [
+   340,
+   84
+  ],
+  "nine_slice_px": [
+   92,
+   40,
+   30,
+   43
+  ],
+  "text_left_px": 96
+ },
+ {
+  "name": "progress_track_20_9slice",
+  "category": "Progress",
+  "group": "linear",
+  "size_px": [
+   240,
+   20
+  ],
+  "nine_slice_px": [
+   10,
+   10,
+   10,
+   9
+  ]
+ },
+ {
+  "name": "progress_fill_yellow_20_9slice",
+  "category": "Progress",
+  "group": "linear",
+  "size_px": [
+   120,
+   20
+  ],
+  "nine_slice_px": [
+   10,
+   10,
+   10,
+   9
+  ]
+ },
+ {
+  "name": "progress_fill_mint_20_9slice",
+  "category": "Progress",
+  "group": "linear",
+  "size_px": [
+   120,
+   20
+  ],
+  "nine_slice_px": [
+   10,
+   10,
+   10,
+   9
+  ]
+ },
+ {
+  "name": "progress_fill_lavender_20_9slice",
+  "category": "Progress",
+  "group": "linear",
+  "size_px": [
+   120,
+   20
+  ],
+  "nine_slice_px": [
+   10,
+   10,
+   10,
+   9
+  ]
+ },
+ {
+  "name": "progress_fill_coral_20_9slice",
+  "category": "Progress",
+  "group": "linear",
+  "size_px": [
+   120,
+   20
+  ],
+  "nine_slice_px": [
+   10,
+   10,
+   10,
+   9
+  ]
+ },
+ {
+  "name": "progress_fill_peach_20_9slice",
+  "category": "Progress",
+  "group": "linear",
+  "size_px": [
+   120,
+   20
+  ],
+  "nine_slice_px": [
+   10,
+   10,
+   10,
+   9
+  ]
+ },
+ {
+  "name": "progress_fill_blue_20_9slice",
+  "category": "Progress",
+  "group": "linear",
+  "size_px": [
+   120,
+   20
+  ],
+  "nine_slice_px": [
+   10,
+   10,
+   10,
+   9
+  ]
+ },
+ {
+  "name": "progress_track_12_9slice",
+  "category": "Progress",
+  "group": "linear",
+  "size_px": [
+   240,
+   12
+  ],
+  "nine_slice_px": [
+   6,
+   6,
+   6,
+   5
+  ]
+ },
+ {
+  "name": "progress_fill_yellow_12_9slice",
+  "category": "Progress",
+  "group": "linear",
+  "size_px": [
+   120,
+   12
+  ],
+  "nine_slice_px": [
+   6,
+   6,
+   6,
+   5
+  ]
+ },
+ {
+  "name": "progress_fill_mint_12_9slice",
+  "category": "Progress",
+  "group": "linear",
+  "size_px": [
+   120,
+   12
+  ],
+  "nine_slice_px": [
+   6,
+   6,
+   6,
+   5
+  ]
+ },
+ {
+  "name": "progress_fill_lavender_12_9slice",
+  "category": "Progress",
+  "group": "linear",
+  "size_px": [
+   120,
+   12
+  ],
+  "nine_slice_px": [
+   6,
+   6,
+   6,
+   5
+  ]
+ },
+ {
+  "name": "progress_fill_coral_12_9slice",
+  "category": "Progress",
+  "group": "linear",
+  "size_px": [
+   120,
+   12
+  ],
+  "nine_slice_px": [
+   6,
+   6,
+   6,
+   5
+  ]
+ },
+ {
+  "name": "progress_fill_peach_12_9slice",
+  "category": "Progress",
+  "group": "linear",
+  "size_px": [
+   120,
+   12
+  ],
+  "nine_slice_px": [
+   6,
+   6,
+   6,
+   5
+  ]
+ },
+ {
+  "name": "progress_fill_blue_12_9slice",
+  "category": "Progress",
+  "group": "linear",
+  "size_px": [
+   120,
+   12
+  ],
+  "nine_slice_px": [
+   6,
+   6,
+   6,
+   5
+  ]
+ },
+ {
+  "name": "progress_fill_striped_9slice",
+  "category": "Progress",
+  "group": "linear",
+  "size_px": [
+   128,
+   20
+  ],
+  "nine_slice_px": [
+   10,
+   10,
+   10,
+   9
+  ],
+  "usage": "tile the middle horizontally; scroll UV for animation"
+ },
+ {
+  "name": "progress_segmented_track_5",
+  "category": "Progress",
+  "group": "segmented",
+  "size_px": [
+   260,
+   24
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "progress_segment_filled",
+  "category": "Progress",
+  "group": "segmented",
+  "size_px": [
+   48,
+   24
+  ],
+  "nine_slice_px": [
+   8,
+   12,
+   8,
+   11
+  ]
+ },
+ {
+  "name": "progress_segment_empty",
+  "category": "Progress",
+  "group": "segmented",
+  "size_px": [
+   48,
+   24
+  ],
+  "nine_slice_px": [
+   8,
+   12,
+   8,
+   11
+  ]
+ },
+ {
+  "name": "progress_segment_next",
+  "category": "Progress",
+  "group": "segmented",
+  "size_px": [
+   48,
+   24
+  ],
+  "nine_slice_px": [
+   8,
+   12,
+   8,
+   11
+  ]
+ },
+ {
+  "name": "progress_level_frame",
+  "category": "Progress",
+  "group": "level_progress",
+  "size_px": [
+   320,
+   52
+  ],
+  "nine_slice_px": [
+   52,
+   26,
+   52,
+   25
+  ],
+  "fill_area_px": [
+   50,
+   16,
+   220,
+   20
+  ],
+  "level_text_centers_px": [
+   [
+    26,
+    27
+   ],
+   [
+    294,
+    27
+   ]
+  ]
+ },
+ {
+  "name": "progress_unlock_frame",
+  "category": "Progress",
+  "group": "unlock_progress",
+  "size_px": [
+   300,
+   56
+  ],
+  "nine_slice_px": [
+   58,
+   28,
+   14,
+   27
+  ],
+  "fill_area_px": [
+   56,
+   18,
+   238,
+   20
+  ]
+ },
+ {
+  "name": "progress_ring_track",
+  "category": "Progress",
+  "group": "ring",
+  "size_px": [
+   80,
+   80
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "progress_ring_mint_010",
+  "category": "Progress",
+  "group": "ring",
+  "size_px": [
+   80,
+   80
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "progress_ring_mint_020",
+  "category": "Progress",
+  "group": "ring",
+  "size_px": [
+   80,
+   80
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "progress_ring_mint_030",
+  "category": "Progress",
+  "group": "ring",
+  "size_px": [
+   80,
+   80
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "progress_ring_mint_040",
+  "category": "Progress",
+  "group": "ring",
+  "size_px": [
+   80,
+   80
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "progress_ring_mint_050",
+  "category": "Progress",
+  "group": "ring",
+  "size_px": [
+   80,
+   80
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "progress_ring_mint_060",
+  "category": "Progress",
+  "group": "ring",
+  "size_px": [
+   80,
+   80
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "progress_ring_mint_070",
+  "category": "Progress",
+  "group": "ring",
+  "size_px": [
+   80,
+   80
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "progress_ring_mint_080",
+  "category": "Progress",
+  "group": "ring",
+  "size_px": [
+   80,
+   80
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "progress_ring_mint_090",
+  "category": "Progress",
+  "group": "ring",
+  "size_px": [
+   80,
+   80
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "progress_ring_mint_100",
+  "category": "Progress",
+  "group": "ring",
+  "size_px": [
+   80,
+   80
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "progress_ring_yellow_025",
+  "category": "Progress",
+  "group": "ring",
+  "size_px": [
+   80,
+   80
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "progress_ring_yellow_050",
+  "category": "Progress",
+  "group": "ring",
+  "size_px": [
+   80,
+   80
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "progress_ring_yellow_075",
+  "category": "Progress",
+  "group": "ring",
+  "size_px": [
+   80,
+   80
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "progress_ring_yellow_100",
+  "category": "Progress",
+  "group": "ring",
+  "size_px": [
+   80,
+   80
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "progress_ring_lavender_025",
+  "category": "Progress",
+  "group": "ring",
+  "size_px": [
+   80,
+   80
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "progress_ring_lavender_050",
+  "category": "Progress",
+  "group": "ring",
+  "size_px": [
+   80,
+   80
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "progress_ring_lavender_075",
+  "category": "Progress",
+  "group": "ring",
+  "size_px": [
+   80,
+   80
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "progress_ring_lavender_100",
+  "category": "Progress",
+  "group": "ring",
+  "size_px": [
+   80,
+   80
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "progress_ring_coral_025",
+  "category": "Progress",
+  "group": "ring",
+  "size_px": [
+   80,
+   80
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "progress_ring_coral_050",
+  "category": "Progress",
+  "group": "ring",
+  "size_px": [
+   80,
+   80
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "progress_ring_coral_075",
+  "category": "Progress",
+  "group": "ring",
+  "size_px": [
+   80,
+   80
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "progress_ring_coral_100",
+  "category": "Progress",
+  "group": "ring",
+  "size_px": [
+   80,
+   80
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "progress_ring_peach_025",
+  "category": "Progress",
+  "group": "ring",
+  "size_px": [
+   80,
+   80
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "progress_ring_peach_050",
+  "category": "Progress",
+  "group": "ring",
+  "size_px": [
+   80,
+   80
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "progress_ring_peach_075",
+  "category": "Progress",
+  "group": "ring",
+  "size_px": [
+   80,
+   80
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "progress_ring_peach_100",
+  "category": "Progress",
+  "group": "ring",
+  "size_px": [
+   80,
+   80
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "reward_node_locked",
+  "category": "Progress",
+  "group": "reward_track",
+  "size_px": [
+   64,
+   68
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "reward_node_available",
+  "category": "Progress",
+  "group": "reward_track",
+  "size_px": [
+   64,
+   68
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "reward_node_claimed",
+  "category": "Progress",
+  "group": "reward_track",
+  "size_px": [
+   64,
+   68
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "reward_node_current",
+  "category": "Progress",
+  "group": "reward_track",
+  "size_px": [
+   64,
+   68
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "reward_connector_done_9slice",
+  "category": "Progress",
+  "group": "reward_track",
+  "size_px": [
+   72,
+   12
+  ],
+  "nine_slice_px": [
+   4,
+   6,
+   4,
+   5
+  ]
+ },
+ {
+  "name": "reward_connector_todo_9slice",
+  "category": "Progress",
+  "group": "reward_track",
+  "size_px": [
+   72,
+   12
+  ],
+  "nine_slice_px": [
+   4,
+   6,
+   4,
+   5
+  ]
+ },
+ {
+  "name": "milestone_marker",
+  "category": "Progress",
+  "group": "milestone",
+  "size_px": [
+   40,
+   56
+  ],
+  "nine_slice_px": null,
+  "anchor_px": [
+   20,
+   55
+  ]
+ },
+ {
+  "name": "countdown_ticket",
+  "category": "Progress",
+  "group": "countdown",
+  "size_px": [
+   168,
+   52
+  ],
+  "nine_slice_px": [
+   52,
+   26,
+   24,
+   25
+  ],
+  "text_px": [
+   52,
+   2,
+   104,
+   48
+  ]
+ },
+ {
+  "name": "star_rating_0of3",
+  "category": "Progress",
+  "group": "star_rating",
+  "size_px": [
+   124,
+   44
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "star_rating_1of3",
+  "category": "Progress",
+  "group": "star_rating",
+  "size_px": [
+   124,
+   44
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "star_rating_2of3",
+  "category": "Progress",
+  "group": "star_rating",
+  "size_px": [
+   124,
+   44
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "star_rating_3of3",
+  "category": "Progress",
+  "group": "star_rating",
+  "size_px": [
+   124,
+   44
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "medal_gold",
+  "category": "Progress",
+  "group": "medal",
+  "size_px": [
+   64,
+   80
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "medal_silver",
+  "category": "Progress",
+  "group": "medal",
+  "size_px": [
+   64,
+   80
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "medal_bronze",
+  "category": "Progress",
+  "group": "medal",
+  "size_px": [
+   64,
+   80
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "trophy_badge",
+  "category": "Progress",
+  "group": "trophy",
+  "size_px": [
+   64,
+   64
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "rank_badge_1",
+  "category": "Progress",
+  "group": "rank",
+  "size_px": [
+   56,
+   64
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "rank_badge_2",
+  "category": "Progress",
+  "group": "rank",
+  "size_px": [
+   56,
+   64
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "rank_badge_3",
+  "category": "Progress",
+  "group": "rank",
+  "size_px": [
+   56,
+   64
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "rank_badge_4",
+  "category": "Progress",
+  "group": "rank",
+  "size_px": [
+   56,
+   64
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "rank_badge_5",
+  "category": "Progress",
+  "group": "rank",
+  "size_px": [
+   56,
+   64
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "rarity_badge_common",
+  "category": "Progress",
+  "group": "rarity",
+  "size_px": [
+   112,
+   30
+  ],
+  "nine_slice_px": [
+   32,
+   15,
+   15,
+   14
+  ],
+  "text_left_px": 34
+ },
+ {
+  "name": "rarity_badge_uncommon",
+  "category": "Progress",
+  "group": "rarity",
+  "size_px": [
+   112,
+   30
+  ],
+  "nine_slice_px": [
+   32,
+   15,
+   15,
+   14
+  ],
+  "text_left_px": 34
+ },
+ {
+  "name": "rarity_badge_rare",
+  "category": "Progress",
+  "group": "rarity",
+  "size_px": [
+   112,
+   30
+  ],
+  "nine_slice_px": [
+   32,
+   15,
+   15,
+   14
+  ],
+  "text_left_px": 34
+ },
+ {
+  "name": "rarity_badge_epic",
+  "category": "Progress",
+  "group": "rarity",
+  "size_px": [
+   112,
+   30
+  ],
+  "nine_slice_px": [
+   32,
+   15,
+   15,
+   14
+  ],
+  "text_left_px": 34
+ },
+ {
+  "name": "rarity_badge_legendary",
+  "category": "Progress",
+  "group": "rarity",
+  "size_px": [
+   112,
+   30
+  ],
+  "nine_slice_px": [
+   32,
+   15,
+   15,
+   14
+  ],
+  "text_left_px": 34
+ },
+ {
+  "name": "status_dot_online",
+  "category": "Progress",
+  "group": "status",
+  "size_px": [
+   18,
+   18
+  ],
+  "nine_slice_px": null,
+  "non_colour_cue": "glyph or shape"
+ },
+ {
+  "name": "status_dot_away",
+  "category": "Progress",
+  "group": "status",
+  "size_px": [
+   18,
+   18
+  ],
+  "nine_slice_px": null,
+  "non_colour_cue": "glyph or shape"
+ },
+ {
+  "name": "status_dot_busy",
+  "category": "Progress",
+  "group": "status",
+  "size_px": [
+   18,
+   18
+  ],
+  "nine_slice_px": null,
+  "non_colour_cue": "glyph or shape"
+ },
+ {
+  "name": "status_dot_offline",
+  "category": "Progress",
+  "group": "status",
+  "size_px": [
+   18,
+   18
+  ],
+  "nine_slice_px": null,
+  "non_colour_cue": "glyph or shape"
+ },
+ {
+  "name": "indicator_success",
+  "category": "Progress",
+  "group": "indicator",
+  "size_px": [
+   48,
+   51
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "indicator_warning",
+  "category": "Progress",
+  "group": "indicator",
+  "size_px": [
+   48,
+   51
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "indicator_error",
+  "category": "Progress",
+  "group": "indicator",
+  "size_px": [
+   48,
+   51
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "indicator_info",
+  "category": "Progress",
+  "group": "indicator",
+  "size_px": [
+   48,
+   51
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "indicator_completed",
+  "category": "Progress",
+  "group": "indicator",
+  "size_px": [
+   48,
+   51
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_blob_1_lavender",
+  "category": "Decorations",
+  "group": "blob",
+  "size_px": [
+   140,
+   140
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_blob_1_mint",
+  "category": "Decorations",
+  "group": "blob",
+  "size_px": [
+   140,
+   140
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_blob_1_peach",
+  "category": "Decorations",
+  "group": "blob",
+  "size_px": [
+   140,
+   140
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_blob_1_yellow",
+  "category": "Decorations",
+  "group": "blob",
+  "size_px": [
+   140,
+   140
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_blob_1_soft",
+  "category": "Decorations",
+  "group": "blob",
+  "size_px": [
+   140,
+   140
+  ],
+  "nine_slice_px": null,
+  "usage": "recolour by modulate"
+ },
+ {
+  "name": "deco_blob_2_lavender",
+  "category": "Decorations",
+  "group": "blob",
+  "size_px": [
+   140,
+   140
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_blob_2_mint",
+  "category": "Decorations",
+  "group": "blob",
+  "size_px": [
+   140,
+   140
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_blob_2_peach",
+  "category": "Decorations",
+  "group": "blob",
+  "size_px": [
+   140,
+   140
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_blob_2_yellow",
+  "category": "Decorations",
+  "group": "blob",
+  "size_px": [
+   140,
+   140
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_blob_2_soft",
+  "category": "Decorations",
+  "group": "blob",
+  "size_px": [
+   140,
+   140
+  ],
+  "nine_slice_px": null,
+  "usage": "recolour by modulate"
+ },
+ {
+  "name": "deco_blob_3_lavender",
+  "category": "Decorations",
+  "group": "blob",
+  "size_px": [
+   140,
+   140
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_blob_3_mint",
+  "category": "Decorations",
+  "group": "blob",
+  "size_px": [
+   140,
+   140
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_blob_3_peach",
+  "category": "Decorations",
+  "group": "blob",
+  "size_px": [
+   140,
+   140
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_blob_3_yellow",
+  "category": "Decorations",
+  "group": "blob",
+  "size_px": [
+   140,
+   140
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_blob_3_soft",
+  "category": "Decorations",
+  "group": "blob",
+  "size_px": [
+   140,
+   140
+  ],
+  "nine_slice_px": null,
+  "usage": "recolour by modulate"
+ },
+ {
+  "name": "deco_circle_ring",
+  "category": "Decorations",
+  "group": "circle",
+  "size_px": [
+   72,
+   72
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_circle_solid",
+  "category": "Decorations",
+  "group": "circle",
+  "size_px": [
+   72,
+   72
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_circle_dotted",
+  "category": "Decorations",
+  "group": "circle",
+  "size_px": [
+   72,
+   72
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_circle_double",
+  "category": "Decorations",
+  "group": "circle",
+  "size_px": [
+   72,
+   72
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_dot_pattern_tile",
+  "category": "Decorations",
+  "group": "pattern",
+  "size_px": [
+   64,
+   64
+  ],
+  "nine_slice_px": null,
+  "usage": "tile seamlessly"
+ },
+ {
+  "name": "deco_line_squiggle",
+  "category": "Decorations",
+  "group": "curved_line",
+  "size_px": [
+   180,
+   40
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_line_wave",
+  "category": "Decorations",
+  "group": "curved_line",
+  "size_px": [
+   180,
+   40
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_line_arc",
+  "category": "Decorations",
+  "group": "curved_line",
+  "size_px": [
+   180,
+   40
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_divider_dotted",
+  "category": "Decorations",
+  "group": "divider",
+  "size_px": [
+   260,
+   20
+  ],
+  "nine_slice_px": [
+   20,
+   10,
+   20,
+   9
+  ]
+ },
+ {
+  "name": "deco_divider_squiggle",
+  "category": "Decorations",
+  "group": "divider",
+  "size_px": [
+   260,
+   20
+  ],
+  "nine_slice_px": [
+   20,
+   10,
+   20,
+   9
+  ]
+ },
+ {
+  "name": "deco_divider_diamond",
+  "category": "Decorations",
+  "group": "divider",
+  "size_px": [
+   260,
+   20
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_divider_stars",
+  "category": "Decorations",
+  "group": "divider",
+  "size_px": [
+   260,
+   20
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_sparkle_yellow",
+  "category": "Decorations",
+  "group": "sparkle",
+  "size_px": [
+   40,
+   40
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_star_yellow",
+  "category": "Decorations",
+  "group": "star",
+  "size_px": [
+   40,
+   40
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_burst_yellow",
+  "category": "Decorations",
+  "group": "burst",
+  "size_px": [
+   40,
+   40
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_sparkle_lavender",
+  "category": "Decorations",
+  "group": "sparkle",
+  "size_px": [
+   40,
+   40
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_star_lavender",
+  "category": "Decorations",
+  "group": "star",
+  "size_px": [
+   40,
+   40
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_burst_lavender",
+  "category": "Decorations",
+  "group": "burst",
+  "size_px": [
+   40,
+   40
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_sparkle_coral",
+  "category": "Decorations",
+  "group": "sparkle",
+  "size_px": [
+   40,
+   40
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_star_coral",
+  "category": "Decorations",
+  "group": "star",
+  "size_px": [
+   40,
+   40
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_burst_coral",
+  "category": "Decorations",
+  "group": "burst",
+  "size_px": [
+   40,
+   40
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_sparkle_mint",
+  "category": "Decorations",
+  "group": "sparkle",
+  "size_px": [
+   40,
+   40
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_star_mint",
+  "category": "Decorations",
+  "group": "star",
+  "size_px": [
+   40,
+   40
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_burst_mint",
+  "category": "Decorations",
+  "group": "burst",
+  "size_px": [
+   40,
+   40
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_confetti_rect",
+  "category": "Decorations",
+  "group": "confetti",
+  "size_px": [
+   32,
+   32
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_confetti_circle",
+  "category": "Decorations",
+  "group": "confetti",
+  "size_px": [
+   32,
+   32
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_confetti_triangle",
+  "category": "Decorations",
+  "group": "confetti",
+  "size_px": [
+   32,
+   32
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_confetti_squiggle",
+  "category": "Decorations",
+  "group": "confetti",
+  "size_px": [
+   32,
+   32
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_confetti_ribbon",
+  "category": "Decorations",
+  "group": "confetti",
+  "size_px": [
+   32,
+   32
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_confetti_star",
+  "category": "Decorations",
+  "group": "confetti",
+  "size_px": [
+   32,
+   32
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_corner_tl",
+  "category": "Decorations",
+  "group": "corner",
+  "size_px": [
+   56,
+   56
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_corner_tr",
+  "category": "Decorations",
+  "group": "corner",
+  "size_px": [
+   56,
+   56
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_corner_bl",
+  "category": "Decorations",
+  "group": "corner",
+  "size_px": [
+   56,
+   56
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_corner_br",
+  "category": "Decorations",
+  "group": "corner",
+  "size_px": [
+   56,
+   56
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "avatar_frame_circle",
+  "category": "Decorations",
+  "group": "avatar_frame",
+  "size_px": [
+   104,
+   104
+  ],
+  "nine_slice_px": null,
+  "inner_hole": "transparent"
+ },
+ {
+  "name": "avatar_frame_rounded",
+  "category": "Decorations",
+  "group": "avatar_frame",
+  "size_px": [
+   104,
+   104
+  ],
+  "nine_slice_px": null,
+  "inner_hole": "transparent"
+ },
+ {
+  "name": "avatar_frame_hex",
+  "category": "Decorations",
+  "group": "avatar_frame",
+  "size_px": [
+   104,
+   104
+  ],
+  "nine_slice_px": null,
+  "inner_hole": "transparent"
+ },
+ {
+  "name": "profile_ring_1",
+  "category": "Decorations",
+  "group": "profile_ring",
+  "size_px": [
+   104,
+   104
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "profile_ring_2",
+  "category": "Decorations",
+  "group": "profile_ring",
+  "size_px": [
+   104,
+   104
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_highlight_underline",
+  "category": "Decorations",
+  "group": "highlight",
+  "size_px": [
+   180,
+   64
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_highlight_circle_scribble",
+  "category": "Decorations",
+  "group": "highlight",
+  "size_px": [
+   180,
+   64
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_highlight_marker",
+  "category": "Decorations",
+  "group": "highlight",
+  "size_px": [
+   180,
+   64
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "background_landscape_1",
+  "category": "Decorations",
+  "group": "background",
+  "size_px": [
+   320.0,
+   180.0
+  ],
+  "nine_slice_px": null,
+  "export_scale_note": "exported at full size (x4)",
+  "full_px": [
+   1280,
+   720
+  ]
+ },
+ {
+  "name": "background_landscape_2",
+  "category": "Decorations",
+  "group": "background",
+  "size_px": [
+   320.0,
+   180.0
+  ],
+  "nine_slice_px": null,
+  "export_scale_note": "exported at full size (x4)",
+  "full_px": [
+   1280,
+   720
+  ]
+ },
+ {
+  "name": "background_portrait_1",
+  "category": "Decorations",
+  "group": "background",
+  "size_px": [
+   180.0,
+   320.0
+  ],
+  "nine_slice_px": null,
+  "export_scale_note": "exported at full size (x4)",
+  "full_px": [
+   720,
+   1280
+  ]
+ },
+ {
+  "name": "background_portrait_2",
+  "category": "Decorations",
+  "group": "background",
+  "size_px": [
+   180.0,
+   320.0
+  ],
+  "nine_slice_px": null,
+  "export_scale_note": "exported at full size (x4)",
+  "full_px": [
+   720,
+   1280
+  ]
+ },
+ {
+  "name": "icon_home",
+  "category": "Icons",
+  "group": "Navigation",
+  "size_px": [
+   32,
+   32
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "icon_back",
+  "category": "Icons",
+  "group": "Navigation",
+  "size_px": [
+   32,
+   32
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "icon_forward",
+  "category": "Icons",
+  "group": "Navigation",
+  "size_px": [
+   32,
+   32
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "icon_close",
+  "category": "Icons",
+  "group": "Navigation",
+  "size_px": [
+   32,
+   32
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "icon_menu",
+  "category": "Icons",
+  "group": "Navigation",
+  "size_px": [
+   32,
+   32
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "icon_settings",
+  "category": "Icons",
+  "group": "Navigation",
+  "size_px": [
+   32,
+   32
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "icon_heart",
+  "category": "Icons",
+  "group": "Gameplay",
+  "size_px": [
+   32,
+   32
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "icon_coin",
+  "category": "Icons",
+  "group": "Economy",
+  "size_px": [
+   32,
+   32
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "icon_gem",
+  "category": "Icons",
+  "group": "Economy",
+  "size_px": [
+   32,
+   32
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "icon_shop",
+  "category": "Icons",
+  "group": "Economy",
+  "size_px": [
+   32,
+   32
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "icon_star",
+  "category": "Icons",
+  "group": "Progression",
+  "size_px": [
+   32,
+   32
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "icon_star_empty",
+  "category": "Icons",
+  "group": "Progression",
+  "size_px": [
+   32,
+   32
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "icon_trophy",
+  "category": "Icons",
+  "group": "Progression",
+  "size_px": [
+   32,
+   32
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "icon_lock",
+  "category": "Icons",
+  "group": "Progression",
+  "size_px": [
+   32,
+   32
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "icon_play",
+  "category": "Icons",
+  "group": "Controls",
+  "size_px": [
+   32,
+   32
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "icon_pause",
+  "category": "Icons",
+  "group": "Controls",
+  "size_px": [
+   32,
+   32
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "icon_volume",
+  "category": "Icons",
+  "group": "Controls",
+  "size_px": [
+   32,
+   32
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "icon_mute",
+  "category": "Icons",
+  "group": "Controls",
+  "size_px": [
+   32,
+   32
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "icon_check",
+  "category": "Icons",
+  "group": "Utility",
+  "size_px": [
+   32,
+   32
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "icon_info",
+  "category": "Icons",
+  "group": "Utility",
+  "size_px": [
+   32,
+   32
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "icon_help",
+  "category": "Icons",
+  "group": "Utility",
+  "size_px": [
+   32,
+   32
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "icon_plus",
+  "category": "Icons",
+  "group": "Utility",
+  "size_px": [
+   32,
+   32
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "icon_minus",
+  "category": "Icons",
+  "group": "Utility",
+  "size_px": [
+   32,
+   32
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "icon_refresh",
+  "category": "Icons",
+  "group": "Utility",
+  "size_px": [
+   32,
+   32
+  ],
+  "nine_slice_px": null
+ }
+]

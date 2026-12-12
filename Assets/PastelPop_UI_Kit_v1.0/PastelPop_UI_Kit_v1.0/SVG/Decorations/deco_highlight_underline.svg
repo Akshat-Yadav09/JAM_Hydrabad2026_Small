@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="64" viewBox="688 1188 180 64">
+	<title>pp_decorations</title>
+	<g id="g_hl_underline">
+		<g id="g_hl_underline_u10">
+			<path id="g_hl_underline_u10.outline" d="M696,1232 C696,1232 730.66,1224.93 748,1224 C767.78,1222.94 788.22,1227.06 808,1226 C825.34,1225.07 860,1218 860,1218" fill="none" stroke="#191919" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+		</g>
+		<g id="g_hl_underline_u6">
+			<path id="g_hl_underline_u6.outline" d="M696,1232 C696,1232 730.66,1224.93 748,1224 C767.78,1222.94 788.22,1227.06 808,1226 C825.34,1225.07 860,1218 860,1218" fill="none" stroke="#ffdb9b" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+		</g>
+	</g>
+</svg>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="48 1754 32 32">
+	<title>pp_icons</title>
+	<g id="x1_pause">
+		<path id="x1_pause--icon_pause_1.fill" d="M55,1762 C55,1760.8 55.8,1760 57,1760 L60,1760 C61.2,1760 62,1760.8 62,1762 L62,1778 C62,1779.2 61.2,1780 60,1780 L57,1780 C55.8,1780 55,1779.2 55,1778 Z" fill="#c6c2fa"/>
+		<path id="x1_pause--icon_pause_1.outline" d="M55,1762 C55,1760.8 55.8,1760 57,1760 L60,1760 C61.2,1760 62,1760.8 62,1762 L62,1778 C62,1779.2 61.2,1780 60,1780 L57,1780 C55.8,1780 55,1779.2 55,1778 Z" fill="none" stroke="#191919" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+		<path id="x1_pause--icon_pause_2.fill" d="M66,1762 C66,1760.8 66.8,1760 68,1760 L71,1760 C72.2,1760 73,1760.8 73,1762 L73,1778 C73,1779.2 72.2,1780 71,1780 L68,1780 C66.8,1780 66,1779.2 66,1778 Z" fill="#c6c2fa"/>
+		<path id="x1_pause--icon_pause_2.outline" d="M66,1762 C66,1760.8 66.8,1760 68,1760 L71,1760 C72.2,1760 73,1760.8 73,1762 L73,1778 C73,1779.2 72.2,1780 71,1780 L68,1780 C66.8,1780 66,1779.2 66,1778 Z" fill="none" stroke="#191919" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+	</g>
+</svg>

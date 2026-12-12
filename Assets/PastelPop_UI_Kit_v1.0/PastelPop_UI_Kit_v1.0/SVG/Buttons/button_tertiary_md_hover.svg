@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="176" height="55" viewBox="48 1190 176 55">
+	<title>pp_buttons</title>
+	<g id="g_button_tertiary_md_hover">
+		<g id="g_button_tertiary_md_hover_face1">
+			<path id="g_button_tertiary_md_hover_face1.fill" d="M52,1216 C52,1202.8 60.8,1194 74,1194 L198,1194 C211.2,1194 220,1202.8 220,1216 L220,1216 C220,1229.2 211.2,1238 198,1238 L74,1238 C60.8,1238 52,1229.2 52,1216 Z" fill="#e2e0fc"/>
+		</g>
+	</g>
+</svg>

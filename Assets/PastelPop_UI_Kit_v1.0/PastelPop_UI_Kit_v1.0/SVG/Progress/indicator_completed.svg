@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="51" viewBox="553.5 1266 48 51">
+	<title>pp_progress</title>
+	<g id="g_ind_completed">
+		<g id="g_ind_completed_i">
+			<path id="g_ind_completed_i--icon_check_1.fill" d="M577.5,1271.69 C588.72,1271.69 597.81,1280.78 597.81,1292 C597.81,1303.22 588.72,1312.31 577.5,1312.31 C566.28,1312.31 557.19,1303.22 557.19,1292 C557.19,1280.78 566.28,1271.69 577.5,1271.69 Z" fill="#83be9c"/>
+			<path id="g_ind_completed_i--icon_check_1.outline" d="M577.5,1271.69 C588.72,1271.69 597.81,1280.78 597.81,1292 C597.81,1303.22 588.72,1312.31 577.5,1312.31 C566.28,1312.31 557.19,1303.22 557.19,1292 C557.19,1280.78 566.28,1271.69 577.5,1271.69 Z" fill="none" stroke="#191919" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+			<path id="g_ind_completed_i--icon_check_2.outline" d="M567.75,1292.81 L575.06,1300.13 L587.25,1284.69" fill="none" stroke="#191919" stroke-width="2.75" stroke-linejoin="round" stroke-linecap="round"/>
+		</g>
+	</g>
+</svg>

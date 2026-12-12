@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="156.5 1048 32 32">
+	<title>pp_decorations</title>
+	<g id="g_conf_circle">
+		<g id="g_conf_circle_s">
+			<path id="g_conf_circle_s.fill" d="M172.5,1056 C176.92,1056 180.5,1059.58 180.5,1064 C180.5,1068.42 176.92,1072 172.5,1072 C168.08,1072 164.5,1068.42 164.5,1064 C164.5,1059.58 168.08,1056 172.5,1056 Z" fill="#ffdb9b"/>
+			<path id="g_conf_circle_s.outline" d="M172.5,1056 C176.92,1056 180.5,1059.58 180.5,1064 C180.5,1068.42 176.92,1072 172.5,1072 C168.08,1072 164.5,1068.42 164.5,1064 C164.5,1059.58 168.08,1056 172.5,1056 Z" fill="none" stroke="#191919" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+		</g>
+	</g>
+</svg>

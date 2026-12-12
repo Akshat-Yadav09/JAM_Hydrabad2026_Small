@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="488 646 80 80">
+	<title>pp_progress</title>
+	<g id="g_ring_lavender_25">
+		<g id="g_ring_lavender_25_ti">
+			<path id="g_ring_lavender_25_ti.outline" d="M528,653 C546.23,653 561,667.77 561,686 C561,704.23 546.23,719 528,719 C509.77,719 495,704.23 495,686 C495,667.77 509.77,653 528,653 Z" fill="none" stroke="#191919" stroke-width="14" stroke-linejoin="round" stroke-linecap="round"/>
+		</g>
+		<g id="g_ring_lavender_25_t">
+			<path id="g_ring_lavender_25_t.outline" d="M528,653 C546.23,653 561,667.77 561,686 C561,704.23 546.23,719 528,719 C509.77,719 495,704.23 495,686 C495,667.77 509.77,653 528,653 Z" fill="none" stroke="#fff9ed" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+		</g>
+		<g id="g_ring_lavender_25_arc_0">
+			<path id="g_ring_lavender_25_arc_0.outline" d="M528,653 L529.73,653.05 L531.45,653.18 L533.16,653.41 L534.86,653.72 L536.54,654.12 L538.2,654.62 L539.83,655.19 L541.42,655.85 L542.98,656.6 L544.5,657.42 L545.97,658.32 L547.4,659.3 L548.77,660.35 L550.08,661.48 L551.33,662.67 L552.52,663.92 L553.65,665.23 L554.7,666.6 L555.68,668.03 L556.58,669.5 L557.4,671.02 L558.15,672.58 L558.81,674.17 L559.38,675.8 L559.88,677.46 L560.28,679.14 L560.59,680.84 L560.82,682.55 L560.95,684.27 L561,686" fill="none" stroke="#191919" stroke-width="14" stroke-linejoin="round" stroke-linecap="round"/>
+		</g>
+		<g id="g_ring_lavender_25_arc_1">
+			<path id="g_ring_lavender_25_arc_1.outline" d="M528,653 L529.73,653.05 L531.45,653.18 L533.16,653.41 L534.86,653.72 L536.54,654.12 L538.2,654.62 L539.83,655.19 L541.42,655.85 L542.98,656.6 L544.5,657.42 L545.97,658.32 L547.4,659.3 L548.77,660.35 L550.08,661.48 L551.33,662.67 L552.52,663.92 L553.65,665.23 L554.7,666.6 L555.68,668.03 L556.58,669.5 L557.4,671.02 L558.15,672.58 L558.81,674.17 L559.38,675.8 L559.88,677.46 L560.28,679.14 L560.59,680.84 L560.82,682.55 L560.95,684.27 L561,686" fill="none" stroke="#c6c2fa" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+		</g>
+	</g>
+</svg>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="136" height="52" viewBox="208 658 136 52">
+	<title>pp_forms</title>
+	<g id="g_input_number_focused">
+		<g id="g_input_number_focused_f1">
+			<path id="g_input_number_focused_f1.fill" d="M212,674 C212,666.8 216.8,662 224,662 L328,662 C335.2,662 340,666.8 340,674 L340,694 C340,701.2 335.2,706 328,706 L224,706 C216.8,706 212,701.2 212,694 Z" fill="#ffffff"/>
+			<path id="g_input_number_focused_f1.outline" d="M331.39,662.39 L334.31,663.51 L336.7,665.3 L338.49,667.69 L339.61,670.61 L340,674 L340,694 L339.61,697.39 L338.49,700.31 L336.7,702.7 L334.31,704.49 L331.39,705.61 L328,706 L224,706 L220.61,705.61 L217.69,704.49 L215.3,702.7 L213.51,700.31 L212.39,697.39 L212,694 L212,674 L212.39,670.61 L213.51,667.69 L215.3,665.3 L217.69,663.51 L220.61,662.39 L224,662 L328,662 Z M224.11,664 L221.09,664.35 L218.67,665.28 L216.73,666.73 L215.28,668.67 L214.35,671.09 L214,674.11 L214,693.89 L214.35,696.91 L215.28,699.33 L216.73,701.27 L218.67,702.72 L221.09,703.65 L224.11,704 L327.89,704 L330.91,703.65 L333.33,702.72 L335.27,701.27 L336.72,699.33 L337.65,696.91 L338,693.89 L338,674.11 L337.65,671.09 L336.72,668.67 L335.27,666.73 L333.33,665.28 L330.91,664.35 L327.89,664 Z" fill="#191919"/>
+		</g>
+		<g id="g_input_number_focused_ring2">
+			<path id="g_input_number_focused_ring2.outline" d="M331.44,658.29 L334.55,659.15 L337.28,660.53 L339.6,662.4 L341.47,664.72 L342.85,667.45 L343.71,670.56 L344,674 L344,694 L343.71,697.44 L342.85,700.55 L341.47,703.28 L339.6,705.6 L337.28,707.47 L334.55,708.85 L331.44,709.71 L328,710 L224,710 L220.56,709.71 L217.45,708.85 L214.72,707.47 L212.4,705.6 L210.53,703.28 L209.15,700.55 L208.29,697.44 L208,694 L208,674 L208.29,670.56 L209.15,667.45 L210.53,664.72 L212.4,662.4 L214.72,660.53 L217.45,659.15 L220.56,658.29 L224,658 L328,658 Z M224.09,660 L220.91,660.27 L218.17,661.02 L215.81,662.22 L213.82,663.82 L212.22,665.81 L211.02,668.17 L210.27,670.91 L210,674.09 L210,693.91 L210.27,697.09 L211.02,699.83 L212.22,702.19 L213.82,704.18 L215.81,705.78 L218.17,706.98 L220.91,707.73 L224.09,708 L327.91,708 L331.09,707.73 L333.83,706.97 L336.19,705.78 L338.18,704.18 L339.78,702.19 L340.98,699.83 L341.73,697.09 L342,693.91 L342,674.09 L341.73,670.91 L340.98,668.17 L339.78,665.81 L338.18,663.82 L336.19,662.22 L333.83,661.02 L331.09,660.27 L327.91,660 Z" fill="#6c63d9"/>
+		</g>
+		<g id="g_input_number_focused_n_d1">
+			<path id="g_input_number_focused_n_d1.outline" d="M304,664 L304,704" fill="none" stroke="#191919" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+		</g>
+		<g id="g_input_number_focused_n_m2">
+			<path id="g_input_number_focused_n_m2.outline" d="M305,684 L338,684" fill="none" stroke="#191919" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+		</g>
+		<g id="g_input_number_focused_n_u3">
+			<path id="g_input_number_focused_n_u3.outline" d="M316,676 L322,671 L328,676" fill="none" stroke="#191919" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+		</g>
+		<g id="g_input_number_focused_n_dn4">
+			<path id="g_input_number_focused_n_dn4.outline" d="M316,692 L322,697 L328,692" fill="none" stroke="#191919" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+		</g>
+	</g>
+</svg>

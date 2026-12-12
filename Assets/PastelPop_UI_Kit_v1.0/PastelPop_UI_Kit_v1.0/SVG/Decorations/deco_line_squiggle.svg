@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="40" viewBox="591 756 180 40">
+	<title>pp_decorations</title>
+	<g id="g_line_squiggle">
+		<g id="g_line_squiggle_c">
+			<path id="g_line_squiggle_c.outline" d="M597,785 C597,785 604.98,767 611,767 C617.02,767 618.98,785 625,785 C631.02,785 632.98,767 639,767 C645.02,767 646.98,785 653,785 C659.02,785 660.98,767 667,767 C673.02,767 674.98,785 681,785 C687.02,785 688.98,767 695,767 C701.02,767 702.98,785 709,785 C715.02,785 716.98,767 723,767 C729.02,767 730.98,785 737,785 C743.02,785 744.98,767 751,767 C757.02,767 765,785 765,785" fill="none" stroke="#f48d93" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+		</g>
+	</g>
+</svg>

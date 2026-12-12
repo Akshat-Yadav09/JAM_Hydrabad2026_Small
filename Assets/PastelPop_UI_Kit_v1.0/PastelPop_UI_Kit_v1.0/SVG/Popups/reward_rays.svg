@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="320" viewBox="48 1670 320 320">
+	<title>pp_popups</title>
+	<g id="g_rays">
+		<g id="g_rays_r0">
+			<path id="g_rays_r0.fill" d="M208,1830 L368,1830 L366.63,1850.88 L362.55,1871.41 Z" fill="#ffe8be"/>
+		</g>
+		<g id="g_rays_r1">
+			<path id="g_rays_r1.fill" d="M208,1830 L346.56,1910 L334.94,1927.4 L321.14,1943.14 Z" fill="#ffe8be"/>
+		</g>
+		<g id="g_rays_r2">
+			<path id="g_rays_r2.fill" d="M208,1830 L288,1968.56 L269.23,1977.82 L249.41,1984.55 Z" fill="#ffe8be"/>
+		</g>
+		<g id="g_rays_r3">
+			<path id="g_rays_r3.fill" d="M208,1830 L208,1990 L187.12,1988.63 L166.59,1984.55 Z" fill="#ffe8be"/>
+		</g>
+		<g id="g_rays_r4">
+			<path id="g_rays_r4.fill" d="M208,1830 L128,1968.56 L110.6,1956.94 L94.86,1943.14 Z" fill="#ffe8be"/>
+		</g>
+		<g id="g_rays_r5">
+			<path id="g_rays_r5.fill" d="M208,1830 L69.44,1910 L60.18,1891.23 L53.45,1871.41 Z" fill="#ffe8be"/>
+		</g>
+		<g id="g_rays_r6">
+			<path id="g_rays_r6.fill" d="M208,1830 L48,1830 L49.37,1809.12 L53.45,1788.59 Z" fill="#ffe8be"/>
+		</g>
+		<g id="g_rays_r7">
+			<path id="g_rays_r7.fill" d="M208,1830 L69.44,1750 L81.06,1732.6 L94.86,1716.86 Z" fill="#ffe8be"/>
+		</g>
+		<g id="g_rays_r8">
+			<path id="g_rays_r8.fill" d="M208,1830 L128,1691.44 L146.77,1682.18 L166.59,1675.45 Z" fill="#ffe8be"/>
+		</g>
+		<g id="g_rays_r9">
+			<path id="g_rays_r9.fill" d="M208,1830 L208,1670 L228.88,1671.37 L249.41,1675.45 Z" fill="#ffe8be"/>
+		</g>
+		<g id="g_rays_r10">
+			<path id="g_rays_r10.fill" d="M208,1830 L288,1691.44 L305.4,1703.06 L321.14,1716.86 Z" fill="#ffe8be"/>
+		</g>
+		<g id="g_rays_r11">
+			<path id="g_rays_r11.fill" d="M208,1830 L346.56,1750 L355.82,1768.77 L362.55,1788.59 Z" fill="#ffe8be"/>
+		</g>
+	</g>
+</svg>

@@ -1,0 +1,6106 @@
+{
+ "button_primary_yellow_lg_default": {
+  "category": "Buttons",
+  "size_1x": [
+   228,
+   67
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 32,
+   "right": 32,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_yellow_lg_hover": {
+  "category": "Buttons",
+  "size_1x": [
+   228,
+   67
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 32,
+   "right": 32,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_yellow_lg_pressed": {
+  "category": "Buttons",
+  "size_1x": [
+   228,
+   67
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 32,
+   "right": 32,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_yellow_lg_selected": {
+  "category": "Buttons",
+  "size_1x": [
+   228,
+   67
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 32,
+   "right": 32,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_yellow_lg_disabled": {
+  "category": "Buttons",
+  "size_1x": [
+   228,
+   67
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 32,
+   "right": 32,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_yellow_lg_focused": {
+  "category": "Buttons",
+  "size_1x": [
+   228,
+   67
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 32,
+   "right": 32,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_yellow_lg_loading": {
+  "category": "Buttons",
+  "size_1x": [
+   228,
+   67
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 32,
+   "right": 32,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_mint_lg_default": {
+  "category": "Buttons",
+  "size_1x": [
+   228,
+   67
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 32,
+   "right": 32,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_mint_lg_hover": {
+  "category": "Buttons",
+  "size_1x": [
+   228,
+   67
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 32,
+   "right": 32,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_mint_lg_pressed": {
+  "category": "Buttons",
+  "size_1x": [
+   228,
+   67
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 32,
+   "right": 32,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_mint_lg_selected": {
+  "category": "Buttons",
+  "size_1x": [
+   228,
+   67
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 32,
+   "right": 32,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_mint_lg_disabled": {
+  "category": "Buttons",
+  "size_1x": [
+   228,
+   67
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 32,
+   "right": 32,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_mint_lg_focused": {
+  "category": "Buttons",
+  "size_1x": [
+   228,
+   67
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 32,
+   "right": 32,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_mint_lg_loading": {
+  "category": "Buttons",
+  "size_1x": [
+   228,
+   67
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 32,
+   "right": 32,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_lavender_lg_default": {
+  "category": "Buttons",
+  "size_1x": [
+   228,
+   67
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 32,
+   "right": 32,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_lavender_lg_hover": {
+  "category": "Buttons",
+  "size_1x": [
+   228,
+   67
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 32,
+   "right": 32,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_lavender_lg_pressed": {
+  "category": "Buttons",
+  "size_1x": [
+   228,
+   67
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 32,
+   "right": 32,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_lavender_lg_selected": {
+  "category": "Buttons",
+  "size_1x": [
+   228,
+   67
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 32,
+   "right": 32,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_lavender_lg_disabled": {
+  "category": "Buttons",
+  "size_1x": [
+   228,
+   67
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 32,
+   "right": 32,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_lavender_lg_focused": {
+  "category": "Buttons",
+  "size_1x": [
+   228,
+   67
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 32,
+   "right": 32,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_lavender_lg_loading": {
+  "category": "Buttons",
+  "size_1x": [
+   228,
+   67
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 32,
+   "right": 32,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_coral_lg_default": {
+  "category": "Buttons",
+  "size_1x": [
+   228,
+   67
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 32,
+   "right": 32,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_coral_lg_hover": {
+  "category": "Buttons",
+  "size_1x": [
+   228,
+   67
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 32,
+   "right": 32,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_coral_lg_pressed": {
+  "category": "Buttons",
+  "size_1x": [
+   228,
+   67
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 32,
+   "right": 32,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_coral_lg_selected": {
+  "category": "Buttons",
+  "size_1x": [
+   228,
+   67
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 32,
+   "right": 32,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_coral_lg_disabled": {
+  "category": "Buttons",
+  "size_1x": [
+   228,
+   67
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 32,
+   "right": 32,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_coral_lg_focused": {
+  "category": "Buttons",
+  "size_1x": [
+   228,
+   67
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 32,
+   "right": 32,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_coral_lg_loading": {
+  "category": "Buttons",
+  "size_1x": [
+   228,
+   67
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 32,
+   "right": 32,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_peach_lg_default": {
+  "category": "Buttons",
+  "size_1x": [
+   228,
+   67
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 32,
+   "right": 32,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_peach_lg_hover": {
+  "category": "Buttons",
+  "size_1x": [
+   228,
+   67
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 32,
+   "right": 32,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_peach_lg_pressed": {
+  "category": "Buttons",
+  "size_1x": [
+   228,
+   67
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 32,
+   "right": 32,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_peach_lg_selected": {
+  "category": "Buttons",
+  "size_1x": [
+   228,
+   67
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 32,
+   "right": 32,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_peach_lg_disabled": {
+  "category": "Buttons",
+  "size_1x": [
+   228,
+   67
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 32,
+   "right": 32,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_peach_lg_focused": {
+  "category": "Buttons",
+  "size_1x": [
+   228,
+   67
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 32,
+   "right": 32,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_peach_lg_loading": {
+  "category": "Buttons",
+  "size_1x": [
+   228,
+   67
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 32,
+   "right": 32,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_blue_lg_default": {
+  "category": "Buttons",
+  "size_1x": [
+   228,
+   67
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 32,
+   "right": 32,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_blue_lg_hover": {
+  "category": "Buttons",
+  "size_1x": [
+   228,
+   67
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 32,
+   "right": 32,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_blue_lg_pressed": {
+  "category": "Buttons",
+  "size_1x": [
+   228,
+   67
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 32,
+   "right": 32,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_blue_lg_selected": {
+  "category": "Buttons",
+  "size_1x": [
+   228,
+   67
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 32,
+   "right": 32,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_blue_lg_disabled": {
+  "category": "Buttons",
+  "size_1x": [
+   228,
+   67
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 32,
+   "right": 32,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_blue_lg_focused": {
+  "category": "Buttons",
+  "size_1x": [
+   228,
+   67
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 32,
+   "right": 32,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_blue_lg_loading": {
+  "category": "Buttons",
+  "size_1x": [
+   228,
+   67
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 32,
+   "right": 32,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_yellow_md_default": {
+  "category": "Buttons",
+  "size_1x": [
+   176,
+   55
+  ],
+  "margins_1x": {
+   "left": 26,
+   "top": 26,
+   "right": 26,
+   "bottom": 28
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_yellow_md_hover": {
+  "category": "Buttons",
+  "size_1x": [
+   176,
+   55
+  ],
+  "margins_1x": {
+   "left": 26,
+   "top": 26,
+   "right": 26,
+   "bottom": 28
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_yellow_md_pressed": {
+  "category": "Buttons",
+  "size_1x": [
+   176,
+   55
+  ],
+  "margins_1x": {
+   "left": 26,
+   "top": 26,
+   "right": 26,
+   "bottom": 28
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_yellow_md_selected": {
+  "category": "Buttons",
+  "size_1x": [
+   176,
+   55
+  ],
+  "margins_1x": {
+   "left": 26,
+   "top": 26,
+   "right": 26,
+   "bottom": 28
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_yellow_md_disabled": {
+  "category": "Buttons",
+  "size_1x": [
+   176,
+   55
+  ],
+  "margins_1x": {
+   "left": 26,
+   "top": 26,
+   "right": 26,
+   "bottom": 28
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_yellow_md_focused": {
+  "category": "Buttons",
+  "size_1x": [
+   176,
+   55
+  ],
+  "margins_1x": {
+   "left": 26,
+   "top": 26,
+   "right": 26,
+   "bottom": 28
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_yellow_md_loading": {
+  "category": "Buttons",
+  "size_1x": [
+   176,
+   55
+  ],
+  "margins_1x": {
+   "left": 26,
+   "top": 26,
+   "right": 26,
+   "bottom": 28
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_mint_md_default": {
+  "category": "Buttons",
+  "size_1x": [
+   176,
+   55
+  ],
+  "margins_1x": {
+   "left": 26,
+   "top": 26,
+   "right": 26,
+   "bottom": 28
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_mint_md_hover": {
+  "category": "Buttons",
+  "size_1x": [
+   176,
+   55
+  ],
+  "margins_1x": {
+   "left": 26,
+   "top": 26,
+   "right": 26,
+   "bottom": 28
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_mint_md_pressed": {
+  "category": "Buttons",
+  "size_1x": [
+   176,
+   55
+  ],
+  "margins_1x": {
+   "left": 26,
+   "top": 26,
+   "right": 26,
+   "bottom": 28
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_mint_md_selected": {
+  "category": "Buttons",
+  "size_1x": [
+   176,
+   55
+  ],
+  "margins_1x": {
+   "left": 26,
+   "top": 26,
+   "right": 26,
+   "bottom": 28
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_mint_md_disabled": {
+  "category": "Buttons",
+  "size_1x": [
+   176,
+   55
+  ],
+  "margins_1x": {
+   "left": 26,
+   "top": 26,
+   "right": 26,
+   "bottom": 28
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_mint_md_focused": {
+  "category": "Buttons",
+  "size_1x": [
+   176,
+   55
+  ],
+  "margins_1x": {
+   "left": 26,
+   "top": 26,
+   "right": 26,
+   "bottom": 28
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_mint_md_loading": {
+  "category": "Buttons",
+  "size_1x": [
+   176,
+   55
+  ],
+  "margins_1x": {
+   "left": 26,
+   "top": 26,
+   "right": 26,
+   "bottom": 28
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_lavender_md_default": {
+  "category": "Buttons",
+  "size_1x": [
+   176,
+   55
+  ],
+  "margins_1x": {
+   "left": 26,
+   "top": 26,
+   "right": 26,
+   "bottom": 28
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_lavender_md_hover": {
+  "category": "Buttons",
+  "size_1x": [
+   176,
+   55
+  ],
+  "margins_1x": {
+   "left": 26,
+   "top": 26,
+   "right": 26,
+   "bottom": 28
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_lavender_md_pressed": {
+  "category": "Buttons",
+  "size_1x": [
+   176,
+   55
+  ],
+  "margins_1x": {
+   "left": 26,
+   "top": 26,
+   "right": 26,
+   "bottom": 28
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_lavender_md_selected": {
+  "category": "Buttons",
+  "size_1x": [
+   176,
+   55
+  ],
+  "margins_1x": {
+   "left": 26,
+   "top": 26,
+   "right": 26,
+   "bottom": 28
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_lavender_md_disabled": {
+  "category": "Buttons",
+  "size_1x": [
+   176,
+   55
+  ],
+  "margins_1x": {
+   "left": 26,
+   "top": 26,
+   "right": 26,
+   "bottom": 28
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_lavender_md_focused": {
+  "category": "Buttons",
+  "size_1x": [
+   176,
+   55
+  ],
+  "margins_1x": {
+   "left": 26,
+   "top": 26,
+   "right": 26,
+   "bottom": 28
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_lavender_md_loading": {
+  "category": "Buttons",
+  "size_1x": [
+   176,
+   55
+  ],
+  "margins_1x": {
+   "left": 26,
+   "top": 26,
+   "right": 26,
+   "bottom": 28
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_coral_md_default": {
+  "category": "Buttons",
+  "size_1x": [
+   176,
+   55
+  ],
+  "margins_1x": {
+   "left": 26,
+   "top": 26,
+   "right": 26,
+   "bottom": 28
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_coral_md_hover": {
+  "category": "Buttons",
+  "size_1x": [
+   176,
+   55
+  ],
+  "margins_1x": {
+   "left": 26,
+   "top": 26,
+   "right": 26,
+   "bottom": 28
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_coral_md_pressed": {
+  "category": "Buttons",
+  "size_1x": [
+   176,
+   55
+  ],
+  "margins_1x": {
+   "left": 26,
+   "top": 26,
+   "right": 26,
+   "bottom": 28
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_coral_md_selected": {
+  "category": "Buttons",
+  "size_1x": [
+   176,
+   55
+  ],
+  "margins_1x": {
+   "left": 26,
+   "top": 26,
+   "right": 26,
+   "bottom": 28
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_coral_md_disabled": {
+  "category": "Buttons",
+  "size_1x": [
+   176,
+   55
+  ],
+  "margins_1x": {
+   "left": 26,
+   "top": 26,
+   "right": 26,
+   "bottom": 28
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_coral_md_focused": {
+  "category": "Buttons",
+  "size_1x": [
+   176,
+   55
+  ],
+  "margins_1x": {
+   "left": 26,
+   "top": 26,
+   "right": 26,
+   "bottom": 28
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_coral_md_loading": {
+  "category": "Buttons",
+  "size_1x": [
+   176,
+   55
+  ],
+  "margins_1x": {
+   "left": 26,
+   "top": 26,
+   "right": 26,
+   "bottom": 28
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_peach_md_default": {
+  "category": "Buttons",
+  "size_1x": [
+   176,
+   55
+  ],
+  "margins_1x": {
+   "left": 26,
+   "top": 26,
+   "right": 26,
+   "bottom": 28
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_peach_md_hover": {
+  "category": "Buttons",
+  "size_1x": [
+   176,
+   55
+  ],
+  "margins_1x": {
+   "left": 26,
+   "top": 26,
+   "right": 26,
+   "bottom": 28
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_peach_md_pressed": {
+  "category": "Buttons",
+  "size_1x": [
+   176,
+   55
+  ],
+  "margins_1x": {
+   "left": 26,
+   "top": 26,
+   "right": 26,
+   "bottom": 28
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_peach_md_selected": {
+  "category": "Buttons",
+  "size_1x": [
+   176,
+   55
+  ],
+  "margins_1x": {
+   "left": 26,
+   "top": 26,
+   "right": 26,
+   "bottom": 28
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_peach_md_disabled": {
+  "category": "Buttons",
+  "size_1x": [
+   176,
+   55
+  ],
+  "margins_1x": {
+   "left": 26,
+   "top": 26,
+   "right": 26,
+   "bottom": 28
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_peach_md_focused": {
+  "category": "Buttons",
+  "size_1x": [
+   176,
+   55
+  ],
+  "margins_1x": {
+   "left": 26,
+   "top": 26,
+   "right": 26,
+   "bottom": 28
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_peach_md_loading": {
+  "category": "Buttons",
+  "size_1x": [
+   176,
+   55
+  ],
+  "margins_1x": {
+   "left": 26,
+   "top": 26,
+   "right": 26,
+   "bottom": 28
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_blue_md_default": {
+  "category": "Buttons",
+  "size_1x": [
+   176,
+   55
+  ],
+  "margins_1x": {
+   "left": 26,
+   "top": 26,
+   "right": 26,
+   "bottom": 28
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_blue_md_hover": {
+  "category": "Buttons",
+  "size_1x": [
+   176,
+   55
+  ],
+  "margins_1x": {
+   "left": 26,
+   "top": 26,
+   "right": 26,
+   "bottom": 28
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_blue_md_pressed": {
+  "category": "Buttons",
+  "size_1x": [
+   176,
+   55
+  ],
+  "margins_1x": {
+   "left": 26,
+   "top": 26,
+   "right": 26,
+   "bottom": 28
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_blue_md_selected": {
+  "category": "Buttons",
+  "size_1x": [
+   176,
+   55
+  ],
+  "margins_1x": {
+   "left": 26,
+   "top": 26,
+   "right": 26,
+   "bottom": 28
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_blue_md_disabled": {
+  "category": "Buttons",
+  "size_1x": [
+   176,
+   55
+  ],
+  "margins_1x": {
+   "left": 26,
+   "top": 26,
+   "right": 26,
+   "bottom": 28
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_blue_md_focused": {
+  "category": "Buttons",
+  "size_1x": [
+   176,
+   55
+  ],
+  "margins_1x": {
+   "left": 26,
+   "top": 26,
+   "right": 26,
+   "bottom": 28
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_blue_md_loading": {
+  "category": "Buttons",
+  "size_1x": [
+   176,
+   55
+  ],
+  "margins_1x": {
+   "left": 26,
+   "top": 26,
+   "right": 26,
+   "bottom": 28
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_yellow_sm_default": {
+  "category": "Buttons",
+  "size_1x": [
+   120,
+   43
+  ],
+  "margins_1x": {
+   "left": 20,
+   "top": 20,
+   "right": 20,
+   "bottom": 22
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_yellow_sm_hover": {
+  "category": "Buttons",
+  "size_1x": [
+   120,
+   43
+  ],
+  "margins_1x": {
+   "left": 20,
+   "top": 20,
+   "right": 20,
+   "bottom": 22
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_yellow_sm_pressed": {
+  "category": "Buttons",
+  "size_1x": [
+   120,
+   43
+  ],
+  "margins_1x": {
+   "left": 20,
+   "top": 20,
+   "right": 20,
+   "bottom": 22
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_yellow_sm_selected": {
+  "category": "Buttons",
+  "size_1x": [
+   120,
+   43
+  ],
+  "margins_1x": {
+   "left": 20,
+   "top": 20,
+   "right": 20,
+   "bottom": 22
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_yellow_sm_disabled": {
+  "category": "Buttons",
+  "size_1x": [
+   120,
+   43
+  ],
+  "margins_1x": {
+   "left": 20,
+   "top": 20,
+   "right": 20,
+   "bottom": 22
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_yellow_sm_focused": {
+  "category": "Buttons",
+  "size_1x": [
+   120,
+   43
+  ],
+  "margins_1x": {
+   "left": 20,
+   "top": 20,
+   "right": 20,
+   "bottom": 22
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_yellow_sm_loading": {
+  "category": "Buttons",
+  "size_1x": [
+   120,
+   43
+  ],
+  "margins_1x": {
+   "left": 20,
+   "top": 20,
+   "right": 20,
+   "bottom": 22
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_mint_sm_default": {
+  "category": "Buttons",
+  "size_1x": [
+   120,
+   43
+  ],
+  "margins_1x": {
+   "left": 20,
+   "top": 20,
+   "right": 20,
+   "bottom": 22
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_mint_sm_hover": {
+  "category": "Buttons",
+  "size_1x": [
+   120,
+   43
+  ],
+  "margins_1x": {
+   "left": 20,
+   "top": 20,
+   "right": 20,
+   "bottom": 22
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_mint_sm_pressed": {
+  "category": "Buttons",
+  "size_1x": [
+   120,
+   43
+  ],
+  "margins_1x": {
+   "left": 20,
+   "top": 20,
+   "right": 20,
+   "bottom": 22
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_mint_sm_selected": {
+  "category": "Buttons",
+  "size_1x": [
+   120,
+   43
+  ],
+  "margins_1x": {
+   "left": 20,
+   "top": 20,
+   "right": 20,
+   "bottom": 22
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_mint_sm_disabled": {
+  "category": "Buttons",
+  "size_1x": [
+   120,
+   43
+  ],
+  "margins_1x": {
+   "left": 20,
+   "top": 20,
+   "right": 20,
+   "bottom": 22
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_mint_sm_focused": {
+  "category": "Buttons",
+  "size_1x": [
+   120,
+   43
+  ],
+  "margins_1x": {
+   "left": 20,
+   "top": 20,
+   "right": 20,
+   "bottom": 22
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_mint_sm_loading": {
+  "category": "Buttons",
+  "size_1x": [
+   120,
+   43
+  ],
+  "margins_1x": {
+   "left": 20,
+   "top": 20,
+   "right": 20,
+   "bottom": 22
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_lavender_sm_default": {
+  "category": "Buttons",
+  "size_1x": [
+   120,
+   43
+  ],
+  "margins_1x": {
+   "left": 20,
+   "top": 20,
+   "right": 20,
+   "bottom": 22
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_lavender_sm_hover": {
+  "category": "Buttons",
+  "size_1x": [
+   120,
+   43
+  ],
+  "margins_1x": {
+   "left": 20,
+   "top": 20,
+   "right": 20,
+   "bottom": 22
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_lavender_sm_pressed": {
+  "category": "Buttons",
+  "size_1x": [
+   120,
+   43
+  ],
+  "margins_1x": {
+   "left": 20,
+   "top": 20,
+   "right": 20,
+   "bottom": 22
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_lavender_sm_selected": {
+  "category": "Buttons",
+  "size_1x": [
+   120,
+   43
+  ],
+  "margins_1x": {
+   "left": 20,
+   "top": 20,
+   "right": 20,
+   "bottom": 22
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_lavender_sm_disabled": {
+  "category": "Buttons",
+  "size_1x": [
+   120,
+   43
+  ],
+  "margins_1x": {
+   "left": 20,
+   "top": 20,
+   "right": 20,
+   "bottom": 22
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_lavender_sm_focused": {
+  "category": "Buttons",
+  "size_1x": [
+   120,
+   43
+  ],
+  "margins_1x": {
+   "left": 20,
+   "top": 20,
+   "right": 20,
+   "bottom": 22
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_lavender_sm_loading": {
+  "category": "Buttons",
+  "size_1x": [
+   120,
+   43
+  ],
+  "margins_1x": {
+   "left": 20,
+   "top": 20,
+   "right": 20,
+   "bottom": 22
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_coral_sm_default": {
+  "category": "Buttons",
+  "size_1x": [
+   120,
+   43
+  ],
+  "margins_1x": {
+   "left": 20,
+   "top": 20,
+   "right": 20,
+   "bottom": 22
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_coral_sm_hover": {
+  "category": "Buttons",
+  "size_1x": [
+   120,
+   43
+  ],
+  "margins_1x": {
+   "left": 20,
+   "top": 20,
+   "right": 20,
+   "bottom": 22
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_coral_sm_pressed": {
+  "category": "Buttons",
+  "size_1x": [
+   120,
+   43
+  ],
+  "margins_1x": {
+   "left": 20,
+   "top": 20,
+   "right": 20,
+   "bottom": 22
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_coral_sm_selected": {
+  "category": "Buttons",
+  "size_1x": [
+   120,
+   43
+  ],
+  "margins_1x": {
+   "left": 20,
+   "top": 20,
+   "right": 20,
+   "bottom": 22
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_coral_sm_disabled": {
+  "category": "Buttons",
+  "size_1x": [
+   120,
+   43
+  ],
+  "margins_1x": {
+   "left": 20,
+   "top": 20,
+   "right": 20,
+   "bottom": 22
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_coral_sm_focused": {
+  "category": "Buttons",
+  "size_1x": [
+   120,
+   43
+  ],
+  "margins_1x": {
+   "left": 20,
+   "top": 20,
+   "right": 20,
+   "bottom": 22
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_coral_sm_loading": {
+  "category": "Buttons",
+  "size_1x": [
+   120,
+   43
+  ],
+  "margins_1x": {
+   "left": 20,
+   "top": 20,
+   "right": 20,
+   "bottom": 22
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_peach_sm_default": {
+  "category": "Buttons",
+  "size_1x": [
+   120,
+   43
+  ],
+  "margins_1x": {
+   "left": 20,
+   "top": 20,
+   "right": 20,
+   "bottom": 22
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_peach_sm_hover": {
+  "category": "Buttons",
+  "size_1x": [
+   120,
+   43
+  ],
+  "margins_1x": {
+   "left": 20,
+   "top": 20,
+   "right": 20,
+   "bottom": 22
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_peach_sm_pressed": {
+  "category": "Buttons",
+  "size_1x": [
+   120,
+   43
+  ],
+  "margins_1x": {
+   "left": 20,
+   "top": 20,
+   "right": 20,
+   "bottom": 22
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_peach_sm_selected": {
+  "category": "Buttons",
+  "size_1x": [
+   120,
+   43
+  ],
+  "margins_1x": {
+   "left": 20,
+   "top": 20,
+   "right": 20,
+   "bottom": 22
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_peach_sm_disabled": {
+  "category": "Buttons",
+  "size_1x": [
+   120,
+   43
+  ],
+  "margins_1x": {
+   "left": 20,
+   "top": 20,
+   "right": 20,
+   "bottom": 22
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_peach_sm_focused": {
+  "category": "Buttons",
+  "size_1x": [
+   120,
+   43
+  ],
+  "margins_1x": {
+   "left": 20,
+   "top": 20,
+   "right": 20,
+   "bottom": 22
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_peach_sm_loading": {
+  "category": "Buttons",
+  "size_1x": [
+   120,
+   43
+  ],
+  "margins_1x": {
+   "left": 20,
+   "top": 20,
+   "right": 20,
+   "bottom": 22
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_blue_sm_default": {
+  "category": "Buttons",
+  "size_1x": [
+   120,
+   43
+  ],
+  "margins_1x": {
+   "left": 20,
+   "top": 20,
+   "right": 20,
+   "bottom": 22
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_blue_sm_hover": {
+  "category": "Buttons",
+  "size_1x": [
+   120,
+   43
+  ],
+  "margins_1x": {
+   "left": 20,
+   "top": 20,
+   "right": 20,
+   "bottom": 22
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_blue_sm_pressed": {
+  "category": "Buttons",
+  "size_1x": [
+   120,
+   43
+  ],
+  "margins_1x": {
+   "left": 20,
+   "top": 20,
+   "right": 20,
+   "bottom": 22
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_blue_sm_selected": {
+  "category": "Buttons",
+  "size_1x": [
+   120,
+   43
+  ],
+  "margins_1x": {
+   "left": 20,
+   "top": 20,
+   "right": 20,
+   "bottom": 22
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_blue_sm_disabled": {
+  "category": "Buttons",
+  "size_1x": [
+   120,
+   43
+  ],
+  "margins_1x": {
+   "left": 20,
+   "top": 20,
+   "right": 20,
+   "bottom": 22
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_blue_sm_focused": {
+  "category": "Buttons",
+  "size_1x": [
+   120,
+   43
+  ],
+  "margins_1x": {
+   "left": 20,
+   "top": 20,
+   "right": 20,
+   "bottom": 22
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_primary_blue_sm_loading": {
+  "category": "Buttons",
+  "size_1x": [
+   120,
+   43
+  ],
+  "margins_1x": {
+   "left": 20,
+   "top": 20,
+   "right": 20,
+   "bottom": 22
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_secondary_lg_default": {
+  "category": "Buttons",
+  "size_1x": [
+   228,
+   67
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 32,
+   "right": 32,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_secondary_lg_hover": {
+  "category": "Buttons",
+  "size_1x": [
+   228,
+   67
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 32,
+   "right": 32,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_secondary_lg_pressed": {
+  "category": "Buttons",
+  "size_1x": [
+   228,
+   67
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 32,
+   "right": 32,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_secondary_lg_selected": {
+  "category": "Buttons",
+  "size_1x": [
+   228,
+   67
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 32,
+   "right": 32,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_secondary_lg_disabled": {
+  "category": "Buttons",
+  "size_1x": [
+   228,
+   67
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 32,
+   "right": 32,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_secondary_lg_focused": {
+  "category": "Buttons",
+  "size_1x": [
+   228,
+   67
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 32,
+   "right": 32,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_secondary_lg_loading": {
+  "category": "Buttons",
+  "size_1x": [
+   228,
+   67
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 32,
+   "right": 32,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_secondary_md_default": {
+  "category": "Buttons",
+  "size_1x": [
+   176,
+   55
+  ],
+  "margins_1x": {
+   "left": 26,
+   "top": 26,
+   "right": 26,
+   "bottom": 28
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_secondary_md_hover": {
+  "category": "Buttons",
+  "size_1x": [
+   176,
+   55
+  ],
+  "margins_1x": {
+   "left": 26,
+   "top": 26,
+   "right": 26,
+   "bottom": 28
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_secondary_md_pressed": {
+  "category": "Buttons",
+  "size_1x": [
+   176,
+   55
+  ],
+  "margins_1x": {
+   "left": 26,
+   "top": 26,
+   "right": 26,
+   "bottom": 28
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_secondary_md_selected": {
+  "category": "Buttons",
+  "size_1x": [
+   176,
+   55
+  ],
+  "margins_1x": {
+   "left": 26,
+   "top": 26,
+   "right": 26,
+   "bottom": 28
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_secondary_md_disabled": {
+  "category": "Buttons",
+  "size_1x": [
+   176,
+   55
+  ],
+  "margins_1x": {
+   "left": 26,
+   "top": 26,
+   "right": 26,
+   "bottom": 28
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_secondary_md_focused": {
+  "category": "Buttons",
+  "size_1x": [
+   176,
+   55
+  ],
+  "margins_1x": {
+   "left": 26,
+   "top": 26,
+   "right": 26,
+   "bottom": 28
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_secondary_md_loading": {
+  "category": "Buttons",
+  "size_1x": [
+   176,
+   55
+  ],
+  "margins_1x": {
+   "left": 26,
+   "top": 26,
+   "right": 26,
+   "bottom": 28
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_secondary_sm_default": {
+  "category": "Buttons",
+  "size_1x": [
+   120,
+   43
+  ],
+  "margins_1x": {
+   "left": 20,
+   "top": 20,
+   "right": 20,
+   "bottom": 22
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_secondary_sm_hover": {
+  "category": "Buttons",
+  "size_1x": [
+   120,
+   43
+  ],
+  "margins_1x": {
+   "left": 20,
+   "top": 20,
+   "right": 20,
+   "bottom": 22
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_secondary_sm_pressed": {
+  "category": "Buttons",
+  "size_1x": [
+   120,
+   43
+  ],
+  "margins_1x": {
+   "left": 20,
+   "top": 20,
+   "right": 20,
+   "bottom": 22
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_secondary_sm_selected": {
+  "category": "Buttons",
+  "size_1x": [
+   120,
+   43
+  ],
+  "margins_1x": {
+   "left": 20,
+   "top": 20,
+   "right": 20,
+   "bottom": 22
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_secondary_sm_disabled": {
+  "category": "Buttons",
+  "size_1x": [
+   120,
+   43
+  ],
+  "margins_1x": {
+   "left": 20,
+   "top": 20,
+   "right": 20,
+   "bottom": 22
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_secondary_sm_focused": {
+  "category": "Buttons",
+  "size_1x": [
+   120,
+   43
+  ],
+  "margins_1x": {
+   "left": 20,
+   "top": 20,
+   "right": 20,
+   "bottom": 22
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_secondary_sm_loading": {
+  "category": "Buttons",
+  "size_1x": [
+   120,
+   43
+  ],
+  "margins_1x": {
+   "left": 20,
+   "top": 20,
+   "right": 20,
+   "bottom": 22
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_tertiary_md_hover": {
+  "category": "Buttons",
+  "size_1x": [
+   176,
+   55
+  ],
+  "margins_1x": {
+   "left": 26,
+   "top": 26,
+   "right": 26,
+   "bottom": 28
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_tertiary_md_pressed": {
+  "category": "Buttons",
+  "size_1x": [
+   176,
+   55
+  ],
+  "margins_1x": {
+   "left": 26,
+   "top": 26,
+   "right": 26,
+   "bottom": 28
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_tertiary_md_selected": {
+  "category": "Buttons",
+  "size_1x": [
+   176,
+   55
+  ],
+  "margins_1x": {
+   "left": 26,
+   "top": 26,
+   "right": 26,
+   "bottom": 28
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_tertiary_md_focused": {
+  "category": "Buttons",
+  "size_1x": [
+   176,
+   55
+  ],
+  "margins_1x": {
+   "left": 26,
+   "top": 26,
+   "right": 26,
+   "bottom": 28
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_text_hover": {
+  "category": "Buttons",
+  "size_1x": [
+   128,
+   40
+  ],
+  "margins_1x": {
+   "left": 16,
+   "top": 20,
+   "right": 16,
+   "bottom": 19
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_text_focused": {
+  "category": "Buttons",
+  "size_1x": [
+   128,
+   40
+  ],
+  "margins_1x": {
+   "left": 16,
+   "top": 20,
+   "right": 16,
+   "bottom": 19
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_iconleft_yellow_default": {
+  "category": "Buttons",
+  "size_1x": [
+   228,
+   67
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 32,
+   "right": 32,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_iconleft_yellow_hover": {
+  "category": "Buttons",
+  "size_1x": [
+   228,
+   67
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 32,
+   "right": 32,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_iconleft_yellow_pressed": {
+  "category": "Buttons",
+  "size_1x": [
+   228,
+   67
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 32,
+   "right": 32,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_iconleft_yellow_disabled": {
+  "category": "Buttons",
+  "size_1x": [
+   228,
+   67
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 32,
+   "right": 32,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_iconleft_mint_default": {
+  "category": "Buttons",
+  "size_1x": [
+   228,
+   67
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 32,
+   "right": 32,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_iconleft_mint_hover": {
+  "category": "Buttons",
+  "size_1x": [
+   228,
+   67
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 32,
+   "right": 32,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_iconleft_mint_pressed": {
+  "category": "Buttons",
+  "size_1x": [
+   228,
+   67
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 32,
+   "right": 32,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_iconleft_mint_disabled": {
+  "category": "Buttons",
+  "size_1x": [
+   228,
+   67
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 32,
+   "right": 32,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_iconleft_lavender_default": {
+  "category": "Buttons",
+  "size_1x": [
+   228,
+   67
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 32,
+   "right": 32,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_iconleft_lavender_hover": {
+  "category": "Buttons",
+  "size_1x": [
+   228,
+   67
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 32,
+   "right": 32,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_iconleft_lavender_pressed": {
+  "category": "Buttons",
+  "size_1x": [
+   228,
+   67
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 32,
+   "right": 32,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_iconleft_lavender_disabled": {
+  "category": "Buttons",
+  "size_1x": [
+   228,
+   67
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 32,
+   "right": 32,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_iconleft_coral_default": {
+  "category": "Buttons",
+  "size_1x": [
+   228,
+   67
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 32,
+   "right": 32,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_iconleft_coral_hover": {
+  "category": "Buttons",
+  "size_1x": [
+   228,
+   67
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 32,
+   "right": 32,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_iconleft_coral_pressed": {
+  "category": "Buttons",
+  "size_1x": [
+   228,
+   67
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 32,
+   "right": 32,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_iconleft_coral_disabled": {
+  "category": "Buttons",
+  "size_1x": [
+   228,
+   67
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 32,
+   "right": 32,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_iconleft_peach_default": {
+  "category": "Buttons",
+  "size_1x": [
+   228,
+   67
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 32,
+   "right": 32,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_iconleft_peach_hover": {
+  "category": "Buttons",
+  "size_1x": [
+   228,
+   67
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 32,
+   "right": 32,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_iconleft_peach_pressed": {
+  "category": "Buttons",
+  "size_1x": [
+   228,
+   67
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 32,
+   "right": 32,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_iconleft_peach_disabled": {
+  "category": "Buttons",
+  "size_1x": [
+   228,
+   67
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 32,
+   "right": 32,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_iconleft_blue_default": {
+  "category": "Buttons",
+  "size_1x": [
+   228,
+   67
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 32,
+   "right": 32,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_iconleft_blue_hover": {
+  "category": "Buttons",
+  "size_1x": [
+   228,
+   67
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 32,
+   "right": 32,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_iconleft_blue_pressed": {
+  "category": "Buttons",
+  "size_1x": [
+   228,
+   67
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 32,
+   "right": 32,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_iconleft_blue_disabled": {
+  "category": "Buttons",
+  "size_1x": [
+   228,
+   67
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 32,
+   "right": 32,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_buy_default": {
+  "category": "Buttons",
+  "size_1x": [
+   228,
+   67
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 32,
+   "right": 32,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_buy_hover": {
+  "category": "Buttons",
+  "size_1x": [
+   228,
+   67
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 32,
+   "right": 32,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_buy_pressed": {
+  "category": "Buttons",
+  "size_1x": [
+   228,
+   67
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 32,
+   "right": 32,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_buy_disabled": {
+  "category": "Buttons",
+  "size_1x": [
+   228,
+   67
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 32,
+   "right": 32,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_upgrade_default": {
+  "category": "Buttons",
+  "size_1x": [
+   228,
+   67
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 32,
+   "right": 32,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_upgrade_hover": {
+  "category": "Buttons",
+  "size_1x": [
+   228,
+   67
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 32,
+   "right": 32,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_upgrade_pressed": {
+  "category": "Buttons",
+  "size_1x": [
+   228,
+   67
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 32,
+   "right": 32,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_upgrade_disabled": {
+  "category": "Buttons",
+  "size_1x": [
+   228,
+   67
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 32,
+   "right": 32,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_unlocked_default": {
+  "category": "Buttons",
+  "size_1x": [
+   228,
+   67
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 32,
+   "right": 32,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_unlocked_hover": {
+  "category": "Buttons",
+  "size_1x": [
+   228,
+   67
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 32,
+   "right": 32,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_unlocked_pressed": {
+  "category": "Buttons",
+  "size_1x": [
+   228,
+   67
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 32,
+   "right": 32,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_unlocked_disabled": {
+  "category": "Buttons",
+  "size_1x": [
+   228,
+   67
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 32,
+   "right": 32,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_locked_default": {
+  "category": "Buttons",
+  "size_1x": [
+   228,
+   67
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 32,
+   "right": 32,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_locked_hover": {
+  "category": "Buttons",
+  "size_1x": [
+   228,
+   67
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 32,
+   "right": 32,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_cta_yellow_default": {
+  "category": "Buttons",
+  "size_1x": [
+   308,
+   83
+  ],
+  "margins_1x": {
+   "left": 40,
+   "top": 40,
+   "right": 40,
+   "bottom": 42
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_cta_yellow_hover": {
+  "category": "Buttons",
+  "size_1x": [
+   308,
+   83
+  ],
+  "margins_1x": {
+   "left": 40,
+   "top": 40,
+   "right": 40,
+   "bottom": 42
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_cta_yellow_pressed": {
+  "category": "Buttons",
+  "size_1x": [
+   308,
+   83
+  ],
+  "margins_1x": {
+   "left": 40,
+   "top": 40,
+   "right": 40,
+   "bottom": 42
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_cta_yellow_disabled": {
+  "category": "Buttons",
+  "size_1x": [
+   308,
+   83
+  ],
+  "margins_1x": {
+   "left": 40,
+   "top": 40,
+   "right": 40,
+   "bottom": 42
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_cta_mint_default": {
+  "category": "Buttons",
+  "size_1x": [
+   308,
+   83
+  ],
+  "margins_1x": {
+   "left": 40,
+   "top": 40,
+   "right": 40,
+   "bottom": 42
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_cta_mint_hover": {
+  "category": "Buttons",
+  "size_1x": [
+   308,
+   83
+  ],
+  "margins_1x": {
+   "left": 40,
+   "top": 40,
+   "right": 40,
+   "bottom": 42
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_cta_mint_pressed": {
+  "category": "Buttons",
+  "size_1x": [
+   308,
+   83
+  ],
+  "margins_1x": {
+   "left": 40,
+   "top": 40,
+   "right": 40,
+   "bottom": 42
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_cta_mint_disabled": {
+  "category": "Buttons",
+  "size_1x": [
+   308,
+   83
+  ],
+  "margins_1x": {
+   "left": 40,
+   "top": 40,
+   "right": 40,
+   "bottom": 42
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_cta_coral_default": {
+  "category": "Buttons",
+  "size_1x": [
+   308,
+   83
+  ],
+  "margins_1x": {
+   "left": 40,
+   "top": 40,
+   "right": 40,
+   "bottom": 42
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_cta_coral_hover": {
+  "category": "Buttons",
+  "size_1x": [
+   308,
+   83
+  ],
+  "margins_1x": {
+   "left": 40,
+   "top": 40,
+   "right": 40,
+   "bottom": 42
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_cta_coral_pressed": {
+  "category": "Buttons",
+  "size_1x": [
+   308,
+   83
+  ],
+  "margins_1x": {
+   "left": 40,
+   "top": 40,
+   "right": 40,
+   "bottom": 42
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_cta_coral_disabled": {
+  "category": "Buttons",
+  "size_1x": [
+   308,
+   83
+  ],
+  "margins_1x": {
+   "left": 40,
+   "top": 40,
+   "right": 40,
+   "bottom": 42
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_split_main_yellow_default": {
+  "category": "Buttons",
+  "size_1x": [
+   176,
+   55
+  ],
+  "margins_1x": {
+   "left": 26,
+   "top": 26,
+   "right": 8,
+   "bottom": 28
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_split_main_yellow_hover": {
+  "category": "Buttons",
+  "size_1x": [
+   176,
+   55
+  ],
+  "margins_1x": {
+   "left": 26,
+   "top": 26,
+   "right": 8,
+   "bottom": 28
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_split_main_yellow_pressed": {
+  "category": "Buttons",
+  "size_1x": [
+   176,
+   55
+  ],
+  "margins_1x": {
+   "left": 26,
+   "top": 26,
+   "right": 8,
+   "bottom": 28
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_split_main_lavender_default": {
+  "category": "Buttons",
+  "size_1x": [
+   176,
+   55
+  ],
+  "margins_1x": {
+   "left": 26,
+   "top": 26,
+   "right": 8,
+   "bottom": 28
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_split_main_lavender_hover": {
+  "category": "Buttons",
+  "size_1x": [
+   176,
+   55
+  ],
+  "margins_1x": {
+   "left": 26,
+   "top": 26,
+   "right": 8,
+   "bottom": 28
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_split_main_lavender_pressed": {
+  "category": "Buttons",
+  "size_1x": [
+   176,
+   55
+  ],
+  "margins_1x": {
+   "left": 26,
+   "top": 26,
+   "right": 8,
+   "bottom": 28
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_split_main_mint_default": {
+  "category": "Buttons",
+  "size_1x": [
+   176,
+   55
+  ],
+  "margins_1x": {
+   "left": 26,
+   "top": 26,
+   "right": 8,
+   "bottom": 28
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_split_main_mint_hover": {
+  "category": "Buttons",
+  "size_1x": [
+   176,
+   55
+  ],
+  "margins_1x": {
+   "left": 26,
+   "top": 26,
+   "right": 8,
+   "bottom": 28
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "button_split_main_mint_pressed": {
+  "category": "Buttons",
+  "size_1x": [
+   176,
+   55
+  ],
+  "margins_1x": {
+   "left": 26,
+   "top": 26,
+   "right": 8,
+   "bottom": 28
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "input_text_default": {
+  "category": "Forms",
+  "size_1x": [
+   288,
+   52
+  ],
+  "margins_1x": {
+   "left": 16,
+   "top": 26,
+   "right": 16,
+   "bottom": 25
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "input_text_hover": {
+  "category": "Forms",
+  "size_1x": [
+   288,
+   52
+  ],
+  "margins_1x": {
+   "left": 16,
+   "top": 26,
+   "right": 16,
+   "bottom": 25
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "input_text_focused": {
+  "category": "Forms",
+  "size_1x": [
+   288,
+   52
+  ],
+  "margins_1x": {
+   "left": 16,
+   "top": 26,
+   "right": 16,
+   "bottom": 25
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "input_text_disabled": {
+  "category": "Forms",
+  "size_1x": [
+   288,
+   52
+  ],
+  "margins_1x": {
+   "left": 16,
+   "top": 26,
+   "right": 16,
+   "bottom": 25
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "input_text_error": {
+  "category": "Forms",
+  "size_1x": [
+   288,
+   52
+  ],
+  "margins_1x": {
+   "left": 16,
+   "top": 26,
+   "right": 48,
+   "bottom": 25
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "input_text_success": {
+  "category": "Forms",
+  "size_1x": [
+   288,
+   52
+  ],
+  "margins_1x": {
+   "left": 16,
+   "top": 26,
+   "right": 48,
+   "bottom": 25
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "input_search_default": {
+  "category": "Forms",
+  "size_1x": [
+   288,
+   52
+  ],
+  "margins_1x": {
+   "left": 58,
+   "top": 26,
+   "right": 26,
+   "bottom": 25
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "input_search_focused": {
+  "category": "Forms",
+  "size_1x": [
+   288,
+   52
+  ],
+  "margins_1x": {
+   "left": 58,
+   "top": 26,
+   "right": 26,
+   "bottom": 25
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "input_search_disabled": {
+  "category": "Forms",
+  "size_1x": [
+   288,
+   52
+  ],
+  "margins_1x": {
+   "left": 58,
+   "top": 26,
+   "right": 26,
+   "bottom": 25
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "textarea_default": {
+  "category": "Forms",
+  "size_1x": [
+   288,
+   128
+  ],
+  "margins_1x": {
+   "left": 18,
+   "top": 64,
+   "right": 18,
+   "bottom": 63
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "textarea_focused": {
+  "category": "Forms",
+  "size_1x": [
+   288,
+   128
+  ],
+  "margins_1x": {
+   "left": 18,
+   "top": 64,
+   "right": 18,
+   "bottom": 63
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "textarea_disabled": {
+  "category": "Forms",
+  "size_1x": [
+   288,
+   128
+  ],
+  "margins_1x": {
+   "left": 18,
+   "top": 64,
+   "right": 18,
+   "bottom": 63
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "form_message_error": {
+  "category": "Forms",
+  "size_1x": [
+   300,
+   36
+  ],
+  "margins_1x": {
+   "left": 40,
+   "top": 18,
+   "right": 18,
+   "bottom": 17
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "form_message_success": {
+  "category": "Forms",
+  "size_1x": [
+   300,
+   36
+  ],
+  "margins_1x": {
+   "left": 40,
+   "top": 18,
+   "right": 18,
+   "bottom": 17
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "form_message_warning": {
+  "category": "Forms",
+  "size_1x": [
+   300,
+   36
+  ],
+  "margins_1x": {
+   "left": 40,
+   "top": 18,
+   "right": 18,
+   "bottom": 17
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "form_message_info": {
+  "category": "Forms",
+  "size_1x": [
+   300,
+   36
+  ],
+  "margins_1x": {
+   "left": 40,
+   "top": 18,
+   "right": 18,
+   "bottom": 17
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "dropdown_default": {
+  "category": "Forms",
+  "size_1x": [
+   248,
+   52
+  ],
+  "margins_1x": {
+   "left": 16,
+   "top": 26,
+   "right": 48,
+   "bottom": 25
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "dropdown_hover": {
+  "category": "Forms",
+  "size_1x": [
+   248,
+   52
+  ],
+  "margins_1x": {
+   "left": 16,
+   "top": 26,
+   "right": 48,
+   "bottom": 25
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "dropdown_focused": {
+  "category": "Forms",
+  "size_1x": [
+   248,
+   52
+  ],
+  "margins_1x": {
+   "left": 16,
+   "top": 26,
+   "right": 48,
+   "bottom": 25
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "dropdown_disabled": {
+  "category": "Forms",
+  "size_1x": [
+   248,
+   52
+  ],
+  "margins_1x": {
+   "left": 16,
+   "top": 26,
+   "right": 48,
+   "bottom": 25
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "dropdown_open": {
+  "category": "Forms",
+  "size_1x": [
+   248,
+   52
+  ],
+  "margins_1x": {
+   "left": 16,
+   "top": 26,
+   "right": 48,
+   "bottom": 25
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "dropdown_list_panel_9slice": {
+  "category": "Forms",
+  "size_1x": [
+   248,
+   188
+  ],
+  "margins_1x": {
+   "left": 16,
+   "top": 16,
+   "right": 16,
+   "bottom": 16
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "dropdown_item_hover": {
+  "category": "Forms",
+  "size_1x": [
+   232,
+   40
+  ],
+  "margins_1x": {
+   "left": 12,
+   "top": 20,
+   "right": 12,
+   "bottom": 19
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "dropdown_item_selected": {
+  "category": "Forms",
+  "size_1x": [
+   232,
+   40
+  ],
+  "margins_1x": {
+   "left": 12,
+   "top": 20,
+   "right": 40,
+   "bottom": 19
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "select_default": {
+  "category": "Forms",
+  "size_1x": [
+   248,
+   52
+  ],
+  "margins_1x": {
+   "left": 26,
+   "top": 26,
+   "right": 26,
+   "bottom": 25
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "select_disabled": {
+  "category": "Forms",
+  "size_1x": [
+   248,
+   52
+  ],
+  "margins_1x": {
+   "left": 26,
+   "top": 26,
+   "right": 26,
+   "bottom": 25
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "stepper_field_9slice": {
+  "category": "Forms",
+  "size_1x": [
+   80,
+   44
+  ],
+  "margins_1x": {
+   "left": 14,
+   "top": 22,
+   "right": 14,
+   "bottom": 21
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "segmented_track_9slice": {
+  "category": "Forms",
+  "size_1x": [
+   312,
+   52
+  ],
+  "margins_1x": {
+   "left": 26,
+   "top": 26,
+   "right": 26,
+   "bottom": 25
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "segment_selected": {
+  "category": "Forms",
+  "size_1x": [
+   100,
+   43
+  ],
+  "margins_1x": {
+   "left": 20,
+   "top": 20,
+   "right": 20,
+   "bottom": 22
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "segment_hover": {
+  "category": "Forms",
+  "size_1x": [
+   100,
+   43
+  ],
+  "margins_1x": {
+   "left": 20,
+   "top": 20,
+   "right": 20,
+   "bottom": 22
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "tab_default": {
+  "category": "Forms",
+  "size_1x": [
+   128,
+   44
+  ],
+  "margins_1x": {
+   "left": 16,
+   "top": 22,
+   "right": 16,
+   "bottom": 21
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "tab_hover": {
+  "category": "Forms",
+  "size_1x": [
+   128,
+   44
+  ],
+  "margins_1x": {
+   "left": 16,
+   "top": 22,
+   "right": 16,
+   "bottom": 21
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "tab_selected": {
+  "category": "Forms",
+  "size_1x": [
+   128,
+   44
+  ],
+  "margins_1x": {
+   "left": 16,
+   "top": 22,
+   "right": 16,
+   "bottom": 21
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "tab_disabled": {
+  "category": "Forms",
+  "size_1x": [
+   128,
+   44
+  ],
+  "margins_1x": {
+   "left": 16,
+   "top": 22,
+   "right": 16,
+   "bottom": 21
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "slider_track_9slice": {
+  "category": "Forms",
+  "size_1x": [
+   240,
+   12
+  ],
+  "margins_1x": {
+   "left": 6,
+   "top": 6,
+   "right": 6,
+   "bottom": 5
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "slider_fill_yellow_9slice": {
+  "category": "Forms",
+  "size_1x": [
+   120,
+   12
+  ],
+  "margins_1x": {
+   "left": 6,
+   "top": 6,
+   "right": 6,
+   "bottom": 5
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "slider_fill_mint_9slice": {
+  "category": "Forms",
+  "size_1x": [
+   120,
+   12
+  ],
+  "margins_1x": {
+   "left": 6,
+   "top": 6,
+   "right": 6,
+   "bottom": 5
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "slider_fill_lavender_9slice": {
+  "category": "Forms",
+  "size_1x": [
+   120,
+   12
+  ],
+  "margins_1x": {
+   "left": 6,
+   "top": 6,
+   "right": 6,
+   "bottom": 5
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "slider_fill_coral_9slice": {
+  "category": "Forms",
+  "size_1x": [
+   120,
+   12
+  ],
+  "margins_1x": {
+   "left": 6,
+   "top": 6,
+   "right": 6,
+   "bottom": 5
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "slider_fill_peach_9slice": {
+  "category": "Forms",
+  "size_1x": [
+   120,
+   12
+  ],
+  "margins_1x": {
+   "left": 6,
+   "top": 6,
+   "right": 6,
+   "bottom": 5
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "slider_fill_blue_9slice": {
+  "category": "Forms",
+  "size_1x": [
+   120,
+   12
+  ],
+  "margins_1x": {
+   "left": 6,
+   "top": 6,
+   "right": 6,
+   "bottom": 5
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "volume_control_bg_9slice": {
+  "category": "Forms",
+  "size_1x": [
+   320,
+   56
+  ],
+  "margins_1x": {
+   "left": 60,
+   "top": 28,
+   "right": 28,
+   "bottom": 27
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "scrollbar_track_v_9slice": {
+  "category": "Forms",
+  "size_1x": [
+   14,
+   200
+  ],
+  "margins_1x": {
+   "left": 7,
+   "top": 7,
+   "right": 7,
+   "bottom": 7
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "scrollbar_thumb_v_default_9slice": {
+  "category": "Forms",
+  "size_1x": [
+   14,
+   64
+  ],
+  "margins_1x": {
+   "left": 7,
+   "top": 7,
+   "right": 7,
+   "bottom": 7
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "scrollbar_thumb_v_hover_9slice": {
+  "category": "Forms",
+  "size_1x": [
+   14,
+   64
+  ],
+  "margins_1x": {
+   "left": 7,
+   "top": 7,
+   "right": 7,
+   "bottom": 7
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "scrollbar_thumb_v_pressed_9slice": {
+  "category": "Forms",
+  "size_1x": [
+   14,
+   64
+  ],
+  "margins_1x": {
+   "left": 7,
+   "top": 7,
+   "right": 7,
+   "bottom": 7
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "scrollbar_track_h_9slice": {
+  "category": "Forms",
+  "size_1x": [
+   200,
+   14
+  ],
+  "margins_1x": {
+   "left": 7,
+   "top": 7,
+   "right": 7,
+   "bottom": 7
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "scrollbar_thumb_h_default_9slice": {
+  "category": "Forms",
+  "size_1x": [
+   64,
+   14
+  ],
+  "margins_1x": {
+   "left": 7,
+   "top": 7,
+   "right": 7,
+   "bottom": 7
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "scrollbar_thumb_h_hover_9slice": {
+  "category": "Forms",
+  "size_1x": [
+   64,
+   14
+  ],
+  "margins_1x": {
+   "left": 7,
+   "top": 7,
+   "right": 7,
+   "bottom": 7
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "scrollbar_thumb_h_pressed_9slice": {
+  "category": "Forms",
+  "size_1x": [
+   64,
+   14
+  ],
+  "margins_1x": {
+   "left": 7,
+   "top": 7,
+   "right": 7,
+   "bottom": 7
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "slider_vertical_track_9slice": {
+  "category": "Forms",
+  "size_1x": [
+   12,
+   200
+  ],
+  "margins_1x": {
+   "left": 6,
+   "top": 6,
+   "right": 6,
+   "bottom": 6
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "slider_vertical_fill_9slice": {
+  "category": "Forms",
+  "size_1x": [
+   12,
+   100
+  ],
+  "margins_1x": {
+   "left": 6,
+   "top": 6,
+   "right": 6,
+   "bottom": 6
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "dialogue_choice_default": {
+  "category": "Forms",
+  "size_1x": [
+   368,
+   63
+  ],
+  "margins_1x": {
+   "left": 56,
+   "top": 30,
+   "right": 20,
+   "bottom": 31
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "dialogue_choice_hover": {
+  "category": "Forms",
+  "size_1x": [
+   368,
+   63
+  ],
+  "margins_1x": {
+   "left": 56,
+   "top": 30,
+   "right": 20,
+   "bottom": 31
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "dialogue_choice_selected": {
+  "category": "Forms",
+  "size_1x": [
+   368,
+   63
+  ],
+  "margins_1x": {
+   "left": 56,
+   "top": 30,
+   "right": 20,
+   "bottom": 31
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "dialogue_choice_disabled": {
+  "category": "Forms",
+  "size_1x": [
+   368,
+   63
+  ],
+  "margins_1x": {
+   "left": 56,
+   "top": 30,
+   "right": 20,
+   "bottom": 31
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "keybind_default": {
+  "category": "Forms",
+  "size_1x": [
+   56,
+   59
+  ],
+  "margins_1x": {
+   "left": 14,
+   "top": 24,
+   "right": 14,
+   "bottom": 27
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "keybind_hover": {
+  "category": "Forms",
+  "size_1x": [
+   56,
+   59
+  ],
+  "margins_1x": {
+   "left": 14,
+   "top": 24,
+   "right": 14,
+   "bottom": 27
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "keybind_pressed": {
+  "category": "Forms",
+  "size_1x": [
+   56,
+   59
+  ],
+  "margins_1x": {
+   "left": 14,
+   "top": 24,
+   "right": 14,
+   "bottom": 27
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "keybind_listening": {
+  "category": "Forms",
+  "size_1x": [
+   56,
+   59
+  ],
+  "margins_1x": {
+   "left": 14,
+   "top": 24,
+   "right": 14,
+   "bottom": 27
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "keybind_conflict": {
+  "category": "Forms",
+  "size_1x": [
+   56,
+   59
+  ],
+  "margins_1x": {
+   "left": 14,
+   "top": 24,
+   "right": 14,
+   "bottom": 27
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "keybind_wide_default": {
+  "category": "Forms",
+  "size_1x": [
+   136,
+   59
+  ],
+  "margins_1x": {
+   "left": 14,
+   "top": 24,
+   "right": 14,
+   "bottom": 27
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "keybind_wide_listening": {
+  "category": "Forms",
+  "size_1x": [
+   136,
+   59
+  ],
+  "margins_1x": {
+   "left": 14,
+   "top": 24,
+   "right": 14,
+   "bottom": 27
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "navbar_bottom_9slice": {
+  "category": "Navigation",
+  "size_1x": [
+   368,
+   76
+  ],
+  "margins_1x": {
+   "left": 30,
+   "top": 38,
+   "right": 30,
+   "bottom": 37
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "badge_count_9slice": {
+  "category": "Navigation",
+  "size_1x": [
+   36,
+   22
+  ],
+  "margins_1x": {
+   "left": 11,
+   "top": 11,
+   "right": 11,
+   "bottom": 10
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "navbar_top_9slice": {
+  "category": "Navigation",
+  "size_1x": [
+   640,
+   68
+  ],
+  "margins_1x": {
+   "left": 28,
+   "top": 30,
+   "right": 28,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "dock_floating_9slice": {
+  "category": "Navigation",
+  "size_1x": [
+   432,
+   88
+  ],
+  "margins_1x": {
+   "left": 42,
+   "top": 44,
+   "right": 42,
+   "bottom": 43
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "sidebar_9slice": {
+  "category": "Navigation",
+  "size_1x": [
+   248,
+   420
+  ],
+  "margins_1x": {
+   "left": 28,
+   "top": 28,
+   "right": 28,
+   "bottom": 28
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "sidebar_item_hover": {
+  "category": "Navigation",
+  "size_1x": [
+   216,
+   48
+  ],
+  "margins_1x": {
+   "left": 20,
+   "top": 24,
+   "right": 16,
+   "bottom": 23
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "sidebar_item_active": {
+  "category": "Navigation",
+  "size_1x": [
+   216,
+   48
+  ],
+  "margins_1x": {
+   "left": 20,
+   "top": 24,
+   "right": 16,
+   "bottom": 23
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "category_vertical_default": {
+  "category": "Navigation",
+  "size_1x": [
+   224,
+   56
+  ],
+  "margins_1x": {
+   "left": 52,
+   "top": 28,
+   "right": 32,
+   "bottom": 27
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "category_vertical_hover": {
+  "category": "Navigation",
+  "size_1x": [
+   224,
+   56
+  ],
+  "margins_1x": {
+   "left": 52,
+   "top": 28,
+   "right": 32,
+   "bottom": 27
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "category_vertical_selected": {
+  "category": "Navigation",
+  "size_1x": [
+   224,
+   56
+  ],
+  "margins_1x": {
+   "left": 52,
+   "top": 28,
+   "right": 32,
+   "bottom": 27
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "tabbar_track_9slice": {
+  "category": "Navigation",
+  "size_1x": [
+   372,
+   56
+  ],
+  "margins_1x": {
+   "left": 28,
+   "top": 28,
+   "right": 28,
+   "bottom": 27
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "tab_pill_active": {
+  "category": "Navigation",
+  "size_1x": [
+   116,
+   47
+  ],
+  "margins_1x": {
+   "left": 22,
+   "top": 22,
+   "right": 22,
+   "bottom": 24
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "tab_pill_hover": {
+  "category": "Navigation",
+  "size_1x": [
+   116,
+   47
+  ],
+  "margins_1x": {
+   "left": 22,
+   "top": 22,
+   "right": 22,
+   "bottom": 24
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "tab_underline_9slice": {
+  "category": "Navigation",
+  "size_1x": [
+   56,
+   8
+  ],
+  "margins_1x": {
+   "left": 4,
+   "top": 4,
+   "right": 4,
+   "bottom": 3
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "category_chip_default": {
+  "category": "Navigation",
+  "size_1x": [
+   112,
+   40
+  ],
+  "margins_1x": {
+   "left": 20,
+   "top": 20,
+   "right": 20,
+   "bottom": 19
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "category_chip_hover": {
+  "category": "Navigation",
+  "size_1x": [
+   112,
+   40
+  ],
+  "margins_1x": {
+   "left": 20,
+   "top": 20,
+   "right": 20,
+   "bottom": 19
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "category_chip_selected": {
+  "category": "Navigation",
+  "size_1x": [
+   112,
+   40
+  ],
+  "margins_1x": {
+   "left": 20,
+   "top": 20,
+   "right": 20,
+   "bottom": 19
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "category_chip_disabled": {
+  "category": "Navigation",
+  "size_1x": [
+   112,
+   40
+  ],
+  "margins_1x": {
+   "left": 20,
+   "top": 20,
+   "right": 20,
+   "bottom": 19
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "breadcrumb_default": {
+  "category": "Navigation",
+  "size_1x": [
+   104,
+   30
+  ],
+  "margins_1x": {
+   "left": 15,
+   "top": 15,
+   "right": 15,
+   "bottom": 14
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "breadcrumb_hover": {
+  "category": "Navigation",
+  "size_1x": [
+   104,
+   30
+  ],
+  "margins_1x": {
+   "left": 15,
+   "top": 15,
+   "right": 15,
+   "bottom": 14
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "breadcrumb_current": {
+  "category": "Navigation",
+  "size_1x": [
+   104,
+   30
+  ],
+  "margins_1x": {
+   "left": 15,
+   "top": 15,
+   "right": 15,
+   "bottom": 14
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "accordion_header_closed": {
+  "category": "Navigation",
+  "size_1x": [
+   320,
+   52
+  ],
+  "margins_1x": {
+   "left": 18,
+   "top": 26,
+   "right": 48,
+   "bottom": 25
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "accordion_header_open": {
+  "category": "Navigation",
+  "size_1x": [
+   320,
+   52
+  ],
+  "margins_1x": {
+   "left": 18,
+   "top": 26,
+   "right": 48,
+   "bottom": 25
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "menu_nested_9slice": {
+  "category": "Navigation",
+  "size_1x": [
+   212,
+   180
+  ],
+  "margins_1x": {
+   "left": 48,
+   "top": 28,
+   "right": 18,
+   "bottom": 18
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "menu_item_submenu_hover": {
+  "category": "Navigation",
+  "size_1x": [
+   196,
+   40
+  ],
+  "margins_1x": {
+   "left": 12,
+   "top": 20,
+   "right": 32,
+   "bottom": 19
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "menu_divider": {
+  "category": "Navigation",
+  "size_1x": [
+   180,
+   4
+  ],
+  "margins_1x": {
+   "left": 2,
+   "top": 2,
+   "right": 2,
+   "bottom": 1
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "panel_standard_9slice": {
+  "category": "Panels",
+  "size_1x": [
+   320,
+   220
+  ],
+  "margins_1x": {
+   "left": 26,
+   "top": 26,
+   "right": 26,
+   "bottom": 26
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "panel_standard_fill_9slice": {
+  "category": "Panels",
+  "size_1x": [
+   320,
+   220
+  ],
+  "margins_1x": {
+   "left": 26,
+   "top": 26,
+   "right": 26,
+   "bottom": 26
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "panel_standard_border_9slice": {
+  "category": "Panels",
+  "size_1x": [
+   320,
+   220
+  ],
+  "margins_1x": {
+   "left": 26,
+   "top": 26,
+   "right": 26,
+   "bottom": 26
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "panel_floating_9slice": {
+  "category": "Panels",
+  "size_1x": [
+   244,
+   164
+  ],
+  "margins_1x": {
+   "left": 22,
+   "top": 22,
+   "right": 26,
+   "bottom": 26
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "overlay_dim_9slice": {
+  "category": "Panels",
+  "size_1x": [
+   64,
+   64
+  ],
+  "margins_1x": {
+   "left": 8,
+   "top": 8,
+   "right": 8,
+   "bottom": 8
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "panel_modal_yellow_9slice": {
+  "category": "Panels",
+  "size_1x": [
+   300,
+   220
+  ],
+  "margins_1x": {
+   "left": 26,
+   "top": 60,
+   "right": 26,
+   "bottom": 26
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "panel_modal_mint_9slice": {
+  "category": "Panels",
+  "size_1x": [
+   300,
+   220
+  ],
+  "margins_1x": {
+   "left": 26,
+   "top": 60,
+   "right": 26,
+   "bottom": 26
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "panel_modal_lavender_9slice": {
+  "category": "Panels",
+  "size_1x": [
+   300,
+   220
+  ],
+  "margins_1x": {
+   "left": 26,
+   "top": 60,
+   "right": 26,
+   "bottom": 26
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "panel_modal_coral_9slice": {
+  "category": "Panels",
+  "size_1x": [
+   300,
+   220
+  ],
+  "margins_1x": {
+   "left": 26,
+   "top": 60,
+   "right": 26,
+   "bottom": 26
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "panel_modal_peach_9slice": {
+  "category": "Panels",
+  "size_1x": [
+   300,
+   220
+  ],
+  "margins_1x": {
+   "left": 26,
+   "top": 60,
+   "right": 26,
+   "bottom": 26
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "panel_modal_blue_9slice": {
+  "category": "Panels",
+  "size_1x": [
+   300,
+   220
+  ],
+  "margins_1x": {
+   "left": 26,
+   "top": 60,
+   "right": 26,
+   "bottom": 26
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "panel_settings_9slice": {
+  "category": "Panels",
+  "size_1x": [
+   360,
+   300
+  ],
+  "margins_1x": {
+   "left": 40,
+   "top": 90,
+   "right": 40,
+   "bottom": 40
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "panel_inventory_9slice": {
+  "category": "Panels",
+  "size_1x": [
+   400,
+   340
+  ],
+  "margins_1x": {
+   "left": 40,
+   "top": 90,
+   "right": 40,
+   "bottom": 40
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "panel_shop_9slice": {
+  "category": "Panels",
+  "size_1x": [
+   400,
+   340
+  ],
+  "margins_1x": {
+   "left": 40,
+   "top": 64,
+   "right": 150,
+   "bottom": 40
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "panel_character_9slice": {
+  "category": "Panels",
+  "size_1x": [
+   420,
+   300
+  ],
+  "margins_1x": {
+   "left": 172,
+   "top": 90,
+   "right": 40,
+   "bottom": 40
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "panel_quest_paper": {
+  "category": "Panels",
+  "size_1x": [
+   300,
+   300
+  ],
+  "margins_1x": {
+   "left": 24,
+   "top": 60,
+   "right": 60,
+   "bottom": 26
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "panel_pause_menu": {
+  "category": "Panels",
+  "size_1x": [
+   300,
+   380
+  ],
+  "margins_1x": {
+   "left": 26,
+   "top": 110,
+   "right": 26,
+   "bottom": 26
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "panel_game_over": {
+  "category": "Panels",
+  "size_1x": [
+   320,
+   340
+  ],
+  "margins_1x": {
+   "left": 26,
+   "top": 110,
+   "right": 26,
+   "bottom": 26
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "panel_confirmation": {
+  "category": "Panels",
+  "size_1x": [
+   320,
+   230
+  ],
+  "margins_1x": {
+   "left": 26,
+   "top": 76,
+   "right": 26,
+   "bottom": 26
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "panel_tutorial": {
+  "category": "Panels",
+  "size_1x": [
+   320,
+   220
+  ],
+  "margins_1x": {
+   "left": 30,
+   "top": 30,
+   "right": 30,
+   "bottom": 30
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "panel_dialog": {
+  "category": "Panels",
+  "size_1x": [
+   600,
+   168
+  ],
+  "margins_1x": {
+   "left": 200,
+   "top": 60,
+   "right": 50,
+   "bottom": 40
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "section_header_yellow": {
+  "category": "Panels",
+  "size_1x": [
+   260,
+   52
+  ],
+  "margins_1x": {
+   "left": 44,
+   "top": 26,
+   "right": 44,
+   "bottom": 25
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "section_header_mint": {
+  "category": "Panels",
+  "size_1x": [
+   260,
+   52
+  ],
+  "margins_1x": {
+   "left": 44,
+   "top": 26,
+   "right": 44,
+   "bottom": 25
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "section_header_lavender": {
+  "category": "Panels",
+  "size_1x": [
+   260,
+   52
+  ],
+  "margins_1x": {
+   "left": 44,
+   "top": 26,
+   "right": 44,
+   "bottom": 25
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "section_header_coral": {
+  "category": "Panels",
+  "size_1x": [
+   260,
+   52
+  ],
+  "margins_1x": {
+   "left": 44,
+   "top": 26,
+   "right": 44,
+   "bottom": 25
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "notification_container_yellow_9slice": {
+  "category": "Panels",
+  "size_1x": [
+   300,
+   72
+  ],
+  "margins_1x": {
+   "left": 30,
+   "top": 36,
+   "right": 20,
+   "bottom": 35
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "notification_container_mint_9slice": {
+  "category": "Panels",
+  "size_1x": [
+   300,
+   72
+  ],
+  "margins_1x": {
+   "left": 30,
+   "top": 36,
+   "right": 20,
+   "bottom": 35
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "notification_container_lavender_9slice": {
+  "category": "Panels",
+  "size_1x": [
+   300,
+   72
+  ],
+  "margins_1x": {
+   "left": 30,
+   "top": 36,
+   "right": 20,
+   "bottom": 35
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "notification_container_coral_9slice": {
+  "category": "Panels",
+  "size_1x": [
+   300,
+   72
+  ],
+  "margins_1x": {
+   "left": 30,
+   "top": 36,
+   "right": 20,
+   "bottom": 35
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "notification_container_peach_9slice": {
+  "category": "Panels",
+  "size_1x": [
+   300,
+   72
+  ],
+  "margins_1x": {
+   "left": 30,
+   "top": 36,
+   "right": 20,
+   "bottom": 35
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "notification_container_blue_9slice": {
+  "category": "Panels",
+  "size_1x": [
+   300,
+   72
+  ],
+  "margins_1x": {
+   "left": 30,
+   "top": 36,
+   "right": 20,
+   "bottom": 35
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "panel_expandable_open_9slice": {
+  "category": "Panels",
+  "size_1x": [
+   320,
+   220
+  ],
+  "margins_1x": {
+   "left": 20,
+   "top": 60,
+   "right": 50,
+   "bottom": 20
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "panel_expandable_collapsed_9slice": {
+  "category": "Panels",
+  "size_1x": [
+   320,
+   52
+  ],
+  "margins_1x": {
+   "left": 20,
+   "top": 26,
+   "right": 50,
+   "bottom": 25
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "panel_tabbed": {
+  "category": "Panels",
+  "size_1x": [
+   360,
+   260
+  ],
+  "margins_1x": {
+   "left": 160,
+   "top": 70,
+   "right": 26,
+   "bottom": 26
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "chat_message_left_9slice": {
+  "category": "Panels",
+  "size_1x": [
+   260,
+   64
+  ],
+  "margins_1x": {
+   "left": 22,
+   "top": 22,
+   "right": 22,
+   "bottom": 21
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "chat_message_right_9slice": {
+  "category": "Panels",
+  "size_1x": [
+   260,
+   64
+  ],
+  "margins_1x": {
+   "left": 22,
+   "top": 22,
+   "right": 22,
+   "bottom": 21
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "card_info": {
+  "category": "Cards",
+  "size_1x": [
+   200,
+   260
+  ],
+  "margins_1x": {
+   "left": 24,
+   "top": 70,
+   "right": 24,
+   "bottom": 24
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "price_label_coin": {
+  "category": "Cards",
+  "size_1x": [
+   112,
+   36
+  ],
+  "margins_1x": {
+   "left": 40,
+   "top": 18,
+   "right": 18,
+   "bottom": 17
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "price_label_gem": {
+  "category": "Cards",
+  "size_1x": [
+   112,
+   36
+  ],
+  "margins_1x": {
+   "left": 40,
+   "top": 18,
+   "right": 18,
+   "bottom": 17
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "price_label_cash": {
+  "category": "Cards",
+  "size_1x": [
+   112,
+   36
+  ],
+  "margins_1x": {
+   "left": 18,
+   "top": 18,
+   "right": 18,
+   "bottom": 17
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "card_leaderboard_first": {
+  "category": "Cards",
+  "size_1x": [
+   420,
+   64
+  ],
+  "margins_1x": {
+   "left": 110,
+   "top": 32,
+   "right": 40,
+   "bottom": 31
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "card_leaderboard_second": {
+  "category": "Cards",
+  "size_1x": [
+   420,
+   64
+  ],
+  "margins_1x": {
+   "left": 110,
+   "top": 32,
+   "right": 40,
+   "bottom": 31
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "card_leaderboard_third": {
+  "category": "Cards",
+  "size_1x": [
+   420,
+   64
+  ],
+  "margins_1x": {
+   "left": 110,
+   "top": 32,
+   "right": 40,
+   "bottom": 31
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "card_leaderboard_default": {
+  "category": "Cards",
+  "size_1x": [
+   420,
+   64
+  ],
+  "margins_1x": {
+   "left": 110,
+   "top": 32,
+   "right": 40,
+   "bottom": 31
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "card_leaderboard_self": {
+  "category": "Cards",
+  "size_1x": [
+   420,
+   64
+  ],
+  "margins_1x": {
+   "left": 110,
+   "top": 32,
+   "right": 40,
+   "bottom": 31
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "popup_achievement_unlocked": {
+  "category": "Popups",
+  "size_1x": [
+   320,
+   274
+  ],
+  "margins_1x": {
+   "left": 30,
+   "top": 110,
+   "right": 30,
+   "bottom": 30
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "popup_level_up": {
+  "category": "Popups",
+  "size_1x": [
+   320,
+   274
+  ],
+  "margins_1x": {
+   "left": 30,
+   "top": 110,
+   "right": 30,
+   "bottom": 30
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "popup_reward_collected": {
+  "category": "Popups",
+  "size_1x": [
+   320,
+   274
+  ],
+  "margins_1x": {
+   "left": 30,
+   "top": 110,
+   "right": 30,
+   "bottom": 30
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "popup_purchase_confirm": {
+  "category": "Popups",
+  "size_1x": [
+   320,
+   274
+  ],
+  "margins_1x": {
+   "left": 30,
+   "top": 110,
+   "right": 30,
+   "bottom": 30
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "popup_item_unlocked": {
+  "category": "Popups",
+  "size_1x": [
+   320,
+   274
+  ],
+  "margins_1x": {
+   "left": 30,
+   "top": 110,
+   "right": 30,
+   "bottom": 30
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "popup_insufficient_currency": {
+  "category": "Popups",
+  "size_1x": [
+   320,
+   274
+  ],
+  "margins_1x": {
+   "left": 30,
+   "top": 110,
+   "right": 30,
+   "bottom": 30
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "popup_connection_error": {
+  "category": "Popups",
+  "size_1x": [
+   320,
+   274
+  ],
+  "margins_1x": {
+   "left": 30,
+   "top": 110,
+   "right": 30,
+   "bottom": 30
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "popup_info": {
+  "category": "Popups",
+  "size_1x": [
+   320,
+   274
+  ],
+  "margins_1x": {
+   "left": 30,
+   "top": 110,
+   "right": 30,
+   "bottom": 30
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "popup_warning": {
+  "category": "Popups",
+  "size_1x": [
+   320,
+   274
+  ],
+  "margins_1x": {
+   "left": 30,
+   "top": 110,
+   "right": 30,
+   "bottom": 30
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "popup_daily_reward": {
+  "category": "Popups",
+  "size_1x": [
+   320,
+   274
+  ],
+  "margins_1x": {
+   "left": 30,
+   "top": 110,
+   "right": 30,
+   "bottom": 30
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "toast_default": {
+  "category": "Popups",
+  "size_1x": [
+   332,
+   76
+  ],
+  "margins_1x": {
+   "left": 36,
+   "top": 36,
+   "right": 36,
+   "bottom": 39
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "toast_success": {
+  "category": "Popups",
+  "size_1x": [
+   332,
+   76
+  ],
+  "margins_1x": {
+   "left": 72,
+   "top": 36,
+   "right": 36,
+   "bottom": 39
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "toast_error": {
+  "category": "Popups",
+  "size_1x": [
+   332,
+   76
+  ],
+  "margins_1x": {
+   "left": 72,
+   "top": 36,
+   "right": 36,
+   "bottom": 39
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "toast_warning": {
+  "category": "Popups",
+  "size_1x": [
+   332,
+   76
+  ],
+  "margins_1x": {
+   "left": 72,
+   "top": 36,
+   "right": 36,
+   "bottom": 39
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "toast_info": {
+  "category": "Popups",
+  "size_1x": [
+   332,
+   76
+  ],
+  "margins_1x": {
+   "left": 72,
+   "top": 36,
+   "right": 36,
+   "bottom": 39
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "toast_achievement": {
+  "category": "Popups",
+  "size_1x": [
+   332,
+   76
+  ],
+  "margins_1x": {
+   "left": 72,
+   "top": 36,
+   "right": 36,
+   "bottom": 39
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "toast_new_item": {
+  "category": "Popups",
+  "size_1x": [
+   332,
+   76
+  ],
+  "margins_1x": {
+   "left": 72,
+   "top": 36,
+   "right": 36,
+   "bottom": 39
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "hud_bar_health_frame": {
+  "category": "HUD",
+  "size_1x": [
+   240,
+   44
+  ],
+  "margins_1x": {
+   "left": 46,
+   "top": 22,
+   "right": 16,
+   "bottom": 21
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "hud_bar_health_fill": {
+  "category": "HUD",
+  "size_1x": [
+   210,
+   24
+  ],
+  "margins_1x": {
+   "left": 28,
+   "top": 12,
+   "right": 12,
+   "bottom": 11
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "hud_bar_shield_frame": {
+  "category": "HUD",
+  "size_1x": [
+   240,
+   44
+  ],
+  "margins_1x": {
+   "left": 46,
+   "top": 22,
+   "right": 16,
+   "bottom": 21
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "hud_bar_shield_fill": {
+  "category": "HUD",
+  "size_1x": [
+   210,
+   24
+  ],
+  "margins_1x": {
+   "left": 28,
+   "top": 12,
+   "right": 12,
+   "bottom": 11
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "hud_bar_mana_frame": {
+  "category": "HUD",
+  "size_1x": [
+   240,
+   44
+  ],
+  "margins_1x": {
+   "left": 46,
+   "top": 22,
+   "right": 16,
+   "bottom": 21
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "hud_bar_mana_fill": {
+  "category": "HUD",
+  "size_1x": [
+   210,
+   24
+  ],
+  "margins_1x": {
+   "left": 28,
+   "top": 12,
+   "right": 12,
+   "bottom": 11
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "hud_bar_stamina_frame": {
+  "category": "HUD",
+  "size_1x": [
+   240,
+   44
+  ],
+  "margins_1x": {
+   "left": 46,
+   "top": 22,
+   "right": 16,
+   "bottom": 21
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "hud_bar_stamina_fill": {
+  "category": "HUD",
+  "size_1x": [
+   210,
+   24
+  ],
+  "margins_1x": {
+   "left": 28,
+   "top": 12,
+   "right": 12,
+   "bottom": 11
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "hud_bar_energy_frame": {
+  "category": "HUD",
+  "size_1x": [
+   240,
+   44
+  ],
+  "margins_1x": {
+   "left": 46,
+   "top": 22,
+   "right": 16,
+   "bottom": 21
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "hud_bar_energy_fill": {
+  "category": "HUD",
+  "size_1x": [
+   210,
+   24
+  ],
+  "margins_1x": {
+   "left": 28,
+   "top": 12,
+   "right": 12,
+   "bottom": 11
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "hud_bar_experience_frame": {
+  "category": "HUD",
+  "size_1x": [
+   240,
+   44
+  ],
+  "margins_1x": {
+   "left": 46,
+   "top": 22,
+   "right": 16,
+   "bottom": 21
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "hud_bar_experience_fill": {
+  "category": "HUD",
+  "size_1x": [
+   210,
+   24
+  ],
+  "margins_1x": {
+   "left": 28,
+   "top": 12,
+   "right": 12,
+   "bottom": 11
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "hud_boss_bar_frame": {
+  "category": "HUD",
+  "size_1x": [
+   520,
+   64
+  ],
+  "margins_1x": {
+   "left": 80,
+   "top": 32,
+   "right": 24,
+   "bottom": 31
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "hud_boss_bar_fill": {
+  "category": "HUD",
+  "size_1x": [
+   460,
+   30
+  ],
+  "margins_1x": {
+   "left": 36,
+   "top": 15,
+   "right": 15,
+   "bottom": 14
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "hud_enemy_bar_track": {
+  "category": "HUD",
+  "size_1x": [
+   64,
+   12
+  ],
+  "margins_1x": {
+   "left": 6,
+   "top": 6,
+   "right": 6,
+   "bottom": 5
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "hud_enemy_bar_fill": {
+  "category": "HUD",
+  "size_1x": [
+   64,
+   12
+  ],
+  "margins_1x": {
+   "left": 6,
+   "top": 6,
+   "right": 6,
+   "bottom": 5
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "hud_counter_coin": {
+  "category": "HUD",
+  "size_1x": [
+   176,
+   48
+  ],
+  "margins_1x": {
+   "left": 48,
+   "top": 24,
+   "right": 40,
+   "bottom": 23
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "hud_counter_gem": {
+  "category": "HUD",
+  "size_1x": [
+   176,
+   48
+  ],
+  "margins_1x": {
+   "left": 48,
+   "top": 24,
+   "right": 40,
+   "bottom": 23
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "hud_counter_energy": {
+  "category": "HUD",
+  "size_1x": [
+   176,
+   48
+  ],
+  "margins_1x": {
+   "left": 48,
+   "top": 24,
+   "right": 40,
+   "bottom": 23
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "hud_counter_lives": {
+  "category": "HUD",
+  "size_1x": [
+   176,
+   48
+  ],
+  "margins_1x": {
+   "left": 48,
+   "top": 24,
+   "right": 40,
+   "bottom": 23
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "hud_counter_blank": {
+  "category": "HUD",
+  "size_1x": [
+   140,
+   48
+  ],
+  "margins_1x": {
+   "left": 48,
+   "top": 24,
+   "right": 24,
+   "bottom": 23
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "hud_score": {
+  "category": "HUD",
+  "size_1x": [
+   232,
+   56
+  ],
+  "margins_1x": {
+   "left": 56,
+   "top": 28,
+   "right": 26,
+   "bottom": 27
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "hud_highscore": {
+  "category": "HUD",
+  "size_1x": [
+   232,
+   56
+  ],
+  "margins_1x": {
+   "left": 56,
+   "top": 28,
+   "right": 26,
+   "bottom": 27
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "hud_timer": {
+  "category": "HUD",
+  "size_1x": [
+   136,
+   44
+  ],
+  "margins_1x": {
+   "left": 44,
+   "top": 22,
+   "right": 22,
+   "bottom": 21
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "hud_timer_urgent": {
+  "category": "HUD",
+  "size_1x": [
+   136,
+   44
+  ],
+  "margins_1x": {
+   "left": 44,
+   "top": 22,
+   "right": 22,
+   "bottom": 21
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "hud_quantity_badge_9slice": {
+  "category": "HUD",
+  "size_1x": [
+   32,
+   22
+  ],
+  "margins_1x": {
+   "left": 11,
+   "top": 11,
+   "right": 11,
+   "bottom": 10
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "hud_inventory_slot_empty": {
+  "category": "HUD",
+  "size_1x": [
+   64,
+   64
+  ],
+  "margins_1x": {
+   "left": 16,
+   "top": 16,
+   "right": 16,
+   "bottom": 16
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "hud_inventory_slot_hover": {
+  "category": "HUD",
+  "size_1x": [
+   64,
+   64
+  ],
+  "margins_1x": {
+   "left": 16,
+   "top": 16,
+   "right": 16,
+   "bottom": 16
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "hud_inventory_slot_selected": {
+  "category": "HUD",
+  "size_1x": [
+   64,
+   64
+  ],
+  "margins_1x": {
+   "left": 16,
+   "top": 16,
+   "right": 16,
+   "bottom": 16
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "hud_inventory_slot_locked": {
+  "category": "HUD",
+  "size_1x": [
+   64,
+   64
+  ],
+  "margins_1x": {
+   "left": 16,
+   "top": 16,
+   "right": 16,
+   "bottom": 16
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "hud_inventory_slot_common": {
+  "category": "HUD",
+  "size_1x": [
+   64,
+   64
+  ],
+  "margins_1x": {
+   "left": 16,
+   "top": 16,
+   "right": 16,
+   "bottom": 16
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "hud_inventory_slot_uncommon": {
+  "category": "HUD",
+  "size_1x": [
+   64,
+   64
+  ],
+  "margins_1x": {
+   "left": 16,
+   "top": 16,
+   "right": 16,
+   "bottom": 16
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "hud_inventory_slot_rare": {
+  "category": "HUD",
+  "size_1x": [
+   64,
+   64
+  ],
+  "margins_1x": {
+   "left": 16,
+   "top": 16,
+   "right": 16,
+   "bottom": 16
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "hud_inventory_slot_epic": {
+  "category": "HUD",
+  "size_1x": [
+   64,
+   64
+  ],
+  "margins_1x": {
+   "left": 16,
+   "top": 16,
+   "right": 16,
+   "bottom": 16
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "hud_inventory_slot_legendary": {
+  "category": "HUD",
+  "size_1x": [
+   64,
+   64
+  ],
+  "margins_1x": {
+   "left": 16,
+   "top": 16,
+   "right": 16,
+   "bottom": 16
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "hud_quick_toolbar_9slice": {
+  "category": "HUD",
+  "size_1x": [
+   392,
+   92
+  ],
+  "margins_1x": {
+   "left": 30,
+   "top": 30,
+   "right": 30,
+   "bottom": 34
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "hud_quest_tracker_9slice": {
+  "category": "HUD",
+  "size_1x": [
+   272,
+   168
+  ],
+  "margins_1x": {
+   "left": 24,
+   "top": 52,
+   "right": 24,
+   "bottom": 24
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "hud_objective_tracker_9slice": {
+  "category": "HUD",
+  "size_1x": [
+   276,
+   60
+  ],
+  "margins_1x": {
+   "left": 60,
+   "top": 30,
+   "right": 30,
+   "bottom": 29
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "hud_minimap_frame_square": {
+  "category": "HUD",
+  "size_1x": [
+   176,
+   176
+  ],
+  "margins_1x": {
+   "left": 36,
+   "top": 36,
+   "right": 36,
+   "bottom": 36
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "input_prompt_key": {
+  "category": "HUD",
+  "size_1x": [
+   52,
+   55
+  ],
+  "margins_1x": {
+   "left": 14,
+   "top": 27,
+   "right": 14,
+   "bottom": 26
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "hud_notification_achievement": {
+  "category": "HUD",
+  "size_1x": [
+   340,
+   84
+  ],
+  "margins_1x": {
+   "left": 92,
+   "top": 40,
+   "right": 30,
+   "bottom": 43
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "hud_notification_new_item": {
+  "category": "HUD",
+  "size_1x": [
+   340,
+   84
+  ],
+  "margins_1x": {
+   "left": 92,
+   "top": 40,
+   "right": 30,
+   "bottom": 43
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "hud_notification_level_up": {
+  "category": "HUD",
+  "size_1x": [
+   340,
+   84
+  ],
+  "margins_1x": {
+   "left": 92,
+   "top": 40,
+   "right": 30,
+   "bottom": 43
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "progress_track_20_9slice": {
+  "category": "Progress",
+  "size_1x": [
+   240,
+   20
+  ],
+  "margins_1x": {
+   "left": 10,
+   "top": 10,
+   "right": 10,
+   "bottom": 9
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "progress_fill_yellow_20_9slice": {
+  "category": "Progress",
+  "size_1x": [
+   120,
+   20
+  ],
+  "margins_1x": {
+   "left": 10,
+   "top": 10,
+   "right": 10,
+   "bottom": 9
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "progress_fill_mint_20_9slice": {
+  "category": "Progress",
+  "size_1x": [
+   120,
+   20
+  ],
+  "margins_1x": {
+   "left": 10,
+   "top": 10,
+   "right": 10,
+   "bottom": 9
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "progress_fill_lavender_20_9slice": {
+  "category": "Progress",
+  "size_1x": [
+   120,
+   20
+  ],
+  "margins_1x": {
+   "left": 10,
+   "top": 10,
+   "right": 10,
+   "bottom": 9
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "progress_fill_coral_20_9slice": {
+  "category": "Progress",
+  "size_1x": [
+   120,
+   20
+  ],
+  "margins_1x": {
+   "left": 10,
+   "top": 10,
+   "right": 10,
+   "bottom": 9
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "progress_fill_peach_20_9slice": {
+  "category": "Progress",
+  "size_1x": [
+   120,
+   20
+  ],
+  "margins_1x": {
+   "left": 10,
+   "top": 10,
+   "right": 10,
+   "bottom": 9
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "progress_fill_blue_20_9slice": {
+  "category": "Progress",
+  "size_1x": [
+   120,
+   20
+  ],
+  "margins_1x": {
+   "left": 10,
+   "top": 10,
+   "right": 10,
+   "bottom": 9
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "progress_track_12_9slice": {
+  "category": "Progress",
+  "size_1x": [
+   240,
+   12
+  ],
+  "margins_1x": {
+   "left": 6,
+   "top": 6,
+   "right": 6,
+   "bottom": 5
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "progress_fill_yellow_12_9slice": {
+  "category": "Progress",
+  "size_1x": [
+   120,
+   12
+  ],
+  "margins_1x": {
+   "left": 6,
+   "top": 6,
+   "right": 6,
+   "bottom": 5
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "progress_fill_mint_12_9slice": {
+  "category": "Progress",
+  "size_1x": [
+   120,
+   12
+  ],
+  "margins_1x": {
+   "left": 6,
+   "top": 6,
+   "right": 6,
+   "bottom": 5
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "progress_fill_lavender_12_9slice": {
+  "category": "Progress",
+  "size_1x": [
+   120,
+   12
+  ],
+  "margins_1x": {
+   "left": 6,
+   "top": 6,
+   "right": 6,
+   "bottom": 5
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "progress_fill_coral_12_9slice": {
+  "category": "Progress",
+  "size_1x": [
+   120,
+   12
+  ],
+  "margins_1x": {
+   "left": 6,
+   "top": 6,
+   "right": 6,
+   "bottom": 5
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "progress_fill_peach_12_9slice": {
+  "category": "Progress",
+  "size_1x": [
+   120,
+   12
+  ],
+  "margins_1x": {
+   "left": 6,
+   "top": 6,
+   "right": 6,
+   "bottom": 5
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "progress_fill_blue_12_9slice": {
+  "category": "Progress",
+  "size_1x": [
+   120,
+   12
+  ],
+  "margins_1x": {
+   "left": 6,
+   "top": 6,
+   "right": 6,
+   "bottom": 5
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "progress_fill_striped_9slice": {
+  "category": "Progress",
+  "size_1x": [
+   128,
+   20
+  ],
+  "margins_1x": {
+   "left": 10,
+   "top": 10,
+   "right": 10,
+   "bottom": 9
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "progress_segment_filled": {
+  "category": "Progress",
+  "size_1x": [
+   48,
+   24
+  ],
+  "margins_1x": {
+   "left": 8,
+   "top": 12,
+   "right": 8,
+   "bottom": 11
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "progress_segment_empty": {
+  "category": "Progress",
+  "size_1x": [
+   48,
+   24
+  ],
+  "margins_1x": {
+   "left": 8,
+   "top": 12,
+   "right": 8,
+   "bottom": 11
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "progress_segment_next": {
+  "category": "Progress",
+  "size_1x": [
+   48,
+   24
+  ],
+  "margins_1x": {
+   "left": 8,
+   "top": 12,
+   "right": 8,
+   "bottom": 11
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "progress_level_frame": {
+  "category": "Progress",
+  "size_1x": [
+   320,
+   52
+  ],
+  "margins_1x": {
+   "left": 52,
+   "top": 26,
+   "right": 52,
+   "bottom": 25
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "progress_unlock_frame": {
+  "category": "Progress",
+  "size_1x": [
+   300,
+   56
+  ],
+  "margins_1x": {
+   "left": 58,
+   "top": 28,
+   "right": 14,
+   "bottom": 27
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "reward_connector_done_9slice": {
+  "category": "Progress",
+  "size_1x": [
+   72,
+   12
+  ],
+  "margins_1x": {
+   "left": 4,
+   "top": 6,
+   "right": 4,
+   "bottom": 5
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "reward_connector_todo_9slice": {
+  "category": "Progress",
+  "size_1x": [
+   72,
+   12
+  ],
+  "margins_1x": {
+   "left": 4,
+   "top": 6,
+   "right": 4,
+   "bottom": 5
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "countdown_ticket": {
+  "category": "Progress",
+  "size_1x": [
+   168,
+   52
+  ],
+  "margins_1x": {
+   "left": 52,
+   "top": 26,
+   "right": 24,
+   "bottom": 25
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "rarity_badge_common": {
+  "category": "Progress",
+  "size_1x": [
+   112,
+   30
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 15,
+   "right": 15,
+   "bottom": 14
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "rarity_badge_uncommon": {
+  "category": "Progress",
+  "size_1x": [
+   112,
+   30
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 15,
+   "right": 15,
+   "bottom": 14
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "rarity_badge_rare": {
+  "category": "Progress",
+  "size_1x": [
+   112,
+   30
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 15,
+   "right": 15,
+   "bottom": 14
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "rarity_badge_epic": {
+  "category": "Progress",
+  "size_1x": [
+   112,
+   30
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 15,
+   "right": 15,
+   "bottom": 14
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "rarity_badge_legendary": {
+  "category": "Progress",
+  "size_1x": [
+   112,
+   30
+  ],
+  "margins_1x": {
+   "left": 32,
+   "top": 15,
+   "right": 15,
+   "bottom": 14
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "deco_divider_dotted": {
+  "category": "Decorations",
+  "size_1x": [
+   260,
+   20
+  ],
+  "margins_1x": {
+   "left": 20,
+   "top": 10,
+   "right": 20,
+   "bottom": 9
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ },
+ "deco_divider_squiggle": {
+  "category": "Decorations",
+  "size_1x": [
+   260,
+   20
+  ],
+  "margins_1x": {
+   "left": 20,
+   "top": 10,
+   "right": 20,
+   "bottom": 9
+  },
+  "note": "multiply by 2 or 3 for the 2x / 3x files"
+ }
+}

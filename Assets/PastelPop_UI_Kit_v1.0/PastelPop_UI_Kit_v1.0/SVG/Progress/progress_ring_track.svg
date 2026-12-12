@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="48 528 80 80">
+	<title>pp_progress</title>
+	<g id="g_ring_track">
+		<g id="g_ring_track_ti">
+			<path id="g_ring_track_ti.outline" d="M88,535 C106.23,535 121,549.77 121,568 C121,586.23 106.23,601 88,601 C69.77,601 55,586.23 55,568 C55,549.77 69.77,535 88,535 Z" fill="none" stroke="#191919" stroke-width="14" stroke-linejoin="round" stroke-linecap="round"/>
+		</g>
+		<g id="g_ring_track_t">
+			<path id="g_ring_track_t.outline" d="M88,535 C106.23,535 121,549.77 121,568 C121,586.23 106.23,601 88,601 C69.77,601 55,586.23 55,568 C55,549.77 69.77,535 88,535 Z" fill="none" stroke="#fff9ed" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+		</g>
+	</g>
+</svg>

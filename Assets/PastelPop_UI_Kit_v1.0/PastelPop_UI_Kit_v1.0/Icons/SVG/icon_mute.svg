@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="224 1754 32 32">
+	<title>pp_icons</title>
+	<g id="x1_mute">
+		<path id="x1_mute--icon_mute_1.fill" d="M228,1767.2 C228,1766.48 228.48,1766 229.2,1766 L232.56,1766 C232.82,1766 233.13,1765.88 233.34,1765.71 L238.02,1761.7 C239.21,1760.68 240,1761.04 240,1762.61 L240,1777.39 C240,1778.96 239.21,1779.32 238.02,1778.3 L233.34,1774.29 C233.13,1774.12 232.82,1774 232.56,1774 L229.2,1774 C228.48,1774 228,1773.52 228,1772.8 Z" fill="#ededed"/>
+		<path id="x1_mute--icon_mute_1.outline" d="M228,1767.2 C228,1766.48 228.48,1766 229.2,1766 L232.56,1766 C232.82,1766 233.13,1765.88 233.34,1765.71 L238.02,1761.7 C239.21,1760.68 240,1761.04 240,1762.61 L240,1777.39 C240,1778.96 239.21,1779.32 238.02,1778.3 L233.34,1774.29 C233.13,1774.12 232.82,1774 232.56,1774 L229.2,1774 C228.48,1774 228,1773.52 228,1772.8 Z" fill="none" stroke="#191919" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+		<path id="x1_mute--icon_mute_2.outline" d="M244.5,1766 L251.5,1774" fill="none" stroke="#191919" stroke-width="2.75" stroke-linejoin="round" stroke-linecap="round"/>
+		<path id="x1_mute--icon_mute_3.outline" d="M251.5,1766 L244.5,1774" fill="none" stroke="#191919" stroke-width="2.75" stroke-linejoin="round" stroke-linecap="round"/>
+	</g>
+</svg>

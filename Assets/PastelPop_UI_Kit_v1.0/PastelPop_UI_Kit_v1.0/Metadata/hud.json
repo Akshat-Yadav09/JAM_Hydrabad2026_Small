@@ -1,0 +1,1393 @@
+[
+ {
+  "name": "hud_bar_health_frame",
+  "category": "HUD",
+  "group": "stat_bar",
+  "size_px": [
+   240,
+   44
+  ],
+  "nine_slice_px": [
+   46,
+   22,
+   16,
+   21
+  ],
+  "fill_area_px": [
+   26,
+   10,
+   210,
+   24
+  ],
+  "cap": "hud_bar_health_cap",
+  "draw_order": "frame, fill, cap"
+ },
+ {
+  "name": "hud_bar_health_fill",
+  "category": "HUD",
+  "group": "stat_bar",
+  "size_px": [
+   210,
+   24
+  ],
+  "nine_slice_px": [
+   28,
+   12,
+   12,
+   11
+  ],
+  "note": "place at fill_area_px; minimum width 28 px stays hidden under the cap"
+ },
+ {
+  "name": "hud_bar_health_cap",
+  "category": "HUD",
+  "group": "stat_bar",
+  "size_px": [
+   44,
+   44
+  ],
+  "nine_slice_px": null,
+  "place_at_px": [
+   0,
+   0
+  ]
+ },
+ {
+  "name": "hud_bar_shield_frame",
+  "category": "HUD",
+  "group": "stat_bar",
+  "size_px": [
+   240,
+   44
+  ],
+  "nine_slice_px": [
+   46,
+   22,
+   16,
+   21
+  ],
+  "fill_area_px": [
+   26,
+   10,
+   210,
+   24
+  ],
+  "cap": "hud_bar_shield_cap",
+  "draw_order": "frame, fill, cap"
+ },
+ {
+  "name": "hud_bar_shield_fill",
+  "category": "HUD",
+  "group": "stat_bar",
+  "size_px": [
+   210,
+   24
+  ],
+  "nine_slice_px": [
+   28,
+   12,
+   12,
+   11
+  ],
+  "note": "place at fill_area_px; minimum width 28 px stays hidden under the cap"
+ },
+ {
+  "name": "hud_bar_shield_cap",
+  "category": "HUD",
+  "group": "stat_bar",
+  "size_px": [
+   44,
+   44
+  ],
+  "nine_slice_px": null,
+  "place_at_px": [
+   0,
+   0
+  ]
+ },
+ {
+  "name": "hud_bar_mana_frame",
+  "category": "HUD",
+  "group": "stat_bar",
+  "size_px": [
+   240,
+   44
+  ],
+  "nine_slice_px": [
+   46,
+   22,
+   16,
+   21
+  ],
+  "fill_area_px": [
+   26,
+   10,
+   210,
+   24
+  ],
+  "cap": "hud_bar_mana_cap",
+  "draw_order": "frame, fill, cap"
+ },
+ {
+  "name": "hud_bar_mana_fill",
+  "category": "HUD",
+  "group": "stat_bar",
+  "size_px": [
+   210,
+   24
+  ],
+  "nine_slice_px": [
+   28,
+   12,
+   12,
+   11
+  ],
+  "note": "place at fill_area_px; minimum width 28 px stays hidden under the cap"
+ },
+ {
+  "name": "hud_bar_mana_cap",
+  "category": "HUD",
+  "group": "stat_bar",
+  "size_px": [
+   44,
+   44
+  ],
+  "nine_slice_px": null,
+  "place_at_px": [
+   0,
+   0
+  ]
+ },
+ {
+  "name": "hud_bar_stamina_frame",
+  "category": "HUD",
+  "group": "stat_bar",
+  "size_px": [
+   240,
+   44
+  ],
+  "nine_slice_px": [
+   46,
+   22,
+   16,
+   21
+  ],
+  "fill_area_px": [
+   26,
+   10,
+   210,
+   24
+  ],
+  "cap": "hud_bar_stamina_cap",
+  "draw_order": "frame, fill, cap"
+ },
+ {
+  "name": "hud_bar_stamina_fill",
+  "category": "HUD",
+  "group": "stat_bar",
+  "size_px": [
+   210,
+   24
+  ],
+  "nine_slice_px": [
+   28,
+   12,
+   12,
+   11
+  ],
+  "note": "place at fill_area_px; minimum width 28 px stays hidden under the cap"
+ },
+ {
+  "name": "hud_bar_stamina_cap",
+  "category": "HUD",
+  "group": "stat_bar",
+  "size_px": [
+   44,
+   44
+  ],
+  "nine_slice_px": null,
+  "place_at_px": [
+   0,
+   0
+  ]
+ },
+ {
+  "name": "hud_bar_energy_frame",
+  "category": "HUD",
+  "group": "stat_bar",
+  "size_px": [
+   240,
+   44
+  ],
+  "nine_slice_px": [
+   46,
+   22,
+   16,
+   21
+  ],
+  "fill_area_px": [
+   26,
+   10,
+   210,
+   24
+  ],
+  "cap": "hud_bar_energy_cap",
+  "draw_order": "frame, fill, cap"
+ },
+ {
+  "name": "hud_bar_energy_fill",
+  "category": "HUD",
+  "group": "stat_bar",
+  "size_px": [
+   210,
+   24
+  ],
+  "nine_slice_px": [
+   28,
+   12,
+   12,
+   11
+  ],
+  "note": "place at fill_area_px; minimum width 28 px stays hidden under the cap"
+ },
+ {
+  "name": "hud_bar_energy_cap",
+  "category": "HUD",
+  "group": "stat_bar",
+  "size_px": [
+   44,
+   44
+  ],
+  "nine_slice_px": null,
+  "place_at_px": [
+   0,
+   0
+  ]
+ },
+ {
+  "name": "hud_bar_experience_frame",
+  "category": "HUD",
+  "group": "stat_bar",
+  "size_px": [
+   240,
+   44
+  ],
+  "nine_slice_px": [
+   46,
+   22,
+   16,
+   21
+  ],
+  "fill_area_px": [
+   26,
+   10,
+   210,
+   24
+  ],
+  "cap": "hud_bar_experience_cap",
+  "draw_order": "frame, fill, cap"
+ },
+ {
+  "name": "hud_bar_experience_fill",
+  "category": "HUD",
+  "group": "stat_bar",
+  "size_px": [
+   210,
+   24
+  ],
+  "nine_slice_px": [
+   28,
+   12,
+   12,
+   11
+  ],
+  "note": "place at fill_area_px; minimum width 28 px stays hidden under the cap"
+ },
+ {
+  "name": "hud_bar_experience_cap",
+  "category": "HUD",
+  "group": "stat_bar",
+  "size_px": [
+   44,
+   44
+  ],
+  "nine_slice_px": null,
+  "place_at_px": [
+   0,
+   0
+  ]
+ },
+ {
+  "name": "hud_boss_bar_frame",
+  "category": "HUD",
+  "group": "boss_bar",
+  "size_px": [
+   520,
+   64
+  ],
+  "nine_slice_px": [
+   80,
+   32,
+   24,
+   31
+  ],
+  "fill_area_px": [
+   44,
+   18,
+   460,
+   30
+  ],
+  "cap": "hud_boss_bar_cap",
+  "draw_order": "frame, fill, cap"
+ },
+ {
+  "name": "hud_boss_bar_fill",
+  "category": "HUD",
+  "group": "boss_bar",
+  "size_px": [
+   460,
+   30
+  ],
+  "nine_slice_px": [
+   36,
+   15,
+   15,
+   14
+  ],
+  "note": "place at fill_area_px; minimum width 36 px stays hidden under the cap"
+ },
+ {
+  "name": "hud_boss_bar_cap",
+  "category": "HUD",
+  "group": "boss_bar",
+  "size_px": [
+   68,
+   68
+  ],
+  "nine_slice_px": null,
+  "place_at_px": [
+   0,
+   0
+  ]
+ },
+ {
+  "name": "hud_enemy_bar_track",
+  "category": "HUD",
+  "group": "enemy_bar",
+  "size_px": [
+   64,
+   12
+  ],
+  "nine_slice_px": [
+   6,
+   6,
+   6,
+   5
+  ]
+ },
+ {
+  "name": "hud_enemy_bar_fill",
+  "category": "HUD",
+  "group": "enemy_bar",
+  "size_px": [
+   64,
+   12
+  ],
+  "nine_slice_px": [
+   6,
+   6,
+   6,
+   5
+  ]
+ },
+ {
+  "name": "hud_counter_coin",
+  "category": "HUD",
+  "group": "counter",
+  "size_px": [
+   176,
+   48
+  ],
+  "nine_slice_px": [
+   48,
+   24,
+   40,
+   23
+  ],
+  "text_px": [
+   48,
+   6,
+   88,
+   36
+  ]
+ },
+ {
+  "name": "hud_counter_gem",
+  "category": "HUD",
+  "group": "counter",
+  "size_px": [
+   176,
+   48
+  ],
+  "nine_slice_px": [
+   48,
+   24,
+   40,
+   23
+  ],
+  "text_px": [
+   48,
+   6,
+   88,
+   36
+  ]
+ },
+ {
+  "name": "hud_counter_energy",
+  "category": "HUD",
+  "group": "counter",
+  "size_px": [
+   176,
+   48
+  ],
+  "nine_slice_px": [
+   48,
+   24,
+   40,
+   23
+  ],
+  "text_px": [
+   48,
+   6,
+   88,
+   36
+  ]
+ },
+ {
+  "name": "hud_counter_lives",
+  "category": "HUD",
+  "group": "counter",
+  "size_px": [
+   176,
+   48
+  ],
+  "nine_slice_px": [
+   48,
+   24,
+   40,
+   23
+  ],
+  "text_px": [
+   48,
+   6,
+   88,
+   36
+  ]
+ },
+ {
+  "name": "hud_counter_blank",
+  "category": "HUD",
+  "group": "counter",
+  "size_px": [
+   140,
+   48
+  ],
+  "nine_slice_px": [
+   48,
+   24,
+   24,
+   23
+  ],
+  "icon_center_px": [
+   22,
+   24
+  ]
+ },
+ {
+  "name": "hud_score",
+  "category": "HUD",
+  "group": "score",
+  "size_px": [
+   232,
+   56
+  ],
+  "nine_slice_px": [
+   56,
+   28,
+   26,
+   27
+  ],
+  "text_px": [
+   56,
+   8,
+   160,
+   42
+  ]
+ },
+ {
+  "name": "hud_highscore",
+  "category": "HUD",
+  "group": "score",
+  "size_px": [
+   232,
+   56
+  ],
+  "nine_slice_px": [
+   56,
+   28,
+   26,
+   27
+  ],
+  "text_px": [
+   56,
+   8,
+   160,
+   42
+  ]
+ },
+ {
+  "name": "hud_timer",
+  "category": "HUD",
+  "group": "timer",
+  "size_px": [
+   136,
+   44
+  ],
+  "nine_slice_px": [
+   44,
+   22,
+   22,
+   21
+  ],
+  "text_px": [
+   44,
+   0,
+   80,
+   44
+  ]
+ },
+ {
+  "name": "hud_timer_urgent",
+  "category": "HUD",
+  "group": "timer",
+  "size_px": [
+   136,
+   44
+  ],
+  "nine_slice_px": [
+   44,
+   22,
+   22,
+   21
+  ],
+  "text_px": [
+   44,
+   0,
+   80,
+   44
+  ]
+ },
+ {
+  "name": "hud_wave",
+  "category": "HUD",
+  "group": "wave",
+  "size_px": [
+   156,
+   44
+  ],
+  "nine_slice_px": null,
+  "pips": "3 of 5 shown; recolour at runtime"
+ },
+ {
+  "name": "hud_combo_yellow",
+  "category": "HUD",
+  "group": "combo",
+  "size_px": [
+   96,
+   96
+  ],
+  "nine_slice_px": null,
+  "text_center_px": [
+   48,
+   50
+  ]
+ },
+ {
+  "name": "hud_combo_coral",
+  "category": "HUD",
+  "group": "combo",
+  "size_px": [
+   96,
+   96
+  ],
+  "nine_slice_px": null,
+  "text_center_px": [
+   48,
+   50
+  ]
+ },
+ {
+  "name": "hud_damage_bg_normal",
+  "category": "HUD",
+  "group": "damage_number",
+  "size_px": [
+   84,
+   56
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "hud_damage_bg_critical",
+  "category": "HUD",
+  "group": "damage_number",
+  "size_px": [
+   84,
+   56
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "hud_damage_bg_heal",
+  "category": "HUD",
+  "group": "damage_number",
+  "size_px": [
+   84,
+   56
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "hud_quantity_badge_9slice",
+  "category": "HUD",
+  "group": "quantity_badge",
+  "size_px": [
+   32,
+   22
+  ],
+  "nine_slice_px": [
+   11,
+   11,
+   11,
+   10
+  ],
+  "text_color": "#FFFFFF"
+ },
+ {
+  "name": "hud_level_badge",
+  "category": "HUD",
+  "group": "level_badge",
+  "size_px": [
+   56,
+   60
+  ],
+  "nine_slice_px": null,
+  "text_center_px": [
+   28,
+   27
+  ]
+ },
+ {
+  "name": "hud_level_hex_lavender",
+  "category": "HUD",
+  "group": "level_badge",
+  "size_px": [
+   56,
+   60
+  ],
+  "nine_slice_px": null,
+  "text_center_px": [
+   28,
+   31
+  ]
+ },
+ {
+  "name": "hud_level_hex_yellow",
+  "category": "HUD",
+  "group": "level_badge",
+  "size_px": [
+   56,
+   60
+  ],
+  "nine_slice_px": null,
+  "text_center_px": [
+   28,
+   31
+  ]
+ },
+ {
+  "name": "hud_ability_slot_default",
+  "category": "HUD",
+  "group": "ability_slot",
+  "size_px": [
+   76,
+   79
+  ],
+  "nine_slice_px": null,
+  "icon_center_px": [
+   36,
+   36
+  ]
+ },
+ {
+  "name": "hud_ability_slot_ready",
+  "category": "HUD",
+  "group": "ability_slot",
+  "size_px": [
+   76,
+   79
+  ],
+  "nine_slice_px": null,
+  "icon_center_px": [
+   36,
+   36
+  ]
+ },
+ {
+  "name": "hud_ability_slot_cooldown",
+  "category": "HUD",
+  "group": "ability_slot",
+  "size_px": [
+   76,
+   79
+  ],
+  "nine_slice_px": null,
+  "icon_center_px": [
+   36,
+   36
+  ]
+ },
+ {
+  "name": "hud_ability_slot_locked",
+  "category": "HUD",
+  "group": "ability_slot",
+  "size_px": [
+   76,
+   79
+  ],
+  "nine_slice_px": null,
+  "icon_center_px": [
+   36,
+   36
+  ]
+ },
+ {
+  "name": "hud_ability_slot_selected",
+  "category": "HUD",
+  "group": "ability_slot",
+  "size_px": [
+   76,
+   79
+  ],
+  "nine_slice_px": null,
+  "icon_center_px": [
+   36,
+   36
+  ]
+ },
+ {
+  "name": "hud_skill_slot_default",
+  "category": "HUD",
+  "group": "skill_slot",
+  "size_px": [
+   64,
+   72
+  ],
+  "nine_slice_px": null,
+  "icon_center_px": [
+   32,
+   37
+  ]
+ },
+ {
+  "name": "hud_skill_slot_active",
+  "category": "HUD",
+  "group": "skill_slot",
+  "size_px": [
+   64,
+   72
+  ],
+  "nine_slice_px": null,
+  "icon_center_px": [
+   32,
+   37
+  ]
+ },
+ {
+  "name": "hud_skill_slot_locked",
+  "category": "HUD",
+  "group": "skill_slot",
+  "size_px": [
+   64,
+   72
+  ],
+  "nine_slice_px": null,
+  "icon_center_px": [
+   32,
+   37
+  ]
+ },
+ {
+  "name": "hud_inventory_slot_empty",
+  "category": "HUD",
+  "group": "inventory_slot",
+  "size_px": [
+   64,
+   64
+  ],
+  "nine_slice_px": [
+   16,
+   16,
+   16,
+   16
+  ]
+ },
+ {
+  "name": "hud_inventory_slot_hover",
+  "category": "HUD",
+  "group": "inventory_slot",
+  "size_px": [
+   64,
+   64
+  ],
+  "nine_slice_px": [
+   16,
+   16,
+   16,
+   16
+  ]
+ },
+ {
+  "name": "hud_inventory_slot_selected",
+  "category": "HUD",
+  "group": "inventory_slot",
+  "size_px": [
+   64,
+   64
+  ],
+  "nine_slice_px": [
+   16,
+   16,
+   16,
+   16
+  ]
+ },
+ {
+  "name": "hud_inventory_slot_locked",
+  "category": "HUD",
+  "group": "inventory_slot",
+  "size_px": [
+   64,
+   64
+  ],
+  "nine_slice_px": [
+   16,
+   16,
+   16,
+   16
+  ]
+ },
+ {
+  "name": "hud_inventory_slot_common",
+  "category": "HUD",
+  "group": "inventory_slot",
+  "size_px": [
+   64,
+   64
+  ],
+  "nine_slice_px": [
+   16,
+   16,
+   16,
+   16
+  ],
+  "rarity": "common"
+ },
+ {
+  "name": "hud_inventory_slot_uncommon",
+  "category": "HUD",
+  "group": "inventory_slot",
+  "size_px": [
+   64,
+   64
+  ],
+  "nine_slice_px": [
+   16,
+   16,
+   16,
+   16
+  ],
+  "rarity": "uncommon"
+ },
+ {
+  "name": "hud_inventory_slot_rare",
+  "category": "HUD",
+  "group": "inventory_slot",
+  "size_px": [
+   64,
+   64
+  ],
+  "nine_slice_px": [
+   16,
+   16,
+   16,
+   16
+  ],
+  "rarity": "rare"
+ },
+ {
+  "name": "hud_inventory_slot_epic",
+  "category": "HUD",
+  "group": "inventory_slot",
+  "size_px": [
+   64,
+   64
+  ],
+  "nine_slice_px": [
+   16,
+   16,
+   16,
+   16
+  ],
+  "rarity": "epic"
+ },
+ {
+  "name": "hud_inventory_slot_legendary",
+  "category": "HUD",
+  "group": "inventory_slot",
+  "size_px": [
+   64,
+   64
+  ],
+  "nine_slice_px": [
+   16,
+   16,
+   16,
+   16
+  ],
+  "rarity": "legendary"
+ },
+ {
+  "name": "hud_cooldown_overlay_00",
+  "category": "HUD",
+  "group": "cooldown",
+  "size_px": [
+   60,
+   60
+  ],
+  "nine_slice_px": null,
+  "remaining": "100%",
+  "usage": "draw over an ability slot face; or use a radial shader"
+ },
+ {
+  "name": "hud_cooldown_overlay_01",
+  "category": "HUD",
+  "group": "cooldown",
+  "size_px": [
+   60,
+   60
+  ],
+  "nine_slice_px": null,
+  "remaining": "87.5%",
+  "usage": "draw over an ability slot face; or use a radial shader"
+ },
+ {
+  "name": "hud_cooldown_overlay_02",
+  "category": "HUD",
+  "group": "cooldown",
+  "size_px": [
+   60,
+   60
+  ],
+  "nine_slice_px": null,
+  "remaining": "75%",
+  "usage": "draw over an ability slot face; or use a radial shader"
+ },
+ {
+  "name": "hud_cooldown_overlay_03",
+  "category": "HUD",
+  "group": "cooldown",
+  "size_px": [
+   60,
+   60
+  ],
+  "nine_slice_px": null,
+  "remaining": "62.5%",
+  "usage": "draw over an ability slot face; or use a radial shader"
+ },
+ {
+  "name": "hud_cooldown_overlay_04",
+  "category": "HUD",
+  "group": "cooldown",
+  "size_px": [
+   60,
+   60
+  ],
+  "nine_slice_px": null,
+  "remaining": "50%",
+  "usage": "draw over an ability slot face; or use a radial shader"
+ },
+ {
+  "name": "hud_cooldown_overlay_05",
+  "category": "HUD",
+  "group": "cooldown",
+  "size_px": [
+   60,
+   60
+  ],
+  "nine_slice_px": null,
+  "remaining": "37.5%",
+  "usage": "draw over an ability slot face; or use a radial shader"
+ },
+ {
+  "name": "hud_cooldown_overlay_06",
+  "category": "HUD",
+  "group": "cooldown",
+  "size_px": [
+   60,
+   60
+  ],
+  "nine_slice_px": null,
+  "remaining": "25%",
+  "usage": "draw over an ability slot face; or use a radial shader"
+ },
+ {
+  "name": "hud_cooldown_overlay_07",
+  "category": "HUD",
+  "group": "cooldown",
+  "size_px": [
+   60,
+   60
+  ],
+  "nine_slice_px": null,
+  "remaining": "12.5%",
+  "usage": "draw over an ability slot face; or use a radial shader"
+ },
+ {
+  "name": "hud_quick_toolbar_9slice",
+  "category": "HUD",
+  "group": "toolbar",
+  "size_px": [
+   392,
+   92
+  ],
+  "nine_slice_px": [
+   30,
+   30,
+   30,
+   34
+  ],
+  "usage": "place hud_inventory_slot_* inside, 12 px gap"
+ },
+ {
+  "name": "hud_quest_tracker_9slice",
+  "category": "HUD",
+  "group": "quest_tracker",
+  "size_px": [
+   272,
+   168
+  ],
+  "nine_slice_px": [
+   24,
+   52,
+   24,
+   24
+  ],
+  "title_px": [
+   40,
+   12,
+   92,
+   30
+  ]
+ },
+ {
+  "name": "hud_objective_check_todo",
+  "category": "HUD",
+  "group": "quest_tracker",
+  "size_px": [
+   24,
+   24
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "hud_objective_check_done",
+  "category": "HUD",
+  "group": "quest_tracker",
+  "size_px": [
+   24,
+   24
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "hud_objective_tracker_9slice",
+  "category": "HUD",
+  "group": "objective",
+  "size_px": [
+   276,
+   60
+  ],
+  "nine_slice_px": [
+   60,
+   30,
+   30,
+   29
+  ],
+  "text_left_px": 60
+ },
+ {
+  "name": "hud_minimap_frame_round",
+  "category": "HUD",
+  "group": "minimap",
+  "size_px": [
+   176,
+   176
+  ],
+  "nine_slice_px": null,
+  "map_circle_px": [
+   88,
+   88,
+   72
+  ]
+ },
+ {
+  "name": "hud_minimap_frame_square",
+  "category": "HUD",
+  "group": "minimap",
+  "size_px": [
+   176,
+   176
+  ],
+  "nine_slice_px": [
+   36,
+   36,
+   36,
+   36
+  ],
+  "map_rect_px": [
+   16,
+   16,
+   144,
+   144
+  ]
+ },
+ {
+  "name": "hud_portrait_frame_round",
+  "category": "HUD",
+  "group": "portrait",
+  "size_px": [
+   104,
+   104
+  ],
+  "nine_slice_px": null,
+  "portrait_inner_px": [
+   13,
+   13,
+   74,
+   74
+  ],
+  "level_center_px": [
+   84,
+   84
+  ]
+ },
+ {
+  "name": "hud_portrait_frame_square",
+  "category": "HUD",
+  "group": "portrait",
+  "size_px": [
+   104,
+   104
+  ],
+  "nine_slice_px": null,
+  "portrait_inner_px": [
+   13,
+   13,
+   74,
+   74
+  ],
+  "level_center_px": [
+   84,
+   84
+  ]
+ },
+ {
+  "name": "hud_joystick_base",
+  "category": "HUD",
+  "group": "joystick",
+  "size_px": [
+   144,
+   144
+  ],
+  "nine_slice_px": null,
+  "knob_travel_px": 44
+ },
+ {
+  "name": "hud_joystick_knob_default",
+  "category": "HUD",
+  "group": "joystick",
+  "size_px": [
+   72,
+   75
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "hud_joystick_knob_pressed",
+  "category": "HUD",
+  "group": "joystick",
+  "size_px": [
+   72,
+   75
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "hud_radial_menu_6",
+  "category": "HUD",
+  "group": "radial_menu",
+  "size_px": [
+   200,
+   200
+  ],
+  "nine_slice_px": null,
+  "usage": "segment 0 is shown selected; icon centres at radius 69"
+ },
+ {
+  "name": "input_prompt_face",
+  "category": "HUD",
+  "group": "input_prompt",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": null,
+  "usage": "put the button letter or key name on top as text"
+ },
+ {
+  "name": "input_prompt_shoulder",
+  "category": "HUD",
+  "group": "input_prompt",
+  "size_px": [
+   80,
+   47
+  ],
+  "nine_slice_px": null,
+  "usage": "put the button letter or key name on top as text"
+ },
+ {
+  "name": "input_prompt_trigger",
+  "category": "HUD",
+  "group": "input_prompt",
+  "size_px": [
+   72,
+   55
+  ],
+  "nine_slice_px": null,
+  "usage": "put the button letter or key name on top as text"
+ },
+ {
+  "name": "input_prompt_key",
+  "category": "HUD",
+  "group": "input_prompt",
+  "size_px": [
+   52,
+   55
+  ],
+  "nine_slice_px": [
+   14,
+   27,
+   14,
+   26
+  ],
+  "usage": "put the button letter or key name on top as text"
+ },
+ {
+  "name": "hud_status_effect_buff",
+  "category": "HUD",
+  "group": "status_effect",
+  "size_px": [
+   48,
+   52
+  ],
+  "nine_slice_px": null,
+  "icon_center_px": [
+   24,
+   24
+  ],
+  "timer_text_px": [
+   26,
+   34,
+   22,
+   16
+  ]
+ },
+ {
+  "name": "hud_status_effect_debuff",
+  "category": "HUD",
+  "group": "status_effect",
+  "size_px": [
+   48,
+   52
+  ],
+  "nine_slice_px": null,
+  "icon_center_px": [
+   24,
+   24
+  ],
+  "timer_text_px": [
+   26,
+   34,
+   22,
+   16
+  ]
+ },
+ {
+  "name": "hud_notification_achievement",
+  "category": "HUD",
+  "group": "notification",
+  "size_px": [
+   340,
+   84
+  ],
+  "nine_slice_px": [
+   92,
+   40,
+   30,
+   43
+  ],
+  "text_left_px": 96
+ },
+ {
+  "name": "hud_notification_new_item",
+  "category": "HUD",
+  "group": "notification",
+  "size_px": [
+   340,
+   84
+  ],
+  "nine_slice_px": [
+   92,
+   40,
+   30,
+   43
+  ],
+  "text_left_px": 96
+ },
+ {
+  "name": "hud_notification_level_up",
+  "category": "HUD",
+  "group": "notification",
+  "size_px": [
+   340,
+   84
+  ],
+  "nine_slice_px": [
+   92,
+   40,
+   30,
+   43
+  ],
+  "text_left_px": 96
+ }
+]

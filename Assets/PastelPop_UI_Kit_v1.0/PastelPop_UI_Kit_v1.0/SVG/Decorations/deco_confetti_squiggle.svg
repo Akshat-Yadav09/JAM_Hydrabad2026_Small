@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="412.5 1048 32 32">
+	<title>pp_decorations</title>
+	<g id="g_conf_squiggle">
+		<g id="g_conf_squiggle_s7">
+			<path id="g_conf_squiggle_s7.outline" d="M418.5,1072 C418.5,1072 419.54,1058.83 424.5,1058 C428.87,1057.27 426.12,1070.63 430.5,1070 C435.77,1069.25 438.5,1056 438.5,1056" fill="none" stroke="#191919" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+		</g>
+		<g id="g_conf_squiggle_s3.5">
+			<path id="g_conf_squiggle_s3.5.outline" d="M418.5,1072 C418.5,1072 419.54,1058.83 424.5,1058 C428.87,1057.27 426.12,1070.63 430.5,1070 C435.77,1069.25 438.5,1056 438.5,1056" fill="none" stroke="#c6c2fa" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+		</g>
+	</g>
+</svg>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="56" height="64" viewBox="1195 1080 56 64">
+	<title>pp_progress</title>
+	<g id="g_rank_2">
+		<g id="g_rank_2_s">
+			<path id="g_rank_2_s.fill" d="M1222.02,1082.34 C1222.61,1082.14 1223.39,1082.14 1223.98,1082.34 L1246.05,1089.98 C1247.82,1090.59 1248.89,1092.24 1248.73,1094.11 L1247.39,1109.52 C1247.16,1112.21 1245.83,1115.37 1244.07,1117.42 L1225.28,1139.34 C1223.91,1140.94 1222.09,1140.94 1220.72,1139.34 L1201.93,1117.42 C1200.17,1115.37 1198.84,1112.21 1198.61,1109.52 L1197.27,1094.11 C1197.11,1092.24 1198.18,1090.59 1199.95,1089.98 Z" fill="#9ccbe8"/>
+			<path id="g_rank_2_s.outline" d="M1222.02,1082.34 C1222.61,1082.14 1223.39,1082.14 1223.98,1082.34 L1246.05,1089.98 C1247.82,1090.59 1248.89,1092.24 1248.73,1094.11 L1247.39,1109.52 C1247.16,1112.21 1245.83,1115.37 1244.07,1117.42 L1225.28,1139.34 C1223.91,1140.94 1222.09,1140.94 1220.72,1139.34 L1201.93,1117.42 C1200.17,1115.37 1198.84,1112.21 1198.61,1109.52 L1197.27,1094.11 C1197.11,1092.24 1198.18,1090.59 1199.95,1089.98 Z" fill="none" stroke="#191919" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+		</g>
+		<g id="g_rank_2_c0">
+			<path id="g_rank_2_c0.outline" d="M1212,1092 L1223,1099 L1234,1092" fill="none" stroke="#191919" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+		</g>
+		<g id="g_rank_2_c1">
+			<path id="g_rank_2_c1.outline" d="M1212,1102 L1223,1109 L1234,1102" fill="none" stroke="#191919" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+		</g>
+		<g id="g_rank_2_c2">
+			<path id="g_rank_2_c2.outline" d="M1212,1112 L1223,1119 L1234,1112" fill="none" stroke="#191919" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+		</g>
+	</g>
+</svg>

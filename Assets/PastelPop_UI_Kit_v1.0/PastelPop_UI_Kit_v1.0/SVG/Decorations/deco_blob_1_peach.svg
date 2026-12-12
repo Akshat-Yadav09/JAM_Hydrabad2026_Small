@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="140" height="140" viewBox="376 176 140 140">
+	<title>pp_decorations</title>
+	<g id="g_blob_0_peach">
+		<g id="g_blob_0_peach_p">
+			<path id="g_blob_0_peach_p.fill" d="M497.9,246 C498.1,268.61 485.01,299.18 463.18,305.07 C439.34,311.5 407.06,295.37 395.26,273.68 C384.31,253.56 394.05,222.94 409.09,205.66 C420.76,192.25 446.03,189.39 462.22,196.74 C480.49,205.04 497.72,225.93 497.9,246 Z" fill="#ffc8a8"/>
+			<path id="g_blob_0_peach_p.outline" d="M497.9,246 C498.1,268.61 485.01,299.18 463.18,305.07 C439.34,311.5 407.06,295.37 395.26,273.68 C384.31,253.56 394.05,222.94 409.09,205.66 C420.76,192.25 446.03,189.39 462.22,196.74 C480.49,205.04 497.72,225.93 497.9,246 Z" fill="none" stroke="#191919" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+		</g>
+	</g>
+</svg>

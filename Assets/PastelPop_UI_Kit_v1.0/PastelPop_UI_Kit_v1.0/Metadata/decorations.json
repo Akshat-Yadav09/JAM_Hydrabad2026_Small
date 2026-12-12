@@ -1,0 +1,649 @@
+[
+ {
+  "name": "deco_blob_1_lavender",
+  "category": "Decorations",
+  "group": "blob",
+  "size_px": [
+   140,
+   140
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_blob_1_mint",
+  "category": "Decorations",
+  "group": "blob",
+  "size_px": [
+   140,
+   140
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_blob_1_peach",
+  "category": "Decorations",
+  "group": "blob",
+  "size_px": [
+   140,
+   140
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_blob_1_yellow",
+  "category": "Decorations",
+  "group": "blob",
+  "size_px": [
+   140,
+   140
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_blob_1_soft",
+  "category": "Decorations",
+  "group": "blob",
+  "size_px": [
+   140,
+   140
+  ],
+  "nine_slice_px": null,
+  "usage": "recolour by modulate"
+ },
+ {
+  "name": "deco_blob_2_lavender",
+  "category": "Decorations",
+  "group": "blob",
+  "size_px": [
+   140,
+   140
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_blob_2_mint",
+  "category": "Decorations",
+  "group": "blob",
+  "size_px": [
+   140,
+   140
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_blob_2_peach",
+  "category": "Decorations",
+  "group": "blob",
+  "size_px": [
+   140,
+   140
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_blob_2_yellow",
+  "category": "Decorations",
+  "group": "blob",
+  "size_px": [
+   140,
+   140
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_blob_2_soft",
+  "category": "Decorations",
+  "group": "blob",
+  "size_px": [
+   140,
+   140
+  ],
+  "nine_slice_px": null,
+  "usage": "recolour by modulate"
+ },
+ {
+  "name": "deco_blob_3_lavender",
+  "category": "Decorations",
+  "group": "blob",
+  "size_px": [
+   140,
+   140
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_blob_3_mint",
+  "category": "Decorations",
+  "group": "blob",
+  "size_px": [
+   140,
+   140
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_blob_3_peach",
+  "category": "Decorations",
+  "group": "blob",
+  "size_px": [
+   140,
+   140
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_blob_3_yellow",
+  "category": "Decorations",
+  "group": "blob",
+  "size_px": [
+   140,
+   140
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_blob_3_soft",
+  "category": "Decorations",
+  "group": "blob",
+  "size_px": [
+   140,
+   140
+  ],
+  "nine_slice_px": null,
+  "usage": "recolour by modulate"
+ },
+ {
+  "name": "deco_circle_ring",
+  "category": "Decorations",
+  "group": "circle",
+  "size_px": [
+   72,
+   72
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_circle_solid",
+  "category": "Decorations",
+  "group": "circle",
+  "size_px": [
+   72,
+   72
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_circle_dotted",
+  "category": "Decorations",
+  "group": "circle",
+  "size_px": [
+   72,
+   72
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_circle_double",
+  "category": "Decorations",
+  "group": "circle",
+  "size_px": [
+   72,
+   72
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_dot_pattern_tile",
+  "category": "Decorations",
+  "group": "pattern",
+  "size_px": [
+   64,
+   64
+  ],
+  "nine_slice_px": null,
+  "usage": "tile seamlessly"
+ },
+ {
+  "name": "deco_line_squiggle",
+  "category": "Decorations",
+  "group": "curved_line",
+  "size_px": [
+   180,
+   40
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_line_wave",
+  "category": "Decorations",
+  "group": "curved_line",
+  "size_px": [
+   180,
+   40
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_line_arc",
+  "category": "Decorations",
+  "group": "curved_line",
+  "size_px": [
+   180,
+   40
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_divider_dotted",
+  "category": "Decorations",
+  "group": "divider",
+  "size_px": [
+   260,
+   20
+  ],
+  "nine_slice_px": [
+   20,
+   10,
+   20,
+   9
+  ]
+ },
+ {
+  "name": "deco_divider_squiggle",
+  "category": "Decorations",
+  "group": "divider",
+  "size_px": [
+   260,
+   20
+  ],
+  "nine_slice_px": [
+   20,
+   10,
+   20,
+   9
+  ]
+ },
+ {
+  "name": "deco_divider_diamond",
+  "category": "Decorations",
+  "group": "divider",
+  "size_px": [
+   260,
+   20
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_divider_stars",
+  "category": "Decorations",
+  "group": "divider",
+  "size_px": [
+   260,
+   20
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_sparkle_yellow",
+  "category": "Decorations",
+  "group": "sparkle",
+  "size_px": [
+   40,
+   40
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_star_yellow",
+  "category": "Decorations",
+  "group": "star",
+  "size_px": [
+   40,
+   40
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_burst_yellow",
+  "category": "Decorations",
+  "group": "burst",
+  "size_px": [
+   40,
+   40
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_sparkle_lavender",
+  "category": "Decorations",
+  "group": "sparkle",
+  "size_px": [
+   40,
+   40
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_star_lavender",
+  "category": "Decorations",
+  "group": "star",
+  "size_px": [
+   40,
+   40
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_burst_lavender",
+  "category": "Decorations",
+  "group": "burst",
+  "size_px": [
+   40,
+   40
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_sparkle_coral",
+  "category": "Decorations",
+  "group": "sparkle",
+  "size_px": [
+   40,
+   40
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_star_coral",
+  "category": "Decorations",
+  "group": "star",
+  "size_px": [
+   40,
+   40
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_burst_coral",
+  "category": "Decorations",
+  "group": "burst",
+  "size_px": [
+   40,
+   40
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_sparkle_mint",
+  "category": "Decorations",
+  "group": "sparkle",
+  "size_px": [
+   40,
+   40
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_star_mint",
+  "category": "Decorations",
+  "group": "star",
+  "size_px": [
+   40,
+   40
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_burst_mint",
+  "category": "Decorations",
+  "group": "burst",
+  "size_px": [
+   40,
+   40
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_confetti_rect",
+  "category": "Decorations",
+  "group": "confetti",
+  "size_px": [
+   32,
+   32
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_confetti_circle",
+  "category": "Decorations",
+  "group": "confetti",
+  "size_px": [
+   32,
+   32
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_confetti_triangle",
+  "category": "Decorations",
+  "group": "confetti",
+  "size_px": [
+   32,
+   32
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_confetti_squiggle",
+  "category": "Decorations",
+  "group": "confetti",
+  "size_px": [
+   32,
+   32
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_confetti_ribbon",
+  "category": "Decorations",
+  "group": "confetti",
+  "size_px": [
+   32,
+   32
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_confetti_star",
+  "category": "Decorations",
+  "group": "confetti",
+  "size_px": [
+   32,
+   32
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_corner_tl",
+  "category": "Decorations",
+  "group": "corner",
+  "size_px": [
+   56,
+   56
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_corner_tr",
+  "category": "Decorations",
+  "group": "corner",
+  "size_px": [
+   56,
+   56
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_corner_bl",
+  "category": "Decorations",
+  "group": "corner",
+  "size_px": [
+   56,
+   56
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_corner_br",
+  "category": "Decorations",
+  "group": "corner",
+  "size_px": [
+   56,
+   56
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "avatar_frame_circle",
+  "category": "Decorations",
+  "group": "avatar_frame",
+  "size_px": [
+   104,
+   104
+  ],
+  "nine_slice_px": null,
+  "inner_hole": "transparent"
+ },
+ {
+  "name": "avatar_frame_rounded",
+  "category": "Decorations",
+  "group": "avatar_frame",
+  "size_px": [
+   104,
+   104
+  ],
+  "nine_slice_px": null,
+  "inner_hole": "transparent"
+ },
+ {
+  "name": "avatar_frame_hex",
+  "category": "Decorations",
+  "group": "avatar_frame",
+  "size_px": [
+   104,
+   104
+  ],
+  "nine_slice_px": null,
+  "inner_hole": "transparent"
+ },
+ {
+  "name": "profile_ring_1",
+  "category": "Decorations",
+  "group": "profile_ring",
+  "size_px": [
+   104,
+   104
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "profile_ring_2",
+  "category": "Decorations",
+  "group": "profile_ring",
+  "size_px": [
+   104,
+   104
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_highlight_underline",
+  "category": "Decorations",
+  "group": "highlight",
+  "size_px": [
+   180,
+   64
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_highlight_circle_scribble",
+  "category": "Decorations",
+  "group": "highlight",
+  "size_px": [
+   180,
+   64
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "deco_highlight_marker",
+  "category": "Decorations",
+  "group": "highlight",
+  "size_px": [
+   180,
+   64
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "background_landscape_1",
+  "category": "Decorations",
+  "group": "background",
+  "size_px": [
+   320.0,
+   180.0
+  ],
+  "nine_slice_px": null,
+  "export_scale_note": "exported at full size (x4)",
+  "full_px": [
+   1280,
+   720
+  ]
+ },
+ {
+  "name": "background_landscape_2",
+  "category": "Decorations",
+  "group": "background",
+  "size_px": [
+   320.0,
+   180.0
+  ],
+  "nine_slice_px": null,
+  "export_scale_note": "exported at full size (x4)",
+  "full_px": [
+   1280,
+   720
+  ]
+ },
+ {
+  "name": "background_portrait_1",
+  "category": "Decorations",
+  "group": "background",
+  "size_px": [
+   180.0,
+   320.0
+  ],
+  "nine_slice_px": null,
+  "export_scale_note": "exported at full size (x4)",
+  "full_px": [
+   720,
+   1280
+  ]
+ },
+ {
+  "name": "background_portrait_2",
+  "category": "Decorations",
+  "group": "background",
+  "size_px": [
+   180.0,
+   320.0
+  ],
+  "nine_slice_px": null,
+  "export_scale_note": "exported at full size (x4)",
+  "full_px": [
+   720,
+   1280
+  ]
+ }
+]

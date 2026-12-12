@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="576 1754 32 32">
+	<title>pp_icons</title>
+	<g id="x1_check">
+		<path id="x1_check--icon_check_1.fill" d="M592,1757.5 C598.9,1757.5 604.5,1763.1 604.5,1770 C604.5,1776.9 598.9,1782.5 592,1782.5 C585.1,1782.5 579.5,1776.9 579.5,1770 C579.5,1763.1 585.1,1757.5 592,1757.5 Z" fill="#83be9c"/>
+		<path id="x1_check--icon_check_1.outline" d="M592,1757.5 C598.9,1757.5 604.5,1763.1 604.5,1770 C604.5,1776.9 598.9,1782.5 592,1782.5 C585.1,1782.5 579.5,1776.9 579.5,1770 C579.5,1763.1 585.1,1757.5 592,1757.5 Z" fill="none" stroke="#191919" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+		<path id="x1_check--icon_check_2.outline" d="M586,1770.5 L590.5,1775 L598,1765.5" fill="none" stroke="#191919" stroke-width="2.75" stroke-linejoin="round" stroke-linecap="round"/>
+	</g>
+</svg>

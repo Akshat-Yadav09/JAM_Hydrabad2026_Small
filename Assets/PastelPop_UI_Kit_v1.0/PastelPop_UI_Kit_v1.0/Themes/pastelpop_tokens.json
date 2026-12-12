@@ -1,0 +1,109 @@
+{
+ "palette": {
+  "ink": "#191919",
+  "white": "#FFFFFF",
+  "cream": "#FFF9ED",
+  "yellow": "#FFDB9B",
+  "mint": "#83BE9C",
+  "lavender": "#C6C2FA",
+  "coral": "#F48D93",
+  "peach": "#FFC8A8",
+  "blue": "#DDEAF1",
+  "grey": "#A6A6A6",
+  "grey_fill": "#EDEDED",
+  "focus": "#6C63D9"
+ },
+ "derived": {
+  "yellow": {
+   "hover": "#FFE8BE",
+   "pressed": "#EDCB91"
+  },
+  "mint": {
+   "hover": "#AED5BF",
+   "pressed": "#7BB192"
+  },
+  "lavender": {
+   "hover": "#DAD7FC",
+   "pressed": "#B8B4E8"
+  },
+  "coral": {
+   "hover": "#F8B5B9",
+   "pressed": "#E28489"
+  },
+  "peach": {
+   "hover": "#FFDBC6",
+   "pressed": "#EDBA9D"
+  },
+  "blue": {
+   "hover": "#E9F1F6",
+   "pressed": "#CDD9E0"
+  },
+  "white": {
+   "hover": "#FFFFFF",
+   "pressed": "#EDEDED"
+  }
+ },
+ "stroke_px": 2,
+ "lip_px": 3,
+ "focus_margin_px": 4,
+ "radius_px": {
+  "xs": 6,
+  "sm": 10,
+  "md": 16,
+  "lg": 20,
+  "xl": 24
+ },
+ "spacing_px": [
+  4,
+  8,
+  12,
+  16,
+  24,
+  32,
+  48,
+  64
+ ],
+ "button_px": {
+  "lg": {
+   "height": 56,
+   "width": 220,
+   "radius": 28
+  },
+  "md": {
+   "height": 44,
+   "width": 168,
+   "radius": 22
+  },
+  "sm": {
+   "height": 32,
+   "width": 112,
+   "radius": 16
+  }
+ },
+ "icon_grid_px": 32,
+ "icon_stroke_px": 2,
+ "font": {
+  "family": "Nunito (SIL Open Font License 1.1)",
+  "heading_weight": 800,
+  "body_weight": 700
+ },
+ "type_scale_px": {
+  "display": 40,
+  "h1": 32,
+  "h2": 24,
+  "h3": 20,
+  "body": 16,
+  "label": 14,
+  "caption": 12,
+  "counter": 18
+ },
+ "states": [
+  "default",
+  "hover",
+  "pressed",
+  "selected",
+  "disabled",
+  "focused",
+  "loading"
+ ]
+}

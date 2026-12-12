@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="176" height="55" viewBox="248 1190 176 55">
+	<title>pp_buttons</title>
+	<g id="g_button_tertiary_md_pressed">
+		<g id="g_button_tertiary_md_pressed_face1">
+			<path id="g_button_tertiary_md_pressed_face1.fill" d="M252,1219 C252,1205.8 260.8,1197 274,1197 L398,1197 C411.2,1197 420,1205.8 420,1219 L420,1219 C420,1232.2 411.2,1241 398,1241 L274,1241 C260.8,1241 252,1232.2 252,1219 Z" fill="#d7d4fc"/>
+		</g>
+	</g>
+</svg>

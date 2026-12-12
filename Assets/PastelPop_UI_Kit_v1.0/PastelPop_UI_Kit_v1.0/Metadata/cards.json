@@ -1,0 +1,582 @@
+[
+ {
+  "name": "card_standard",
+  "category": "Cards",
+  "group": "standard",
+  "size_px": [
+   200,
+   260
+  ],
+  "nine_slice_px": null,
+  "art_px": [
+   10,
+   10,
+   180,
+   120
+  ],
+  "text_top_px": 144
+ },
+ {
+  "name": "card_selected",
+  "category": "Cards",
+  "group": "standard",
+  "size_px": [
+   212,
+   272
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "card_locked",
+  "category": "Cards",
+  "group": "standard",
+  "size_px": [
+   200,
+   260
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "card_info",
+  "category": "Cards",
+  "group": "info",
+  "size_px": [
+   200,
+   260
+  ],
+  "nine_slice_px": [
+   24,
+   70,
+   24,
+   24
+  ],
+  "text_top_px": 72
+ },
+ {
+  "name": "card_tutorial",
+  "category": "Cards",
+  "group": "tutorial",
+  "size_px": [
+   200,
+   260
+  ],
+  "nine_slice_px": null,
+  "step_number_center_px": [
+   26,
+   26
+  ]
+ },
+ {
+  "name": "card_reward",
+  "category": "Cards",
+  "group": "reward",
+  "size_px": [
+   160,
+   200
+  ],
+  "nine_slice_px": null,
+  "item_center_px": [
+   80,
+   120
+  ]
+ },
+ {
+  "name": "card_upgrade",
+  "category": "Cards",
+  "group": "upgrade",
+  "size_px": [
+   180,
+   240
+  ],
+  "nine_slice_px": null,
+  "icon_center_px": [
+   84,
+   124
+  ]
+ },
+ {
+  "name": "card_ability",
+  "category": "Cards",
+  "group": "ability",
+  "size_px": [
+   180,
+   248
+  ],
+  "nine_slice_px": null,
+  "icon_center_px": [
+   90,
+   74
+  ],
+  "text_px": [
+   12,
+   134,
+   156,
+   70
+  ],
+  "cost_px": [
+   54,
+   214,
+   72,
+   26
+  ]
+ },
+ {
+  "name": "card_character",
+  "category": "Cards",
+  "group": "character",
+  "size_px": [
+   180,
+   264
+  ],
+  "nine_slice_px": null,
+  "portrait_px": [
+   16,
+   16,
+   148,
+   188
+  ],
+  "name_plate_px": [
+   12,
+   212,
+   156,
+   40
+  ]
+ },
+ {
+  "name": "card_quest",
+  "category": "Cards",
+  "group": "quest",
+  "size_px": [
+   176,
+   200
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "card_shop_item",
+  "category": "Cards",
+  "group": "shop_item",
+  "size_px": [
+   160,
+   240
+  ],
+  "nine_slice_px": null,
+  "item_center_px": [
+   80,
+   80
+  ],
+  "price_button_px": [
+   28,
+   186,
+   104,
+   32
+  ]
+ },
+ {
+  "name": "card_equipment_common",
+  "category": "Cards",
+  "group": "equipment",
+  "size_px": [
+   150,
+   190
+  ],
+  "nine_slice_px": null,
+  "rarity": "common",
+  "item_px": [
+   15,
+   28,
+   120,
+   110
+  ]
+ },
+ {
+  "name": "card_equipment_uncommon",
+  "category": "Cards",
+  "group": "equipment",
+  "size_px": [
+   150,
+   190
+  ],
+  "nine_slice_px": null,
+  "rarity": "uncommon",
+  "item_px": [
+   15,
+   28,
+   120,
+   110
+  ]
+ },
+ {
+  "name": "card_equipment_rare",
+  "category": "Cards",
+  "group": "equipment",
+  "size_px": [
+   150,
+   190
+  ],
+  "nine_slice_px": null,
+  "rarity": "rare",
+  "item_px": [
+   15,
+   28,
+   120,
+   110
+  ]
+ },
+ {
+  "name": "card_equipment_epic",
+  "category": "Cards",
+  "group": "equipment",
+  "size_px": [
+   150,
+   190
+  ],
+  "nine_slice_px": null,
+  "rarity": "epic",
+  "item_px": [
+   15,
+   28,
+   120,
+   110
+  ]
+ },
+ {
+  "name": "card_equipment_legendary",
+  "category": "Cards",
+  "group": "equipment",
+  "size_px": [
+   150,
+   190
+  ],
+  "nine_slice_px": null,
+  "rarity": "legendary",
+  "item_px": [
+   15,
+   28,
+   120,
+   110
+  ]
+ },
+ {
+  "name": "card_daily_reward_default",
+  "category": "Cards",
+  "group": "daily_reward",
+  "size_px": [
+   128,
+   160
+  ],
+  "nine_slice_px": null,
+  "item_center_px": [
+   64,
+   98
+  ]
+ },
+ {
+  "name": "card_daily_reward_today",
+  "category": "Cards",
+  "group": "daily_reward",
+  "size_px": [
+   128,
+   160
+  ],
+  "nine_slice_px": null,
+  "item_center_px": [
+   64,
+   98
+  ]
+ },
+ {
+  "name": "card_daily_reward_claimed",
+  "category": "Cards",
+  "group": "daily_reward",
+  "size_px": [
+   128,
+   160
+  ],
+  "nine_slice_px": null,
+  "item_center_px": [
+   64,
+   98
+  ]
+ },
+ {
+  "name": "card_achievement_progress",
+  "category": "Cards",
+  "group": "achievement",
+  "size_px": [
+   340,
+   96
+  ],
+  "nine_slice_px": null,
+  "title_px": [
+   92,
+   16,
+   228,
+   36
+  ],
+  "progress_px": [
+   92,
+   62,
+   228,
+   14
+  ]
+ },
+ {
+  "name": "card_achievement_complete",
+  "category": "Cards",
+  "group": "achievement",
+  "size_px": [
+   340,
+   96
+  ],
+  "nine_slice_px": null,
+  "title_px": [
+   92,
+   16,
+   228,
+   36
+  ],
+  "progress_px": [
+   92,
+   62,
+   228,
+   14
+  ]
+ },
+ {
+  "name": "card_corner_tag_coral",
+  "category": "Cards",
+  "group": "corner_tag",
+  "size_px": [
+   72,
+   72
+  ],
+  "nine_slice_px": null,
+  "usage": "top-right of a card; rotate text 45 degrees along the band"
+ },
+ {
+  "name": "card_corner_tag_mint",
+  "category": "Cards",
+  "group": "corner_tag",
+  "size_px": [
+   72,
+   72
+  ],
+  "nine_slice_px": null,
+  "usage": "top-right of a card; rotate text 45 degrees along the band"
+ },
+ {
+  "name": "card_corner_tag_yellow",
+  "category": "Cards",
+  "group": "corner_tag",
+  "size_px": [
+   72,
+   72
+  ],
+  "nine_slice_px": null,
+  "usage": "top-right of a card; rotate text 45 degrees along the band"
+ },
+ {
+  "name": "price_label_coin",
+  "category": "Cards",
+  "group": "price_label",
+  "size_px": [
+   112,
+   36
+  ],
+  "nine_slice_px": [
+   40,
+   18,
+   18,
+   17
+  ],
+  "text_left_px": 40
+ },
+ {
+  "name": "price_label_gem",
+  "category": "Cards",
+  "group": "price_label",
+  "size_px": [
+   112,
+   36
+  ],
+  "nine_slice_px": [
+   40,
+   18,
+   18,
+   17
+  ],
+  "text_left_px": 40
+ },
+ {
+  "name": "price_label_cash",
+  "category": "Cards",
+  "group": "price_label",
+  "size_px": [
+   112,
+   36
+  ],
+  "nine_slice_px": [
+   18,
+   18,
+   18,
+   17
+  ],
+  "text_left_px": 16
+ },
+ {
+  "name": "lock_overlay",
+  "category": "Cards",
+  "group": "lock_overlay",
+  "size_px": [
+   88,
+   91
+  ],
+  "nine_slice_px": null,
+  "usage": "centre over any locked item"
+ },
+ {
+  "name": "avatar_placeholder",
+  "category": "Cards",
+  "group": "avatar_placeholder",
+  "size_px": [
+   96,
+   96
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "card_leaderboard_first",
+  "category": "Cards",
+  "group": "leaderboard",
+  "size_px": [
+   420,
+   64
+  ],
+  "nine_slice_px": [
+   110,
+   32,
+   40,
+   31
+  ],
+  "rank_center_px": [
+   32,
+   32
+  ],
+  "avatar_center_px": [
+   84,
+   32
+  ],
+  "text_left_px": 116
+ },
+ {
+  "name": "card_leaderboard_second",
+  "category": "Cards",
+  "group": "leaderboard",
+  "size_px": [
+   420,
+   64
+  ],
+  "nine_slice_px": [
+   110,
+   32,
+   40,
+   31
+  ],
+  "rank_center_px": [
+   32,
+   32
+  ],
+  "avatar_center_px": [
+   84,
+   32
+  ],
+  "text_left_px": 116
+ },
+ {
+  "name": "card_leaderboard_third",
+  "category": "Cards",
+  "group": "leaderboard",
+  "size_px": [
+   420,
+   64
+  ],
+  "nine_slice_px": [
+   110,
+   32,
+   40,
+   31
+  ],
+  "rank_center_px": [
+   32,
+   32
+  ],
+  "avatar_center_px": [
+   84,
+   32
+  ],
+  "text_left_px": 116
+ },
+ {
+  "name": "card_leaderboard_default",
+  "category": "Cards",
+  "group": "leaderboard",
+  "size_px": [
+   420,
+   64
+  ],
+  "nine_slice_px": [
+   110,
+   32,
+   40,
+   31
+  ],
+  "rank_center_px": [
+   32,
+   32
+  ],
+  "avatar_center_px": [
+   84,
+   32
+  ],
+  "text_left_px": 116
+ },
+ {
+  "name": "card_leaderboard_self",
+  "category": "Cards",
+  "group": "leaderboard",
+  "size_px": [
+   420,
+   64
+  ],
+  "nine_slice_px": [
+   110,
+   32,
+   40,
+   31
+  ],
+  "rank_center_px": [
+   32,
+   32
+  ],
+  "avatar_center_px": [
+   84,
+   32
+  ],
+  "text_left_px": 116
+ },
+ {
+  "name": "card_profile",
+  "category": "Cards",
+  "group": "profile",
+  "size_px": [
+   340,
+   132
+  ],
+  "nine_slice_px": null,
+  "avatar_center_px": [
+   64,
+   72
+  ]
+ }
+]

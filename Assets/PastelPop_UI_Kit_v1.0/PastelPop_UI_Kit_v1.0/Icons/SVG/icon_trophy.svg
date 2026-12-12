@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="620 1710 32 32">
+	<title>pp_icons</title>
+	<g id="x1_trophy">
+		<path id="x1_trophy--icon_trophy_1.outline" d="M629,1719 C629,1719 625.43,1717.84 624.5,1719 C623.46,1720.3 624.01,1722.67 625,1724 C626.24,1725.65 630.5,1727 630.5,1727" fill="none" stroke="#191919" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+		<path id="x1_trophy--icon_trophy_2.outline" d="M643,1719 C643,1719 646.57,1717.84 647.5,1719 C648.54,1720.3 647.99,1722.67 647,1724 C645.76,1725.65 641.5,1727 641.5,1727" fill="none" stroke="#191919" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+		<path id="x1_trophy--icon_trophy_3.fill" d="M633.5,1728.5 L638.5,1728.5 L638.5,1733.5 L633.5,1733.5 Z" fill="#ffdb9b"/>
+		<path id="x1_trophy--icon_trophy_3.outline" d="M633.5,1728.5 L638.5,1728.5 L638.5,1733.5 L633.5,1733.5 Z" fill="none" stroke="#191919" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+		<path id="x1_trophy--icon_trophy_4.fill" d="M628,1714 L644,1714 C644,1714 644.37,1720.34 643,1723 C641.55,1725.8 639.15,1729.5 636,1729.5 C632.85,1729.5 630.45,1725.8 629,1723 C627.63,1720.34 628,1714 628,1714 Z" fill="#ffdb9b"/>
+		<path id="x1_trophy--icon_trophy_4.outline" d="M628,1714 L644,1714 C644,1714 644.37,1720.34 643,1723 C641.55,1725.8 639.15,1729.5 636,1729.5 C632.85,1729.5 630.45,1725.8 629,1723 C627.63,1720.34 628,1714 628,1714 Z" fill="none" stroke="#191919" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+		<path id="x1_trophy--icon_trophy_5.fill" d="M629.5,1735 C629.5,1733.8 630.3,1733 631.5,1733 L640.5,1733 C641.7,1733 642.5,1733.8 642.5,1735 L642.5,1736.5 C642.5,1737.7 641.7,1738.5 640.5,1738.5 L631.5,1738.5 C630.3,1738.5 629.5,1737.7 629.5,1736.5 Z" fill="#e8b98f"/>
+		<path id="x1_trophy--icon_trophy_5.outline" d="M629.5,1735 C629.5,1733.8 630.3,1733 631.5,1733 L640.5,1733 C641.7,1733 642.5,1733.8 642.5,1735 L642.5,1736.5 C642.5,1737.7 641.7,1738.5 640.5,1738.5 L631.5,1738.5 C630.3,1738.5 629.5,1737.7 629.5,1736.5 Z" fill="none" stroke="#191919" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+	</g>
+</svg>

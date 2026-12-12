@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="48 1710 32 32">
+	<title>pp_icons</title>
+	<g id="x1_shop">
+		<path id="x1_shop--icon_shop_1.outline" d="M59,1722 C59,1722 58.61,1718.76 59.4,1717.5 C60.41,1715.88 62.09,1714 64,1714 C65.91,1714 67.59,1715.88 68.6,1717.5 C69.39,1718.76 69,1722 69,1722" fill="none" stroke="#191919" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+		<path id="x1_shop--icon_shop_2.fill" d="M53,1724.5 C53,1722.4 54.4,1721 56.5,1721 L71.5,1721 C73.6,1721 75,1722.4 75,1724.5 L75,1735.5 C75,1737.6 73.6,1739 71.5,1739 L56.5,1739 C54.4,1739 53,1737.6 53,1735.5 Z" fill="#ffc8a8"/>
+		<path id="x1_shop--icon_shop_2.outline" d="M53,1724.5 C53,1722.4 54.4,1721 56.5,1721 L71.5,1721 C73.6,1721 75,1722.4 75,1724.5 L75,1735.5 C75,1737.6 73.6,1739 71.5,1739 L56.5,1739 C54.4,1739 53,1737.6 53,1735.5 Z" fill="none" stroke="#191919" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+		<path id="x1_shop--icon_shop_3.outline" d="M53.5,1726 L74.5,1726" fill="none" stroke="#191919" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+	</g>
+</svg>

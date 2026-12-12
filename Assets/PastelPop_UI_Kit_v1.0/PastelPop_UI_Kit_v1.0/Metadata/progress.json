@@ -1,0 +1,1014 @@
+[
+ {
+  "name": "progress_track_20_9slice",
+  "category": "Progress",
+  "group": "linear",
+  "size_px": [
+   240,
+   20
+  ],
+  "nine_slice_px": [
+   10,
+   10,
+   10,
+   9
+  ]
+ },
+ {
+  "name": "progress_fill_yellow_20_9slice",
+  "category": "Progress",
+  "group": "linear",
+  "size_px": [
+   120,
+   20
+  ],
+  "nine_slice_px": [
+   10,
+   10,
+   10,
+   9
+  ]
+ },
+ {
+  "name": "progress_fill_mint_20_9slice",
+  "category": "Progress",
+  "group": "linear",
+  "size_px": [
+   120,
+   20
+  ],
+  "nine_slice_px": [
+   10,
+   10,
+   10,
+   9
+  ]
+ },
+ {
+  "name": "progress_fill_lavender_20_9slice",
+  "category": "Progress",
+  "group": "linear",
+  "size_px": [
+   120,
+   20
+  ],
+  "nine_slice_px": [
+   10,
+   10,
+   10,
+   9
+  ]
+ },
+ {
+  "name": "progress_fill_coral_20_9slice",
+  "category": "Progress",
+  "group": "linear",
+  "size_px": [
+   120,
+   20
+  ],
+  "nine_slice_px": [
+   10,
+   10,
+   10,
+   9
+  ]
+ },
+ {
+  "name": "progress_fill_peach_20_9slice",
+  "category": "Progress",
+  "group": "linear",
+  "size_px": [
+   120,
+   20
+  ],
+  "nine_slice_px": [
+   10,
+   10,
+   10,
+   9
+  ]
+ },
+ {
+  "name": "progress_fill_blue_20_9slice",
+  "category": "Progress",
+  "group": "linear",
+  "size_px": [
+   120,
+   20
+  ],
+  "nine_slice_px": [
+   10,
+   10,
+   10,
+   9
+  ]
+ },
+ {
+  "name": "progress_track_12_9slice",
+  "category": "Progress",
+  "group": "linear",
+  "size_px": [
+   240,
+   12
+  ],
+  "nine_slice_px": [
+   6,
+   6,
+   6,
+   5
+  ]
+ },
+ {
+  "name": "progress_fill_yellow_12_9slice",
+  "category": "Progress",
+  "group": "linear",
+  "size_px": [
+   120,
+   12
+  ],
+  "nine_slice_px": [
+   6,
+   6,
+   6,
+   5
+  ]
+ },
+ {
+  "name": "progress_fill_mint_12_9slice",
+  "category": "Progress",
+  "group": "linear",
+  "size_px": [
+   120,
+   12
+  ],
+  "nine_slice_px": [
+   6,
+   6,
+   6,
+   5
+  ]
+ },
+ {
+  "name": "progress_fill_lavender_12_9slice",
+  "category": "Progress",
+  "group": "linear",
+  "size_px": [
+   120,
+   12
+  ],
+  "nine_slice_px": [
+   6,
+   6,
+   6,
+   5
+  ]
+ },
+ {
+  "name": "progress_fill_coral_12_9slice",
+  "category": "Progress",
+  "group": "linear",
+  "size_px": [
+   120,
+   12
+  ],
+  "nine_slice_px": [
+   6,
+   6,
+   6,
+   5
+  ]
+ },
+ {
+  "name": "progress_fill_peach_12_9slice",
+  "category": "Progress",
+  "group": "linear",
+  "size_px": [
+   120,
+   12
+  ],
+  "nine_slice_px": [
+   6,
+   6,
+   6,
+   5
+  ]
+ },
+ {
+  "name": "progress_fill_blue_12_9slice",
+  "category": "Progress",
+  "group": "linear",
+  "size_px": [
+   120,
+   12
+  ],
+  "nine_slice_px": [
+   6,
+   6,
+   6,
+   5
+  ]
+ },
+ {
+  "name": "progress_fill_striped_9slice",
+  "category": "Progress",
+  "group": "linear",
+  "size_px": [
+   128,
+   20
+  ],
+  "nine_slice_px": [
+   10,
+   10,
+   10,
+   9
+  ],
+  "usage": "tile the middle horizontally; scroll UV for animation"
+ },
+ {
+  "name": "progress_segmented_track_5",
+  "category": "Progress",
+  "group": "segmented",
+  "size_px": [
+   260,
+   24
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "progress_segment_filled",
+  "category": "Progress",
+  "group": "segmented",
+  "size_px": [
+   48,
+   24
+  ],
+  "nine_slice_px": [
+   8,
+   12,
+   8,
+   11
+  ]
+ },
+ {
+  "name": "progress_segment_empty",
+  "category": "Progress",
+  "group": "segmented",
+  "size_px": [
+   48,
+   24
+  ],
+  "nine_slice_px": [
+   8,
+   12,
+   8,
+   11
+  ]
+ },
+ {
+  "name": "progress_segment_next",
+  "category": "Progress",
+  "group": "segmented",
+  "size_px": [
+   48,
+   24
+  ],
+  "nine_slice_px": [
+   8,
+   12,
+   8,
+   11
+  ]
+ },
+ {
+  "name": "progress_level_frame",
+  "category": "Progress",
+  "group": "level_progress",
+  "size_px": [
+   320,
+   52
+  ],
+  "nine_slice_px": [
+   52,
+   26,
+   52,
+   25
+  ],
+  "fill_area_px": [
+   50,
+   16,
+   220,
+   20
+  ],
+  "level_text_centers_px": [
+   [
+    26,
+    27
+   ],
+   [
+    294,
+    27
+   ]
+  ]
+ },
+ {
+  "name": "progress_unlock_frame",
+  "category": "Progress",
+  "group": "unlock_progress",
+  "size_px": [
+   300,
+   56
+  ],
+  "nine_slice_px": [
+   58,
+   28,
+   14,
+   27
+  ],
+  "fill_area_px": [
+   56,
+   18,
+   238,
+   20
+  ]
+ },
+ {
+  "name": "progress_ring_track",
+  "category": "Progress",
+  "group": "ring",
+  "size_px": [
+   80,
+   80
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "progress_ring_mint_010",
+  "category": "Progress",
+  "group": "ring",
+  "size_px": [
+   80,
+   80
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "progress_ring_mint_020",
+  "category": "Progress",
+  "group": "ring",
+  "size_px": [
+   80,
+   80
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "progress_ring_mint_030",
+  "category": "Progress",
+  "group": "ring",
+  "size_px": [
+   80,
+   80
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "progress_ring_mint_040",
+  "category": "Progress",
+  "group": "ring",
+  "size_px": [
+   80,
+   80
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "progress_ring_mint_050",
+  "category": "Progress",
+  "group": "ring",
+  "size_px": [
+   80,
+   80
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "progress_ring_mint_060",
+  "category": "Progress",
+  "group": "ring",
+  "size_px": [
+   80,
+   80
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "progress_ring_mint_070",
+  "category": "Progress",
+  "group": "ring",
+  "size_px": [
+   80,
+   80
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "progress_ring_mint_080",
+  "category": "Progress",
+  "group": "ring",
+  "size_px": [
+   80,
+   80
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "progress_ring_mint_090",
+  "category": "Progress",
+  "group": "ring",
+  "size_px": [
+   80,
+   80
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "progress_ring_mint_100",
+  "category": "Progress",
+  "group": "ring",
+  "size_px": [
+   80,
+   80
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "progress_ring_yellow_025",
+  "category": "Progress",
+  "group": "ring",
+  "size_px": [
+   80,
+   80
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "progress_ring_yellow_050",
+  "category": "Progress",
+  "group": "ring",
+  "size_px": [
+   80,
+   80
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "progress_ring_yellow_075",
+  "category": "Progress",
+  "group": "ring",
+  "size_px": [
+   80,
+   80
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "progress_ring_yellow_100",
+  "category": "Progress",
+  "group": "ring",
+  "size_px": [
+   80,
+   80
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "progress_ring_lavender_025",
+  "category": "Progress",
+  "group": "ring",
+  "size_px": [
+   80,
+   80
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "progress_ring_lavender_050",
+  "category": "Progress",
+  "group": "ring",
+  "size_px": [
+   80,
+   80
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "progress_ring_lavender_075",
+  "category": "Progress",
+  "group": "ring",
+  "size_px": [
+   80,
+   80
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "progress_ring_lavender_100",
+  "category": "Progress",
+  "group": "ring",
+  "size_px": [
+   80,
+   80
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "progress_ring_coral_025",
+  "category": "Progress",
+  "group": "ring",
+  "size_px": [
+   80,
+   80
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "progress_ring_coral_050",
+  "category": "Progress",
+  "group": "ring",
+  "size_px": [
+   80,
+   80
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "progress_ring_coral_075",
+  "category": "Progress",
+  "group": "ring",
+  "size_px": [
+   80,
+   80
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "progress_ring_coral_100",
+  "category": "Progress",
+  "group": "ring",
+  "size_px": [
+   80,
+   80
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "progress_ring_peach_025",
+  "category": "Progress",
+  "group": "ring",
+  "size_px": [
+   80,
+   80
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "progress_ring_peach_050",
+  "category": "Progress",
+  "group": "ring",
+  "size_px": [
+   80,
+   80
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "progress_ring_peach_075",
+  "category": "Progress",
+  "group": "ring",
+  "size_px": [
+   80,
+   80
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "progress_ring_peach_100",
+  "category": "Progress",
+  "group": "ring",
+  "size_px": [
+   80,
+   80
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "reward_node_locked",
+  "category": "Progress",
+  "group": "reward_track",
+  "size_px": [
+   64,
+   68
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "reward_node_available",
+  "category": "Progress",
+  "group": "reward_track",
+  "size_px": [
+   64,
+   68
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "reward_node_claimed",
+  "category": "Progress",
+  "group": "reward_track",
+  "size_px": [
+   64,
+   68
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "reward_node_current",
+  "category": "Progress",
+  "group": "reward_track",
+  "size_px": [
+   64,
+   68
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "reward_connector_done_9slice",
+  "category": "Progress",
+  "group": "reward_track",
+  "size_px": [
+   72,
+   12
+  ],
+  "nine_slice_px": [
+   4,
+   6,
+   4,
+   5
+  ]
+ },
+ {
+  "name": "reward_connector_todo_9slice",
+  "category": "Progress",
+  "group": "reward_track",
+  "size_px": [
+   72,
+   12
+  ],
+  "nine_slice_px": [
+   4,
+   6,
+   4,
+   5
+  ]
+ },
+ {
+  "name": "milestone_marker",
+  "category": "Progress",
+  "group": "milestone",
+  "size_px": [
+   40,
+   56
+  ],
+  "nine_slice_px": null,
+  "anchor_px": [
+   20,
+   55
+  ]
+ },
+ {
+  "name": "countdown_ticket",
+  "category": "Progress",
+  "group": "countdown",
+  "size_px": [
+   168,
+   52
+  ],
+  "nine_slice_px": [
+   52,
+   26,
+   24,
+   25
+  ],
+  "text_px": [
+   52,
+   2,
+   104,
+   48
+  ]
+ },
+ {
+  "name": "star_rating_0of3",
+  "category": "Progress",
+  "group": "star_rating",
+  "size_px": [
+   124,
+   44
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "star_rating_1of3",
+  "category": "Progress",
+  "group": "star_rating",
+  "size_px": [
+   124,
+   44
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "star_rating_2of3",
+  "category": "Progress",
+  "group": "star_rating",
+  "size_px": [
+   124,
+   44
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "star_rating_3of3",
+  "category": "Progress",
+  "group": "star_rating",
+  "size_px": [
+   124,
+   44
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "medal_gold",
+  "category": "Progress",
+  "group": "medal",
+  "size_px": [
+   64,
+   80
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "medal_silver",
+  "category": "Progress",
+  "group": "medal",
+  "size_px": [
+   64,
+   80
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "medal_bronze",
+  "category": "Progress",
+  "group": "medal",
+  "size_px": [
+   64,
+   80
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "trophy_badge",
+  "category": "Progress",
+  "group": "trophy",
+  "size_px": [
+   64,
+   64
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "rank_badge_1",
+  "category": "Progress",
+  "group": "rank",
+  "size_px": [
+   56,
+   64
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "rank_badge_2",
+  "category": "Progress",
+  "group": "rank",
+  "size_px": [
+   56,
+   64
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "rank_badge_3",
+  "category": "Progress",
+  "group": "rank",
+  "size_px": [
+   56,
+   64
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "rank_badge_4",
+  "category": "Progress",
+  "group": "rank",
+  "size_px": [
+   56,
+   64
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "rank_badge_5",
+  "category": "Progress",
+  "group": "rank",
+  "size_px": [
+   56,
+   64
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "rarity_badge_common",
+  "category": "Progress",
+  "group": "rarity",
+  "size_px": [
+   112,
+   30
+  ],
+  "nine_slice_px": [
+   32,
+   15,
+   15,
+   14
+  ],
+  "text_left_px": 34
+ },
+ {
+  "name": "rarity_badge_uncommon",
+  "category": "Progress",
+  "group": "rarity",
+  "size_px": [
+   112,
+   30
+  ],
+  "nine_slice_px": [
+   32,
+   15,
+   15,
+   14
+  ],
+  "text_left_px": 34
+ },
+ {
+  "name": "rarity_badge_rare",
+  "category": "Progress",
+  "group": "rarity",
+  "size_px": [
+   112,
+   30
+  ],
+  "nine_slice_px": [
+   32,
+   15,
+   15,
+   14
+  ],
+  "text_left_px": 34
+ },
+ {
+  "name": "rarity_badge_epic",
+  "category": "Progress",
+  "group": "rarity",
+  "size_px": [
+   112,
+   30
+  ],
+  "nine_slice_px": [
+   32,
+   15,
+   15,
+   14
+  ],
+  "text_left_px": 34
+ },
+ {
+  "name": "rarity_badge_legendary",
+  "category": "Progress",
+  "group": "rarity",
+  "size_px": [
+   112,
+   30
+  ],
+  "nine_slice_px": [
+   32,
+   15,
+   15,
+   14
+  ],
+  "text_left_px": 34
+ },
+ {
+  "name": "status_dot_online",
+  "category": "Progress",
+  "group": "status",
+  "size_px": [
+   18,
+   18
+  ],
+  "nine_slice_px": null,
+  "non_colour_cue": "glyph or shape"
+ },
+ {
+  "name": "status_dot_away",
+  "category": "Progress",
+  "group": "status",
+  "size_px": [
+   18,
+   18
+  ],
+  "nine_slice_px": null,
+  "non_colour_cue": "glyph or shape"
+ },
+ {
+  "name": "status_dot_busy",
+  "category": "Progress",
+  "group": "status",
+  "size_px": [
+   18,
+   18
+  ],
+  "nine_slice_px": null,
+  "non_colour_cue": "glyph or shape"
+ },
+ {
+  "name": "status_dot_offline",
+  "category": "Progress",
+  "group": "status",
+  "size_px": [
+   18,
+   18
+  ],
+  "nine_slice_px": null,
+  "non_colour_cue": "glyph or shape"
+ },
+ {
+  "name": "indicator_success",
+  "category": "Progress",
+  "group": "indicator",
+  "size_px": [
+   48,
+   51
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "indicator_warning",
+  "category": "Progress",
+  "group": "indicator",
+  "size_px": [
+   48,
+   51
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "indicator_error",
+  "category": "Progress",
+  "group": "indicator",
+  "size_px": [
+   48,
+   51
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "indicator_info",
+  "category": "Progress",
+  "group": "indicator",
+  "size_px": [
+   48,
+   51
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "indicator_completed",
+  "category": "Progress",
+  "group": "indicator",
+  "size_px": [
+   48,
+   51
+  ],
+  "nine_slice_px": null
+ }
+]

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="152 528 80 80">
+	<title>pp_progress</title>
+	<g id="g_ring_mint_1">
+		<g id="g_ring_mint_1_ti">
+			<path id="g_ring_mint_1_ti.outline" d="M192,535 C210.23,535 225,549.77 225,568 C225,586.23 210.23,601 192,601 C173.77,601 159,586.23 159,568 C159,549.77 173.77,535 192,535 Z" fill="none" stroke="#191919" stroke-width="14" stroke-linejoin="round" stroke-linecap="round"/>
+		</g>
+		<g id="g_ring_mint_1_t">
+			<path id="g_ring_mint_1_t.outline" d="M192,535 C210.23,535 225,549.77 225,568 C225,586.23 210.23,601 192,601 C173.77,601 159,586.23 159,568 C159,549.77 173.77,535 192,535 Z" fill="none" stroke="#fff9ed" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+		</g>
+		<g id="g_ring_mint_1_arc_0">
+			<path id="g_ring_mint_1_arc_0.outline" d="M192,535 L193.73,535.05 L195.45,535.18 L197.16,535.41 L198.86,535.72 L200.54,536.12 L202.2,536.62 L203.83,537.19 L205.42,537.85 L206.98,538.6 L208.5,539.42 L209.97,540.32 L211.4,541.3" fill="none" stroke="#191919" stroke-width="14" stroke-linejoin="round" stroke-linecap="round"/>
+		</g>
+		<g id="g_ring_mint_1_arc_1">
+			<path id="g_ring_mint_1_arc_1.outline" d="M192,535 L193.73,535.05 L195.45,535.18 L197.16,535.41 L198.86,535.72 L200.54,536.12 L202.2,536.62 L203.83,537.19 L205.42,537.85 L206.98,538.6 L208.5,539.42 L209.97,540.32 L211.4,541.3" fill="none" stroke="#83be9c" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+		</g>
+	</g>
+</svg>

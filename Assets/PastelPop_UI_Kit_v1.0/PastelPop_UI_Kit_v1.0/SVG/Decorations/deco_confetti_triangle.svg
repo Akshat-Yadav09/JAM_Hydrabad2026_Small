@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="278 1048 32 32">
+	<title>pp_decorations</title>
+	<g id="g_conf_triangle">
+		<g id="g_conf_triangle_s">
+			<path id="g_conf_triangle_s.fill" d="M292.25,1056.19 C293.3,1054.27 294.7,1054.27 295.75,1056.19 L303.37,1070.04 C304.35,1071.81 303.65,1073 301.62,1073 L286.38,1073 C284.35,1073 283.65,1071.81 284.63,1070.04 Z" fill="#83be9c"/>
+			<path id="g_conf_triangle_s.outline" d="M292.25,1056.19 C293.3,1054.27 294.7,1054.27 295.75,1056.19 L303.37,1070.04 C304.35,1071.81 303.65,1073 301.62,1073 L286.38,1073 C284.35,1073 283.65,1071.81 284.63,1070.04 Z" fill="none" stroke="#191919" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+		</g>
+	</g>
+</svg>

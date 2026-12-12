@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="360 764 80 80">
+	<title>pp_progress</title>
+	<g id="g_ring_coral_100">
+		<g id="g_ring_coral_100_ti">
+			<path id="g_ring_coral_100_ti.outline" d="M400,771 C418.23,771 433,785.77 433,804 C433,822.23 418.23,837 400,837 C381.77,837 367,822.23 367,804 C367,785.77 381.77,771 400,771 Z" fill="none" stroke="#191919" stroke-width="14" stroke-linejoin="round" stroke-linecap="round"/>
+		</g>
+		<g id="g_ring_coral_100_t">
+			<path id="g_ring_coral_100_t.outline" d="M400,771 C418.23,771 433,785.77 433,804 C433,822.23 418.23,837 400,837 C381.77,837 367,822.23 367,804 C367,785.77 381.77,771 400,771 Z" fill="none" stroke="#fff9ed" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+		</g>
+		<g id="g_ring_coral_100_ai">
+			<path id="g_ring_coral_100_ai.outline" d="M400,771 C418.23,771 433,785.77 433,804 C433,822.23 418.23,837 400,837 C381.77,837 367,822.23 367,804 C367,785.77 381.77,771 400,771 Z" fill="none" stroke="#191919" stroke-width="14" stroke-linejoin="round" stroke-linecap="round"/>
+		</g>
+		<g id="g_ring_coral_100_a">
+			<path id="g_ring_coral_100_a.outline" d="M400,771 C418.23,771 433,785.77 433,804 C433,822.23 418.23,837 400,837 C381.77,837 367,822.23 367,804 C367,785.77 381.77,771 400,771 Z" fill="none" stroke="#f48d93" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+		</g>
+		<g id="g_ring_coral_100_inner">
+			<path id="g_ring_coral_100_inner.outline" d="M400,776.5 C415.19,776.5 427.5,788.81 427.5,804 C427.5,819.19 415.19,831.5 400,831.5 C384.81,831.5 372.5,819.19 372.5,804 C372.5,788.81 384.81,776.5 400,776.5 Z" fill="none" stroke="#191919" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+		</g>
+	</g>
+</svg>

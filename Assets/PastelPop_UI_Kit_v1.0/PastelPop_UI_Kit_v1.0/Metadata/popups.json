@@ -1,0 +1,426 @@
+[
+ {
+  "name": "popup_achievement_unlocked",
+  "category": "Popups",
+  "group": "achievement_unlocked",
+  "size_px": [
+   320,
+   274
+  ],
+  "nine_slice_px": [
+   30,
+   110,
+   30,
+   30
+  ],
+  "title_y_px": 118,
+  "body_px": [
+   24,
+   140,
+   272,
+   70
+  ]
+ },
+ {
+  "name": "popup_level_up",
+  "category": "Popups",
+  "group": "level_up",
+  "size_px": [
+   320,
+   274
+  ],
+  "nine_slice_px": [
+   30,
+   110,
+   30,
+   30
+  ],
+  "title_y_px": 118,
+  "body_px": [
+   24,
+   140,
+   272,
+   70
+  ]
+ },
+ {
+  "name": "popup_reward_collected",
+  "category": "Popups",
+  "group": "reward_collected",
+  "size_px": [
+   320,
+   274
+  ],
+  "nine_slice_px": [
+   30,
+   110,
+   30,
+   30
+  ],
+  "title_y_px": 118,
+  "body_px": [
+   24,
+   140,
+   272,
+   70
+  ]
+ },
+ {
+  "name": "popup_purchase_confirm",
+  "category": "Popups",
+  "group": "purchase_confirm",
+  "size_px": [
+   320,
+   274
+  ],
+  "nine_slice_px": [
+   30,
+   110,
+   30,
+   30
+  ],
+  "title_y_px": 118,
+  "body_px": [
+   24,
+   140,
+   272,
+   70
+  ]
+ },
+ {
+  "name": "popup_item_unlocked",
+  "category": "Popups",
+  "group": "item_unlocked",
+  "size_px": [
+   320,
+   274
+  ],
+  "nine_slice_px": [
+   30,
+   110,
+   30,
+   30
+  ],
+  "title_y_px": 118,
+  "body_px": [
+   24,
+   140,
+   272,
+   70
+  ]
+ },
+ {
+  "name": "popup_insufficient_currency",
+  "category": "Popups",
+  "group": "insufficient_currency",
+  "size_px": [
+   320,
+   274
+  ],
+  "nine_slice_px": [
+   30,
+   110,
+   30,
+   30
+  ],
+  "title_y_px": 118,
+  "body_px": [
+   24,
+   140,
+   272,
+   70
+  ]
+ },
+ {
+  "name": "popup_connection_error",
+  "category": "Popups",
+  "group": "connection_error",
+  "size_px": [
+   320,
+   274
+  ],
+  "nine_slice_px": [
+   30,
+   110,
+   30,
+   30
+  ],
+  "title_y_px": 118,
+  "body_px": [
+   24,
+   140,
+   272,
+   70
+  ]
+ },
+ {
+  "name": "popup_info",
+  "category": "Popups",
+  "group": "info",
+  "size_px": [
+   320,
+   274
+  ],
+  "nine_slice_px": [
+   30,
+   110,
+   30,
+   30
+  ],
+  "title_y_px": 118,
+  "body_px": [
+   24,
+   140,
+   272,
+   70
+  ]
+ },
+ {
+  "name": "popup_warning",
+  "category": "Popups",
+  "group": "warning",
+  "size_px": [
+   320,
+   274
+  ],
+  "nine_slice_px": [
+   30,
+   110,
+   30,
+   30
+  ],
+  "title_y_px": 118,
+  "body_px": [
+   24,
+   140,
+   272,
+   70
+  ]
+ },
+ {
+  "name": "popup_daily_reward",
+  "category": "Popups",
+  "group": "daily_reward",
+  "size_px": [
+   320,
+   274
+  ],
+  "nine_slice_px": [
+   30,
+   110,
+   30,
+   30
+  ],
+  "title_y_px": 118,
+  "body_px": [
+   24,
+   140,
+   272,
+   70
+  ]
+ },
+ {
+  "name": "toast_default",
+  "category": "Popups",
+  "group": "toast",
+  "size_px": [
+   332,
+   76
+  ],
+  "nine_slice_px": [
+   36,
+   36,
+   36,
+   39
+  ],
+  "text_left_px": 24
+ },
+ {
+  "name": "toast_success",
+  "category": "Popups",
+  "group": "toast",
+  "size_px": [
+   332,
+   76
+  ],
+  "nine_slice_px": [
+   72,
+   36,
+   36,
+   39
+  ],
+  "text_left_px": 72
+ },
+ {
+  "name": "toast_error",
+  "category": "Popups",
+  "group": "toast",
+  "size_px": [
+   332,
+   76
+  ],
+  "nine_slice_px": [
+   72,
+   36,
+   36,
+   39
+  ],
+  "text_left_px": 72
+ },
+ {
+  "name": "toast_warning",
+  "category": "Popups",
+  "group": "toast",
+  "size_px": [
+   332,
+   76
+  ],
+  "nine_slice_px": [
+   72,
+   36,
+   36,
+   39
+  ],
+  "text_left_px": 72
+ },
+ {
+  "name": "toast_info",
+  "category": "Popups",
+  "group": "toast",
+  "size_px": [
+   332,
+   76
+  ],
+  "nine_slice_px": [
+   72,
+   36,
+   36,
+   39
+  ],
+  "text_left_px": 72
+ },
+ {
+  "name": "toast_achievement",
+  "category": "Popups",
+  "group": "toast",
+  "size_px": [
+   332,
+   76
+  ],
+  "nine_slice_px": [
+   72,
+   36,
+   36,
+   39
+  ],
+  "text_left_px": 72
+ },
+ {
+  "name": "toast_new_item",
+  "category": "Popups",
+  "group": "toast",
+  "size_px": [
+   332,
+   76
+  ],
+  "nine_slice_px": [
+   72,
+   36,
+   36,
+   39
+  ],
+  "text_left_px": 72
+ },
+ {
+  "name": "speech_bubble_left",
+  "category": "Popups",
+  "group": "speech_bubble",
+  "size_px": [
+   240,
+   140
+  ],
+  "nine_slice_px": null,
+  "text_px": [
+   20,
+   16,
+   200,
+   80
+  ]
+ },
+ {
+  "name": "speech_bubble_right",
+  "category": "Popups",
+  "group": "speech_bubble",
+  "size_px": [
+   240,
+   140
+  ],
+  "nine_slice_px": null,
+  "text_px": [
+   20,
+   16,
+   200,
+   80
+  ]
+ },
+ {
+  "name": "speech_bubble_thought",
+  "category": "Popups",
+  "group": "speech_bubble",
+  "size_px": [
+   220,
+   142
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "tutorial_pointer",
+  "category": "Popups",
+  "group": "tutorial_pointer",
+  "size_px": [
+   120,
+   120
+  ],
+  "nine_slice_px": null,
+  "hotspot_px": [
+   36,
+   36
+  ]
+ },
+ {
+  "name": "overlay_loading_panel",
+  "category": "Popups",
+  "group": "loading_overlay",
+  "size_px": [
+   220,
+   168
+  ],
+  "nine_slice_px": null,
+  "text_center_px": [
+   108,
+   130
+  ],
+  "usage": "place over overlay_dim; rotate spinner_40 or use this static frame"
+ },
+ {
+  "name": "overlay_success_burst",
+  "category": "Popups",
+  "group": "success_overlay",
+  "size_px": [
+   200,
+   200
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "reward_rays",
+  "category": "Popups",
+  "group": "reward_rays",
+  "size_px": [
+   320,
+   320
+  ],
+  "nine_slice_px": null,
+  "usage": "rotate slowly behind a reward"
+ }
+]

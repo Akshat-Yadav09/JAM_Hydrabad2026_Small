@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="488 764 80 80">
+	<title>pp_progress</title>
+	<g id="g_ring_peach_25">
+		<g id="g_ring_peach_25_ti">
+			<path id="g_ring_peach_25_ti.outline" d="M528,771 C546.23,771 561,785.77 561,804 C561,822.23 546.23,837 528,837 C509.77,837 495,822.23 495,804 C495,785.77 509.77,771 528,771 Z" fill="none" stroke="#191919" stroke-width="14" stroke-linejoin="round" stroke-linecap="round"/>
+		</g>
+		<g id="g_ring_peach_25_t">
+			<path id="g_ring_peach_25_t.outline" d="M528,771 C546.23,771 561,785.77 561,804 C561,822.23 546.23,837 528,837 C509.77,837 495,822.23 495,804 C495,785.77 509.77,771 528,771 Z" fill="none" stroke="#fff9ed" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+		</g>
+		<g id="g_ring_peach_25_arc_0">
+			<path id="g_ring_peach_25_arc_0.outline" d="M528,771 L529.73,771.05 L531.45,771.18 L533.16,771.41 L534.86,771.72 L536.54,772.12 L538.2,772.62 L539.83,773.19 L541.42,773.85 L542.98,774.6 L544.5,775.42 L545.97,776.32 L547.4,777.3 L548.77,778.35 L550.08,779.48 L551.33,780.67 L552.52,781.92 L553.65,783.23 L554.7,784.6 L555.68,786.03 L556.58,787.5 L557.4,789.02 L558.15,790.58 L558.81,792.17 L559.38,793.8 L559.88,795.46 L560.28,797.14 L560.59,798.84 L560.82,800.55 L560.95,802.27 L561,804" fill="none" stroke="#191919" stroke-width="14" stroke-linejoin="round" stroke-linecap="round"/>
+		</g>
+		<g id="g_ring_peach_25_arc_1">
+			<path id="g_ring_peach_25_arc_1.outline" d="M528,771 L529.73,771.05 L531.45,771.18 L533.16,771.41 L534.86,771.72 L536.54,772.12 L538.2,772.62 L539.83,773.19 L541.42,773.85 L542.98,774.6 L544.5,775.42 L545.97,776.32 L547.4,777.3 L548.77,778.35 L550.08,779.48 L551.33,780.67 L552.52,781.92 L553.65,783.23 L554.7,784.6 L555.68,786.03 L556.58,787.5 L557.4,789.02 L558.15,790.58 L558.81,792.17 L559.38,793.8 L559.88,795.46 L560.28,797.14 L560.59,798.84 L560.82,800.55 L560.95,802.27 L561,804" fill="none" stroke="#ffc8a8" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+		</g>
+	</g>
+</svg>

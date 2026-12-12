@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="136" height="52" viewBox="368 658 136 52">
+	<title>pp_forms</title>
+	<g id="g_input_number_disabled">
+		<g id="g_input_number_disabled_f1">
+			<path id="g_input_number_disabled_f1.fill" d="M372,674 C372,666.8 376.8,662 384,662 L488,662 C495.2,662 500,666.8 500,674 L500,694 C500,701.2 495.2,706 488,706 L384,706 C376.8,706 372,701.2 372,694 Z" fill="#ededed"/>
+			<path id="g_input_number_disabled_f1.outline" d="M491.39,662.39 L494.31,663.51 L496.7,665.3 L498.49,667.69 L499.61,670.61 L500,674 L500,694 L499.61,697.39 L498.49,700.31 L496.7,702.7 L494.31,704.49 L491.39,705.61 L488,706 L384,706 L380.61,705.61 L377.69,704.49 L375.3,702.7 L373.51,700.31 L372.39,697.39 L372,694 L372,674 L372.39,670.61 L373.51,667.69 L375.3,665.3 L377.69,663.51 L380.61,662.39 L384,662 L488,662 Z M384.11,664 L381.09,664.35 L378.67,665.28 L376.73,666.73 L375.28,668.67 L374.35,671.09 L374,674.11 L374,693.89 L374.35,696.91 L375.28,699.33 L376.73,701.27 L378.67,702.72 L381.09,703.65 L384.11,704 L487.89,704 L490.91,703.65 L493.33,702.72 L495.27,701.27 L496.72,699.33 L497.65,696.91 L498,693.89 L498,674.11 L497.65,671.09 L496.72,668.67 L495.27,666.73 L493.33,665.28 L490.91,664.35 L487.89,664 Z" fill="#a6a6a6"/>
+		</g>
+		<g id="g_input_number_disabled_n_d1">
+			<path id="g_input_number_disabled_n_d1.outline" d="M464,664 L464,704" fill="none" stroke="#191919" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+		</g>
+		<g id="g_input_number_disabled_n_m2">
+			<path id="g_input_number_disabled_n_m2.outline" d="M465,684 L498,684" fill="none" stroke="#191919" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+		</g>
+		<g id="g_input_number_disabled_n_u3">
+			<path id="g_input_number_disabled_n_u3.outline" d="M476,676 L482,671 L488,676" fill="none" stroke="#191919" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+		</g>
+		<g id="g_input_number_disabled_n_dn4">
+			<path id="g_input_number_disabled_n_dn4.outline" d="M476,692 L482,697 L488,692" fill="none" stroke="#191919" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+		</g>
+	</g>
+</svg>

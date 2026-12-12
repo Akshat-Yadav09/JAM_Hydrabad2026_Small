@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="495 914 36 36">
+	<title>pp_forms</title>
+	<g id="g_cb_disabled_on">
+		<g id="g_cb_disabled_on_f">
+			<path id="g_cb_disabled_on_f.fill" d="M499,926 C499,921.2 502.2,918 507,918 L519,918 C523.8,918 527,921.2 527,926 L527,938 C527,942.8 523.8,946 519,946 L507,946 C502.2,946 499,942.8 499,938 Z" fill="#ededed"/>
+			<path id="g_cb_disabled_on_f.outline" d="M522.28,918.58 L524.8,920.2 L526.42,922.72 L527,926 L527,938 L526.42,941.28 L524.8,943.8 L522.28,945.42 L519,946 L507,946 L503.73,945.42 L501.2,943.8 L499.58,941.28 L499,938 L499,926 L499.58,922.72 L501.2,920.2 L503.73,918.58 L507,918 L519,918 Z M507.17,920 L504.47,920.48 L502.65,921.65 L501.48,923.47 L501,926.17 L501,937.83 L501.48,940.53 L502.65,942.35 L504.47,943.52 L507.17,944 L518.83,944 L521.53,943.52 L523.35,942.35 L524.52,940.53 L525,937.83 L525,926.17 L524.52,923.47 L523.35,921.65 L521.53,920.48 L518.83,920 Z" fill="#a6a6a6"/>
+		</g>
+		<g id="g_cb_disabled_on_t">
+			<path id="g_cb_disabled_on_t.outline" d="M506,932.5 L511,937.5 L520,926.5" fill="none" stroke="#a6a6a6" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+		</g>
+	</g>
+</svg>

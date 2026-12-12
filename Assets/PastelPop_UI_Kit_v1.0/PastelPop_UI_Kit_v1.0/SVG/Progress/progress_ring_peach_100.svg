@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="800 764 80 80">
+	<title>pp_progress</title>
+	<g id="g_ring_peach_100">
+		<g id="g_ring_peach_100_ti">
+			<path id="g_ring_peach_100_ti.outline" d="M840,771 C858.23,771 873,785.77 873,804 C873,822.23 858.23,837 840,837 C821.77,837 807,822.23 807,804 C807,785.77 821.77,771 840,771 Z" fill="none" stroke="#191919" stroke-width="14" stroke-linejoin="round" stroke-linecap="round"/>
+		</g>
+		<g id="g_ring_peach_100_t">
+			<path id="g_ring_peach_100_t.outline" d="M840,771 C858.23,771 873,785.77 873,804 C873,822.23 858.23,837 840,837 C821.77,837 807,822.23 807,804 C807,785.77 821.77,771 840,771 Z" fill="none" stroke="#fff9ed" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+		</g>
+		<g id="g_ring_peach_100_ai">
+			<path id="g_ring_peach_100_ai.outline" d="M840,771 C858.23,771 873,785.77 873,804 C873,822.23 858.23,837 840,837 C821.77,837 807,822.23 807,804 C807,785.77 821.77,771 840,771 Z" fill="none" stroke="#191919" stroke-width="14" stroke-linejoin="round" stroke-linecap="round"/>
+		</g>
+		<g id="g_ring_peach_100_a">
+			<path id="g_ring_peach_100_a.outline" d="M840,771 C858.23,771 873,785.77 873,804 C873,822.23 858.23,837 840,837 C821.77,837 807,822.23 807,804 C807,785.77 821.77,771 840,771 Z" fill="none" stroke="#ffc8a8" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+		</g>
+		<g id="g_ring_peach_100_inner">
+			<path id="g_ring_peach_100_inner.outline" d="M840,776.5 C855.19,776.5 867.5,788.81 867.5,804 C867.5,819.19 855.19,831.5 840,831.5 C824.81,831.5 812.5,819.19 812.5,804 C812.5,788.81 824.81,776.5 840,776.5 Z" fill="none" stroke="#191919" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+		</g>
+	</g>
+</svg>

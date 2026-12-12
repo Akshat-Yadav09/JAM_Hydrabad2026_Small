@@ -1,0 +1,1463 @@
+[
+ {
+  "name": "input_text_default",
+  "category": "Forms",
+  "group": "input_text",
+  "size_px": [
+   288,
+   52
+  ],
+  "nine_slice_px": [
+   16,
+   26,
+   16,
+   25
+  ],
+  "text_left_px": 18,
+  "text_right_px": 18
+ },
+ {
+  "name": "input_text_hover",
+  "category": "Forms",
+  "group": "input_text",
+  "size_px": [
+   288,
+   52
+  ],
+  "nine_slice_px": [
+   16,
+   26,
+   16,
+   25
+  ],
+  "text_left_px": 18,
+  "text_right_px": 18
+ },
+ {
+  "name": "input_text_focused",
+  "category": "Forms",
+  "group": "input_text",
+  "size_px": [
+   288,
+   52
+  ],
+  "nine_slice_px": [
+   16,
+   26,
+   16,
+   25
+  ],
+  "text_left_px": 18,
+  "text_right_px": 18
+ },
+ {
+  "name": "input_text_disabled",
+  "category": "Forms",
+  "group": "input_text",
+  "size_px": [
+   288,
+   52
+  ],
+  "nine_slice_px": [
+   16,
+   26,
+   16,
+   25
+  ],
+  "text_left_px": 18,
+  "text_right_px": 18
+ },
+ {
+  "name": "input_text_error",
+  "category": "Forms",
+  "group": "input_text",
+  "size_px": [
+   288,
+   52
+  ],
+  "nine_slice_px": [
+   16,
+   26,
+   48,
+   25
+  ],
+  "text_left_px": 18,
+  "text_right_px": 48
+ },
+ {
+  "name": "input_text_success",
+  "category": "Forms",
+  "group": "input_text",
+  "size_px": [
+   288,
+   52
+  ],
+  "nine_slice_px": [
+   16,
+   26,
+   48,
+   25
+  ],
+  "text_left_px": 18,
+  "text_right_px": 48
+ },
+ {
+  "name": "input_search_default",
+  "category": "Forms",
+  "group": "input_search",
+  "size_px": [
+   288,
+   52
+  ],
+  "nine_slice_px": [
+   58,
+   26,
+   26,
+   25
+  ],
+  "text_left_px": 48,
+  "text_right_px": 18
+ },
+ {
+  "name": "input_search_focused",
+  "category": "Forms",
+  "group": "input_search",
+  "size_px": [
+   288,
+   52
+  ],
+  "nine_slice_px": [
+   58,
+   26,
+   26,
+   25
+  ],
+  "text_left_px": 48,
+  "text_right_px": 18
+ },
+ {
+  "name": "input_search_disabled",
+  "category": "Forms",
+  "group": "input_search",
+  "size_px": [
+   288,
+   52
+  ],
+  "nine_slice_px": [
+   58,
+   26,
+   26,
+   25
+  ],
+  "text_left_px": 48,
+  "text_right_px": 18
+ },
+ {
+  "name": "textarea_default",
+  "category": "Forms",
+  "group": "textarea",
+  "size_px": [
+   288,
+   128
+  ],
+  "nine_slice_px": [
+   18,
+   64,
+   18,
+   63
+  ],
+  "text_left_px": 18,
+  "text_right_px": 18
+ },
+ {
+  "name": "textarea_focused",
+  "category": "Forms",
+  "group": "textarea",
+  "size_px": [
+   288,
+   128
+  ],
+  "nine_slice_px": [
+   18,
+   64,
+   18,
+   63
+  ],
+  "text_left_px": 18,
+  "text_right_px": 18
+ },
+ {
+  "name": "textarea_disabled",
+  "category": "Forms",
+  "group": "textarea",
+  "size_px": [
+   288,
+   128
+  ],
+  "nine_slice_px": [
+   18,
+   64,
+   18,
+   63
+  ],
+  "text_left_px": 18,
+  "text_right_px": 18
+ },
+ {
+  "name": "input_number_default",
+  "category": "Forms",
+  "group": "input_number",
+  "size_px": [
+   136,
+   52
+  ],
+  "nine_slice_px": null,
+  "text_left_px": 18,
+  "text_right_px": 18
+ },
+ {
+  "name": "input_number_focused",
+  "category": "Forms",
+  "group": "input_number",
+  "size_px": [
+   136,
+   52
+  ],
+  "nine_slice_px": null,
+  "text_left_px": 18,
+  "text_right_px": 18
+ },
+ {
+  "name": "input_number_disabled",
+  "category": "Forms",
+  "group": "input_number",
+  "size_px": [
+   136,
+   52
+  ],
+  "nine_slice_px": null,
+  "text_left_px": 18,
+  "text_right_px": 18
+ },
+ {
+  "name": "form_message_error",
+  "category": "Forms",
+  "group": "validation",
+  "size_px": [
+   300,
+   36
+  ],
+  "nine_slice_px": [
+   40,
+   18,
+   18,
+   17
+  ],
+  "text_left_px": 38
+ },
+ {
+  "name": "form_message_success",
+  "category": "Forms",
+  "group": "validation",
+  "size_px": [
+   300,
+   36
+  ],
+  "nine_slice_px": [
+   40,
+   18,
+   18,
+   17
+  ],
+  "text_left_px": 38
+ },
+ {
+  "name": "form_message_warning",
+  "category": "Forms",
+  "group": "validation",
+  "size_px": [
+   300,
+   36
+  ],
+  "nine_slice_px": [
+   40,
+   18,
+   18,
+   17
+  ],
+  "text_left_px": 38
+ },
+ {
+  "name": "form_message_info",
+  "category": "Forms",
+  "group": "validation",
+  "size_px": [
+   300,
+   36
+  ],
+  "nine_slice_px": [
+   40,
+   18,
+   18,
+   17
+  ],
+  "text_left_px": 38
+ },
+ {
+  "name": "checkbox_off",
+  "category": "Forms",
+  "group": "checkbox",
+  "size_px": [
+   36,
+   36
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "checkbox_on",
+  "category": "Forms",
+  "group": "checkbox",
+  "size_px": [
+   36,
+   36
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "checkbox_indeterminate",
+  "category": "Forms",
+  "group": "checkbox",
+  "size_px": [
+   36,
+   36
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "checkbox_disabled_off",
+  "category": "Forms",
+  "group": "checkbox",
+  "size_px": [
+   36,
+   36
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "checkbox_disabled_on",
+  "category": "Forms",
+  "group": "checkbox",
+  "size_px": [
+   36,
+   36
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "checkbox_focused_off",
+  "category": "Forms",
+  "group": "checkbox",
+  "size_px": [
+   36,
+   36
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "checkbox_focused_on",
+  "category": "Forms",
+  "group": "checkbox",
+  "size_px": [
+   36,
+   36
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "radio_off",
+  "category": "Forms",
+  "group": "radio",
+  "size_px": [
+   36,
+   36
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "radio_on",
+  "category": "Forms",
+  "group": "radio",
+  "size_px": [
+   36,
+   36
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "radio_disabled_off",
+  "category": "Forms",
+  "group": "radio",
+  "size_px": [
+   36,
+   36
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "radio_disabled_on",
+  "category": "Forms",
+  "group": "radio",
+  "size_px": [
+   36,
+   36
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "radio_focused_on",
+  "category": "Forms",
+  "group": "radio",
+  "size_px": [
+   36,
+   36
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "toggle_off",
+  "category": "Forms",
+  "group": "toggle",
+  "size_px": [
+   64,
+   40
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "toggle_on",
+  "category": "Forms",
+  "group": "toggle",
+  "size_px": [
+   64,
+   40
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "toggle_disabled_off",
+  "category": "Forms",
+  "group": "toggle",
+  "size_px": [
+   64,
+   40
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "toggle_disabled_on",
+  "category": "Forms",
+  "group": "toggle",
+  "size_px": [
+   64,
+   40
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "toggle_focused_on",
+  "category": "Forms",
+  "group": "toggle",
+  "size_px": [
+   64,
+   40
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "dropdown_default",
+  "category": "Forms",
+  "group": "dropdown",
+  "size_px": [
+   248,
+   52
+  ],
+  "nine_slice_px": [
+   16,
+   26,
+   48,
+   25
+  ],
+  "text_left_px": 18,
+  "text_right_px": 48
+ },
+ {
+  "name": "dropdown_hover",
+  "category": "Forms",
+  "group": "dropdown",
+  "size_px": [
+   248,
+   52
+  ],
+  "nine_slice_px": [
+   16,
+   26,
+   48,
+   25
+  ],
+  "text_left_px": 18,
+  "text_right_px": 48
+ },
+ {
+  "name": "dropdown_focused",
+  "category": "Forms",
+  "group": "dropdown",
+  "size_px": [
+   248,
+   52
+  ],
+  "nine_slice_px": [
+   16,
+   26,
+   48,
+   25
+  ],
+  "text_left_px": 18,
+  "text_right_px": 48
+ },
+ {
+  "name": "dropdown_disabled",
+  "category": "Forms",
+  "group": "dropdown",
+  "size_px": [
+   248,
+   52
+  ],
+  "nine_slice_px": [
+   16,
+   26,
+   48,
+   25
+  ],
+  "text_left_px": 18,
+  "text_right_px": 48
+ },
+ {
+  "name": "dropdown_open",
+  "category": "Forms",
+  "group": "dropdown",
+  "size_px": [
+   248,
+   52
+  ],
+  "nine_slice_px": [
+   16,
+   26,
+   48,
+   25
+  ],
+  "text_left_px": 18,
+  "text_right_px": 48
+ },
+ {
+  "name": "dropdown_list_panel_9slice",
+  "category": "Forms",
+  "group": "dropdown",
+  "size_px": [
+   248,
+   188
+  ],
+  "nine_slice_px": [
+   16,
+   16,
+   16,
+   16
+  ]
+ },
+ {
+  "name": "dropdown_item_hover",
+  "category": "Forms",
+  "group": "dropdown",
+  "size_px": [
+   232,
+   40
+  ],
+  "nine_slice_px": [
+   12,
+   20,
+   12,
+   19
+  ]
+ },
+ {
+  "name": "dropdown_item_selected",
+  "category": "Forms",
+  "group": "dropdown",
+  "size_px": [
+   232,
+   40
+  ],
+  "nine_slice_px": [
+   12,
+   20,
+   40,
+   19
+  ]
+ },
+ {
+  "name": "select_default",
+  "category": "Forms",
+  "group": "select",
+  "size_px": [
+   248,
+   52
+  ],
+  "nine_slice_px": [
+   26,
+   26,
+   26,
+   25
+  ],
+  "text_left_px": 18,
+  "text_right_px": 18
+ },
+ {
+  "name": "select_disabled",
+  "category": "Forms",
+  "group": "select",
+  "size_px": [
+   248,
+   52
+  ],
+  "nine_slice_px": [
+   26,
+   26,
+   26,
+   25
+  ],
+  "text_left_px": 18,
+  "text_right_px": 18
+ },
+ {
+  "name": "stepper_minus_default",
+  "category": "Forms",
+  "group": "stepper",
+  "size_px": [
+   44,
+   47
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "stepper_minus_pressed",
+  "category": "Forms",
+  "group": "stepper",
+  "size_px": [
+   44,
+   47
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "stepper_minus_disabled",
+  "category": "Forms",
+  "group": "stepper",
+  "size_px": [
+   44,
+   47
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "stepper_plus_default",
+  "category": "Forms",
+  "group": "stepper",
+  "size_px": [
+   44,
+   47
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "stepper_plus_pressed",
+  "category": "Forms",
+  "group": "stepper",
+  "size_px": [
+   44,
+   47
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "stepper_plus_disabled",
+  "category": "Forms",
+  "group": "stepper",
+  "size_px": [
+   44,
+   47
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "stepper_field_9slice",
+  "category": "Forms",
+  "group": "stepper",
+  "size_px": [
+   80,
+   44
+  ],
+  "nine_slice_px": [
+   14,
+   22,
+   14,
+   21
+  ]
+ },
+ {
+  "name": "segmented_track_9slice",
+  "category": "Forms",
+  "group": "segmented",
+  "size_px": [
+   312,
+   52
+  ],
+  "nine_slice_px": [
+   26,
+   26,
+   26,
+   25
+  ]
+ },
+ {
+  "name": "segment_selected",
+  "category": "Forms",
+  "group": "segmented",
+  "size_px": [
+   100,
+   43
+  ],
+  "nine_slice_px": [
+   20,
+   20,
+   20,
+   22
+  ]
+ },
+ {
+  "name": "segment_hover",
+  "category": "Forms",
+  "group": "segmented",
+  "size_px": [
+   100,
+   43
+  ],
+  "nine_slice_px": [
+   20,
+   20,
+   20,
+   22
+  ]
+ },
+ {
+  "name": "tab_default",
+  "category": "Forms",
+  "group": "tab",
+  "size_px": [
+   128,
+   44
+  ],
+  "nine_slice_px": [
+   16,
+   22,
+   16,
+   21
+  ]
+ },
+ {
+  "name": "tab_hover",
+  "category": "Forms",
+  "group": "tab",
+  "size_px": [
+   128,
+   44
+  ],
+  "nine_slice_px": [
+   16,
+   22,
+   16,
+   21
+  ]
+ },
+ {
+  "name": "tab_selected",
+  "category": "Forms",
+  "group": "tab",
+  "size_px": [
+   128,
+   44
+  ],
+  "nine_slice_px": [
+   16,
+   22,
+   16,
+   21
+  ]
+ },
+ {
+  "name": "tab_disabled",
+  "category": "Forms",
+  "group": "tab",
+  "size_px": [
+   128,
+   44
+  ],
+  "nine_slice_px": [
+   16,
+   22,
+   16,
+   21
+  ]
+ },
+ {
+  "name": "slider_track_9slice",
+  "category": "Forms",
+  "group": "slider",
+  "size_px": [
+   240,
+   12
+  ],
+  "nine_slice_px": [
+   6,
+   6,
+   6,
+   5
+  ]
+ },
+ {
+  "name": "slider_fill_yellow_9slice",
+  "category": "Forms",
+  "group": "slider",
+  "size_px": [
+   120,
+   12
+  ],
+  "nine_slice_px": [
+   6,
+   6,
+   6,
+   5
+  ]
+ },
+ {
+  "name": "slider_fill_mint_9slice",
+  "category": "Forms",
+  "group": "slider",
+  "size_px": [
+   120,
+   12
+  ],
+  "nine_slice_px": [
+   6,
+   6,
+   6,
+   5
+  ]
+ },
+ {
+  "name": "slider_fill_lavender_9slice",
+  "category": "Forms",
+  "group": "slider",
+  "size_px": [
+   120,
+   12
+  ],
+  "nine_slice_px": [
+   6,
+   6,
+   6,
+   5
+  ]
+ },
+ {
+  "name": "slider_fill_coral_9slice",
+  "category": "Forms",
+  "group": "slider",
+  "size_px": [
+   120,
+   12
+  ],
+  "nine_slice_px": [
+   6,
+   6,
+   6,
+   5
+  ]
+ },
+ {
+  "name": "slider_fill_peach_9slice",
+  "category": "Forms",
+  "group": "slider",
+  "size_px": [
+   120,
+   12
+  ],
+  "nine_slice_px": [
+   6,
+   6,
+   6,
+   5
+  ]
+ },
+ {
+  "name": "slider_fill_blue_9slice",
+  "category": "Forms",
+  "group": "slider",
+  "size_px": [
+   120,
+   12
+  ],
+  "nine_slice_px": [
+   6,
+   6,
+   6,
+   5
+  ]
+ },
+ {
+  "name": "slider_handle_default",
+  "category": "Forms",
+  "group": "slider",
+  "size_px": [
+   36,
+   39
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "slider_handle_hover",
+  "category": "Forms",
+  "group": "slider",
+  "size_px": [
+   36,
+   39
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "slider_handle_pressed",
+  "category": "Forms",
+  "group": "slider",
+  "size_px": [
+   36,
+   39
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "slider_handle_disabled",
+  "category": "Forms",
+  "group": "slider",
+  "size_px": [
+   36,
+   39
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "slider_handle_focused",
+  "category": "Forms",
+  "group": "slider",
+  "size_px": [
+   36,
+   39
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "volume_control_bg_9slice",
+  "category": "Forms",
+  "group": "volume",
+  "size_px": [
+   320,
+   56
+  ],
+  "nine_slice_px": [
+   60,
+   28,
+   28,
+   27
+  ],
+  "slider_area_px": [
+   60,
+   22,
+   240,
+   12
+  ]
+ },
+ {
+  "name": "scrollbar_track_v_9slice",
+  "category": "Forms",
+  "group": "scrollbar",
+  "size_px": [
+   14,
+   200
+  ],
+  "nine_slice_px": [
+   7,
+   7,
+   7,
+   7
+  ]
+ },
+ {
+  "name": "scrollbar_thumb_v_default_9slice",
+  "category": "Forms",
+  "group": "scrollbar",
+  "size_px": [
+   14,
+   64
+  ],
+  "nine_slice_px": [
+   7,
+   7,
+   7,
+   7
+  ]
+ },
+ {
+  "name": "scrollbar_thumb_v_hover_9slice",
+  "category": "Forms",
+  "group": "scrollbar",
+  "size_px": [
+   14,
+   64
+  ],
+  "nine_slice_px": [
+   7,
+   7,
+   7,
+   7
+  ]
+ },
+ {
+  "name": "scrollbar_thumb_v_pressed_9slice",
+  "category": "Forms",
+  "group": "scrollbar",
+  "size_px": [
+   14,
+   64
+  ],
+  "nine_slice_px": [
+   7,
+   7,
+   7,
+   7
+  ]
+ },
+ {
+  "name": "scrollbar_track_h_9slice",
+  "category": "Forms",
+  "group": "scrollbar",
+  "size_px": [
+   200,
+   14
+  ],
+  "nine_slice_px": [
+   7,
+   7,
+   7,
+   7
+  ]
+ },
+ {
+  "name": "scrollbar_thumb_h_default_9slice",
+  "category": "Forms",
+  "group": "scrollbar",
+  "size_px": [
+   64,
+   14
+  ],
+  "nine_slice_px": [
+   7,
+   7,
+   7,
+   7
+  ]
+ },
+ {
+  "name": "scrollbar_thumb_h_hover_9slice",
+  "category": "Forms",
+  "group": "scrollbar",
+  "size_px": [
+   64,
+   14
+  ],
+  "nine_slice_px": [
+   7,
+   7,
+   7,
+   7
+  ]
+ },
+ {
+  "name": "scrollbar_thumb_h_pressed_9slice",
+  "category": "Forms",
+  "group": "scrollbar",
+  "size_px": [
+   64,
+   14
+  ],
+  "nine_slice_px": [
+   7,
+   7,
+   7,
+   7
+  ]
+ },
+ {
+  "name": "slider_vertical_track_9slice",
+  "category": "Forms",
+  "group": "slider_vertical",
+  "size_px": [
+   12,
+   200
+  ],
+  "nine_slice_px": [
+   6,
+   6,
+   6,
+   6
+  ]
+ },
+ {
+  "name": "slider_vertical_fill_9slice",
+  "category": "Forms",
+  "group": "slider_vertical",
+  "size_px": [
+   12,
+   100
+  ],
+  "nine_slice_px": [
+   6,
+   6,
+   6,
+   6
+  ]
+ },
+ {
+  "name": "dialogue_choice_default",
+  "category": "Forms",
+  "group": "dialogue_choice",
+  "size_px": [
+   368,
+   63
+  ],
+  "nine_slice_px": [
+   56,
+   30,
+   20,
+   31
+  ],
+  "number_center_px": [
+   32,
+   30
+  ],
+  "text_left_px": 60
+ },
+ {
+  "name": "dialogue_choice_hover",
+  "category": "Forms",
+  "group": "dialogue_choice",
+  "size_px": [
+   368,
+   63
+  ],
+  "nine_slice_px": [
+   56,
+   30,
+   20,
+   31
+  ],
+  "number_center_px": [
+   32,
+   30
+  ],
+  "text_left_px": 60
+ },
+ {
+  "name": "dialogue_choice_selected",
+  "category": "Forms",
+  "group": "dialogue_choice",
+  "size_px": [
+   368,
+   63
+  ],
+  "nine_slice_px": [
+   56,
+   30,
+   20,
+   31
+  ],
+  "number_center_px": [
+   32,
+   30
+  ],
+  "text_left_px": 60
+ },
+ {
+  "name": "dialogue_choice_disabled",
+  "category": "Forms",
+  "group": "dialogue_choice",
+  "size_px": [
+   368,
+   63
+  ],
+  "nine_slice_px": [
+   56,
+   30,
+   20,
+   31
+  ],
+  "number_center_px": [
+   32,
+   30
+  ],
+  "text_left_px": 60
+ },
+ {
+  "name": "keybind_default",
+  "category": "Forms",
+  "group": "keybind",
+  "size_px": [
+   56,
+   59
+  ],
+  "nine_slice_px": [
+   14,
+   24,
+   14,
+   27
+  ]
+ },
+ {
+  "name": "keybind_hover",
+  "category": "Forms",
+  "group": "keybind",
+  "size_px": [
+   56,
+   59
+  ],
+  "nine_slice_px": [
+   14,
+   24,
+   14,
+   27
+  ]
+ },
+ {
+  "name": "keybind_pressed",
+  "category": "Forms",
+  "group": "keybind",
+  "size_px": [
+   56,
+   59
+  ],
+  "nine_slice_px": [
+   14,
+   24,
+   14,
+   27
+  ]
+ },
+ {
+  "name": "keybind_listening",
+  "category": "Forms",
+  "group": "keybind",
+  "size_px": [
+   56,
+   59
+  ],
+  "nine_slice_px": [
+   14,
+   24,
+   14,
+   27
+  ]
+ },
+ {
+  "name": "keybind_conflict",
+  "category": "Forms",
+  "group": "keybind",
+  "size_px": [
+   56,
+   59
+  ],
+  "nine_slice_px": [
+   14,
+   24,
+   14,
+   27
+  ]
+ },
+ {
+  "name": "keybind_wide_default",
+  "category": "Forms",
+  "group": "keybind",
+  "size_px": [
+   136,
+   59
+  ],
+  "nine_slice_px": [
+   14,
+   24,
+   14,
+   27
+  ]
+ },
+ {
+  "name": "keybind_wide_listening",
+  "category": "Forms",
+  "group": "keybind",
+  "size_px": [
+   136,
+   59
+  ],
+  "nine_slice_px": [
+   14,
+   24,
+   14,
+   27
+  ]
+ },
+ {
+  "name": "color_swatch_ink",
+  "category": "Forms",
+  "group": "color_selector",
+  "size_px": [
+   40,
+   40
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "color_swatch_white",
+  "category": "Forms",
+  "group": "color_selector",
+  "size_px": [
+   40,
+   40
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "color_swatch_cream",
+  "category": "Forms",
+  "group": "color_selector",
+  "size_px": [
+   40,
+   40
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "color_swatch_yellow",
+  "category": "Forms",
+  "group": "color_selector",
+  "size_px": [
+   40,
+   40
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "color_swatch_mint",
+  "category": "Forms",
+  "group": "color_selector",
+  "size_px": [
+   40,
+   40
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "color_swatch_lavender",
+  "category": "Forms",
+  "group": "color_selector",
+  "size_px": [
+   40,
+   40
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "color_swatch_coral",
+  "category": "Forms",
+  "group": "color_selector",
+  "size_px": [
+   40,
+   40
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "color_swatch_peach",
+  "category": "Forms",
+  "group": "color_selector",
+  "size_px": [
+   40,
+   40
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "color_swatch_blue",
+  "category": "Forms",
+  "group": "color_selector",
+  "size_px": [
+   40,
+   40
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "color_swatch_grey",
+  "category": "Forms",
+  "group": "color_selector",
+  "size_px": [
+   40,
+   40
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "color_swatch_selected_ring",
+  "category": "Forms",
+  "group": "color_selector",
+  "size_px": [
+   40,
+   40
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "spinner_24",
+  "category": "Forms",
+  "group": "spinner",
+  "size_px": [
+   24,
+   24
+  ],
+  "nine_slice_px": null,
+  "usage": "rotate in engine"
+ },
+ {
+  "name": "spinner_40",
+  "category": "Forms",
+  "group": "spinner",
+  "size_px": [
+   40,
+   40
+  ],
+  "nine_slice_px": null,
+  "usage": "rotate in engine"
+ }
+]

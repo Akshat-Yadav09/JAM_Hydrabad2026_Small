@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="196" height="40" viewBox="284 1576 196 40">
+	<title>pp_navigation</title>
+	<g id="g_ctx_item">
+		<g id="g_ctx_item_f">
+			<path id="g_ctx_item_f.fill" d="M284,1586 C284,1580 288,1576 294,1576 L470,1576 C476,1576 480,1580 480,1586 L480,1606 C480,1612 476,1616 470,1616 L294,1616 C288,1616 284,1612 284,1606 Z" fill="#e5e4fd"/>
+		</g>
+		<g id="g_ctx_item_c">
+			<path id="g_ctx_item_c.outline" d="M460,1590 L466,1596 L460,1602" fill="none" stroke="#191919" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+		</g>
+	</g>
+</svg>

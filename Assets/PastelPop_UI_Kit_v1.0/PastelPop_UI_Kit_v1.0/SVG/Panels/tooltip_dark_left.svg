@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="196" height="48" viewBox="456 3590 196 48">
+	<title>pp_panels</title>
+	<g id="g_tip_dark_left">
+		<g id="g_tip_dark_left_f">
+			<path id="g_tip_dark_left_f.fill" d="M466,3602 C466,3594.8 470.8,3590 478,3590 L640,3590 C647.2,3590 652,3594.8 652,3602 L652,3626 C652,3633.2 647.2,3638 640,3638 L478,3638 C470.8,3638 466,3633.2 466,3626 Z" fill="#191919"/>
+		</g>
+		<g id="g_tip_dark_left_t">
+			<path id="g_tip_dark_left_t.fill" d="M464.5,3607.25 C466,3605.9 467,3606.35 467,3608.37 L467,3619.63 C467,3621.65 466,3622.1 464.5,3620.75 L458.24,3615.11 C457.5,3614.45 457.5,3613.55 458.24,3612.89 Z" fill="#191919"/>
+		</g>
+	</g>
+</svg>

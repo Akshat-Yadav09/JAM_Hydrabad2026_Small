@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="20" viewBox="616 866 260 20">
+	<title>pp_decorations</title>
+	<g id="g_div_diamond">
+		<g id="g_div_diamond_l1">
+			<path id="g_div_diamond_l1.outline" d="M620,876 L728,876" fill="none" stroke="#191919" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+		</g>
+		<g id="g_div_diamond_l2">
+			<path id="g_div_diamond_l2.outline" d="M764,876 L872,876" fill="none" stroke="#191919" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+		</g>
+		<g id="g_div_diamond_d">
+			<path id="g_div_diamond_d.fill" d="M744.94,868.06 C745.58,867.42 746.42,867.42 747.06,868.06 L753.94,874.94 C754.58,875.58 754.58,876.42 753.94,877.06 L747.06,883.94 C746.42,884.58 745.58,884.58 744.94,883.94 L738.06,877.06 C737.42,876.42 737.42,875.58 738.06,874.94 Z" fill="#ffdb9b"/>
+			<path id="g_div_diamond_d.outline" d="M744.94,868.06 C745.58,867.42 746.42,867.42 747.06,868.06 L753.94,874.94 C754.58,875.58 754.58,876.42 753.94,877.06 L747.06,883.94 C746.42,884.58 745.58,884.58 744.94,883.94 L738.06,877.06 C737.42,876.42 737.42,875.58 738.06,874.94 Z" fill="none" stroke="#191919" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+		</g>
+	</g>
+</svg>

@@ -1,0 +1,699 @@
+[
+ {
+  "name": "navbar_bottom_9slice",
+  "category": "Navigation",
+  "group": "bottom_nav",
+  "size_px": [
+   368,
+   76
+  ],
+  "nine_slice_px": [
+   30,
+   38,
+   30,
+   37
+  ]
+ },
+ {
+  "name": "navbar_item_active_yellow",
+  "category": "Navigation",
+  "group": "bottom_nav",
+  "size_px": [
+   72,
+   59
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "navbar_item_active_lavender",
+  "category": "Navigation",
+  "group": "bottom_nav",
+  "size_px": [
+   72,
+   59
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "navbar_item_active_mint",
+  "category": "Navigation",
+  "group": "bottom_nav",
+  "size_px": [
+   72,
+   59
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "navbar_item_hover",
+  "category": "Navigation",
+  "group": "bottom_nav",
+  "size_px": [
+   64,
+   48
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "badge_dot",
+  "category": "Navigation",
+  "group": "badge",
+  "size_px": [
+   20,
+   20
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "badge_count_9slice",
+  "category": "Navigation",
+  "group": "badge",
+  "size_px": [
+   36,
+   22
+  ],
+  "nine_slice_px": [
+   11,
+   11,
+   11,
+   10
+  ]
+ },
+ {
+  "name": "navbar_top_9slice",
+  "category": "Navigation",
+  "group": "top_nav",
+  "size_px": [
+   640,
+   68
+  ],
+  "nine_slice_px": [
+   28,
+   30,
+   28,
+   34
+  ]
+ },
+ {
+  "name": "dock_floating_9slice",
+  "category": "Navigation",
+  "group": "dock",
+  "size_px": [
+   432,
+   88
+  ],
+  "nine_slice_px": [
+   42,
+   44,
+   42,
+   43
+  ]
+ },
+ {
+  "name": "dock_item_default",
+  "category": "Navigation",
+  "group": "dock",
+  "size_px": [
+   56,
+   56
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "dock_item_active",
+  "category": "Navigation",
+  "group": "dock",
+  "size_px": [
+   56,
+   56
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "sidebar_9slice",
+  "category": "Navigation",
+  "group": "sidebar",
+  "size_px": [
+   248,
+   420
+  ],
+  "nine_slice_px": [
+   28,
+   28,
+   28,
+   28
+  ]
+ },
+ {
+  "name": "sidebar_item_hover",
+  "category": "Navigation",
+  "group": "sidebar",
+  "size_px": [
+   216,
+   48
+  ],
+  "nine_slice_px": [
+   20,
+   24,
+   16,
+   23
+  ]
+ },
+ {
+  "name": "sidebar_item_active",
+  "category": "Navigation",
+  "group": "sidebar",
+  "size_px": [
+   216,
+   48
+  ],
+  "nine_slice_px": [
+   20,
+   24,
+   16,
+   23
+  ]
+ },
+ {
+  "name": "category_vertical_default",
+  "category": "Navigation",
+  "group": "category_vertical",
+  "size_px": [
+   224,
+   56
+  ],
+  "nine_slice_px": [
+   52,
+   28,
+   32,
+   27
+  ],
+  "icon_center_px": [
+   28,
+   28
+  ],
+  "text_left_px": 56
+ },
+ {
+  "name": "category_vertical_hover",
+  "category": "Navigation",
+  "group": "category_vertical",
+  "size_px": [
+   224,
+   56
+  ],
+  "nine_slice_px": [
+   52,
+   28,
+   32,
+   27
+  ],
+  "icon_center_px": [
+   28,
+   28
+  ],
+  "text_left_px": 56
+ },
+ {
+  "name": "category_vertical_selected",
+  "category": "Navigation",
+  "group": "category_vertical",
+  "size_px": [
+   224,
+   56
+  ],
+  "nine_slice_px": [
+   52,
+   28,
+   32,
+   27
+  ],
+  "icon_center_px": [
+   28,
+   28
+  ],
+  "text_left_px": 56
+ },
+ {
+  "name": "tabbar_track_9slice",
+  "category": "Navigation",
+  "group": "tabs",
+  "size_px": [
+   372,
+   56
+  ],
+  "nine_slice_px": [
+   28,
+   28,
+   28,
+   27
+  ]
+ },
+ {
+  "name": "tab_pill_active",
+  "category": "Navigation",
+  "group": "tabs",
+  "size_px": [
+   116,
+   47
+  ],
+  "nine_slice_px": [
+   22,
+   22,
+   22,
+   24
+  ]
+ },
+ {
+  "name": "tab_pill_hover",
+  "category": "Navigation",
+  "group": "tabs",
+  "size_px": [
+   116,
+   47
+  ],
+  "nine_slice_px": [
+   22,
+   22,
+   22,
+   24
+  ]
+ },
+ {
+  "name": "tab_underline_9slice",
+  "category": "Navigation",
+  "group": "tabs",
+  "size_px": [
+   56,
+   8
+  ],
+  "nine_slice_px": [
+   4,
+   4,
+   4,
+   3
+  ]
+ },
+ {
+  "name": "category_chip_default",
+  "category": "Navigation",
+  "group": "chips",
+  "size_px": [
+   112,
+   40
+  ],
+  "nine_slice_px": [
+   20,
+   20,
+   20,
+   19
+  ]
+ },
+ {
+  "name": "category_chip_hover",
+  "category": "Navigation",
+  "group": "chips",
+  "size_px": [
+   112,
+   40
+  ],
+  "nine_slice_px": [
+   20,
+   20,
+   20,
+   19
+  ]
+ },
+ {
+  "name": "category_chip_selected",
+  "category": "Navigation",
+  "group": "chips",
+  "size_px": [
+   112,
+   40
+  ],
+  "nine_slice_px": [
+   20,
+   20,
+   20,
+   19
+  ]
+ },
+ {
+  "name": "category_chip_disabled",
+  "category": "Navigation",
+  "group": "chips",
+  "size_px": [
+   112,
+   40
+  ],
+  "nine_slice_px": [
+   20,
+   20,
+   20,
+   19
+  ]
+ },
+ {
+  "name": "breadcrumb_default",
+  "category": "Navigation",
+  "group": "breadcrumb",
+  "size_px": [
+   104,
+   30
+  ],
+  "nine_slice_px": [
+   15,
+   15,
+   15,
+   14
+  ]
+ },
+ {
+  "name": "breadcrumb_hover",
+  "category": "Navigation",
+  "group": "breadcrumb",
+  "size_px": [
+   104,
+   30
+  ],
+  "nine_slice_px": [
+   15,
+   15,
+   15,
+   14
+  ]
+ },
+ {
+  "name": "breadcrumb_current",
+  "category": "Navigation",
+  "group": "breadcrumb",
+  "size_px": [
+   104,
+   30
+  ],
+  "nine_slice_px": [
+   15,
+   15,
+   15,
+   14
+  ]
+ },
+ {
+  "name": "breadcrumb_separator",
+  "category": "Navigation",
+  "group": "breadcrumb",
+  "size_px": [
+   20,
+   20
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "step_done",
+  "category": "Navigation",
+  "group": "steps",
+  "size_px": [
+   40,
+   40
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "step_current",
+  "category": "Navigation",
+  "group": "steps",
+  "size_px": [
+   40,
+   40
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "step_todo",
+  "category": "Navigation",
+  "group": "steps",
+  "size_px": [
+   40,
+   40
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "step_connector_done",
+  "category": "Navigation",
+  "group": "steps",
+  "size_px": [
+   64,
+   8
+  ],
+  "nine_slice_px": null,
+  "tile": "horizontal"
+ },
+ {
+  "name": "step_connector_todo",
+  "category": "Navigation",
+  "group": "steps",
+  "size_px": [
+   64,
+   8
+  ],
+  "nine_slice_px": null,
+  "tile": "horizontal"
+ },
+ {
+  "name": "pagination_default",
+  "category": "Navigation",
+  "group": "pagination",
+  "size_px": [
+   44,
+   47
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "pagination_hover",
+  "category": "Navigation",
+  "group": "pagination",
+  "size_px": [
+   44,
+   47
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "pagination_active",
+  "category": "Navigation",
+  "group": "pagination",
+  "size_px": [
+   44,
+   47
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "pagination_prev",
+  "category": "Navigation",
+  "group": "pagination",
+  "size_px": [
+   44,
+   47
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "pagination_next",
+  "category": "Navigation",
+  "group": "pagination",
+  "size_px": [
+   44,
+   47
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "page_dot_inactive",
+  "category": "Navigation",
+  "group": "page_dots",
+  "size_px": [
+   12,
+   12
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "page_dot_active",
+  "category": "Navigation",
+  "group": "page_dots",
+  "size_px": [
+   28,
+   12
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "page_dot_hover",
+  "category": "Navigation",
+  "group": "page_dots",
+  "size_px": [
+   12,
+   12
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "nav_arrow_left_default",
+  "category": "Navigation",
+  "group": "nav_arrows",
+  "size_px": [
+   60,
+   87
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "nav_arrow_left_pressed",
+  "category": "Navigation",
+  "group": "nav_arrows",
+  "size_px": [
+   60,
+   87
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "nav_arrow_left_disabled",
+  "category": "Navigation",
+  "group": "nav_arrows",
+  "size_px": [
+   60,
+   87
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "nav_arrow_right_default",
+  "category": "Navigation",
+  "group": "nav_arrows",
+  "size_px": [
+   60,
+   87
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "nav_arrow_right_pressed",
+  "category": "Navigation",
+  "group": "nav_arrows",
+  "size_px": [
+   60,
+   87
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "nav_arrow_right_disabled",
+  "category": "Navigation",
+  "group": "nav_arrows",
+  "size_px": [
+   60,
+   87
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "control_expand",
+  "category": "Navigation",
+  "group": "expand_collapse",
+  "size_px": [
+   40,
+   43
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "control_collapse",
+  "category": "Navigation",
+  "group": "expand_collapse",
+  "size_px": [
+   40,
+   43
+  ],
+  "nine_slice_px": null
+ },
+ {
+  "name": "accordion_header_closed",
+  "category": "Navigation",
+  "group": "accordion",
+  "size_px": [
+   320,
+   52
+  ],
+  "nine_slice_px": [
+   18,
+   26,
+   48,
+   25
+  ]
+ },
+ {
+  "name": "accordion_header_open",
+  "category": "Navigation",
+  "group": "accordion",
+  "size_px": [
+   320,
+   52
+  ],
+  "nine_slice_px": [
+   18,
+   26,
+   48,
+   25
+  ]
+ },
+ {
+  "name": "menu_nested_9slice",
+  "category": "Navigation",
+  "group": "nested_menu",
+  "size_px": [
+   212,
+   180
+  ],
+  "nine_slice_px": [
+   48,
+   28,
+   18,
+   18
+  ]
+ },
+ {
+  "name": "menu_item_submenu_hover",
+  "category": "Navigation",
+  "group": "nested_menu",
+  "size_px": [
+   196,
+   40
+  ],
+  "nine_slice_px": [
+   12,
+   20,
+   32,
+   19
+  ]
+ },
+ {
+  "name": "menu_divider",
+  "category": "Navigation",
+  "group": "nested_menu",
+  "size_px": [
+   180,
+   4
+  ],
+  "nine_slice_px": [
+   2,
+   2,
+   2,
+   1
+  ]
+ }
+]
