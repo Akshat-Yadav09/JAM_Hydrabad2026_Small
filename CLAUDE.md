@@ -30,6 +30,9 @@ level-up (Editor only).
 | 1 | `Assets/Carnival_Gameplay.unity` | Everything playable |
 | 2 | `Assets/Carnival_End.unity` | Ending cutscene, returns to 0 |
 
+The menu's sky is the `SimpleSky` object (Synty dome and clouds) using `Materials/CarnivalMenuSky.mat`, whose shader
+skips the fog and lighting that the theme styler adds.
+
 Code loads scenes **by number** and checks `buildIndex == 1` in several places. Do not reorder the build list.
 (Build settings also list two disabled scenes that no longer exist.)
 
@@ -74,6 +77,9 @@ vehicle selector; add the component to the prefab to tune it)
 - The shake moves cameras only while they render, so camera follow code never sees it.
 - Physics callbacks see a lagging `Time.unscaledTime`; the freeze is timed with `Time.realtimeSinceStartup`.
 
+- `Scripts/CarnivalWheelDust.cs`: cube dust from the player's rear wheels, made in code. It sits on layer
+  TransparentFX, which the minimap camera does not draw.
+
 **Destruction** (`Scripts/DestroyMechanic/`)
 - `CarnivalDestroyableSystem`: trigger-based. Has a required level (1-5), a type (Building, Prop,
   TrafficCar, CopCar), intact renderers and a list of pre-fractured `CarnivalDebris`. One level short gives
@@ -104,12 +110,17 @@ vehicle selector; add the component to the prefab to tune it)
   `BlackCivilianCar`) is inactive. Enabling it would need spawner work, which does not remove wrecks.
 
 **UI and audio**
+- On game over the controller calls `CarnivalAudioManager.StopForGameOver` and `CarnivalGameOverFx.Play`
+  (screen effect made in code, on unscaled time).
 - uGUI HUD/pause/game-over in `Prefabs/UI.prefab` (`CarnivalStatusUI`, `CarnivalPauseController`,
   `CarnivalGameOverController`).
 - The game font is ZeroCool (`Fonts/ZeroCool_Font_1_0/Resources`); code-drawn text takes it from `CarnivalFont`.
 - The minimap is **IMGUI `OnGUI`**, built in code. The score HUD is uGUI: `CarnivalScoreUI` fills TextMeshPro texts
   dragged into its Inspector slots; `CarnivalScoreManager` only counts.
 - `Sound/CarnivalAudioManager.cs`: layered music per level and one-shot SFX (`Prefabs/music_sfx_manager.prefab`).
+  Clip slots on that prefab (engine, menu music, gameplay music, low fuel, button hover/click) are optional.
+  A gameplay track plays over the **muted** level music, which still times level-ups. The menu scene gets its
+  manager from `Resources/CarnivalMenuAudio.prefab` (a variant, so fill the slots on the base prefab only).
 
 **Self-bootstrapping objects** (`RuntimeInitializeOnLoadMethod`, in no scene or prefab):
 `CarnivalScoreManager`, `CarnivalMinimap`, `CarnivalThemeStyler`. A search of scenes will not find

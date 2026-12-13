@@ -393,7 +393,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &44125027
 RectTransform:
   m_ObjectHideFlags: 0
@@ -641,6 +641,46 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 24100000, guid: 5b1b343d0acad4e4f98444ad2469ab77,
         type: 2}
+    - target: {fileID: 2279416624087743018, guid: a6fa3b712a3744d1ab702b16b4682e2d,
+        type: 3}
+      propertyPath: lowFuelSound
+      value: 
+      objectReference: {fileID: 8300000, guid: 952950ecae58b4340b1cb4deb6946ca6, type: 3}
+    - target: {fileID: 2279416624087743018, guid: a6fa3b712a3744d1ab702b16b4682e2d,
+        type: 3}
+      propertyPath: gameplayMusic
+      value: 
+      objectReference: {fileID: 8300000, guid: 58982859e4d49fa40ac6807c3b677ef0, type: 3}
+    - target: {fileID: 2279416624087743018, guid: a6fa3b712a3744d1ab702b16b4682e2d,
+        type: 3}
+      propertyPath: mainMenuMusic
+      value: 
+      objectReference: {fileID: 8300000, guid: b4126b692afbb8341a590769b42e6bfb, type: 3}
+    - target: {fileID: 2279416624087743018, guid: a6fa3b712a3744d1ab702b16b4682e2d,
+        type: 3}
+      propertyPath: buttonClickSound
+      value: 
+      objectReference: {fileID: 8300000, guid: 85bcf781f7d212d478b821df28fcd6f6, type: 3}
+    - target: {fileID: 2279416624087743018, guid: a6fa3b712a3744d1ab702b16b4682e2d,
+        type: 3}
+      propertyPath: buttonHoverSound
+      value: 
+      objectReference: {fileID: 8300000, guid: 3307ba3a3fc58f74699f4a907ff88359, type: 3}
+    - target: {fileID: 2279416624087743018, guid: a6fa3b712a3744d1ab702b16b4682e2d,
+        type: 3}
+      propertyPath: pausedMusicVolume
+      value: 0.315
+      objectReference: {fileID: 0}
+    - target: {fileID: 2279416624087743018, guid: a6fa3b712a3744d1ab702b16b4682e2d,
+        type: 3}
+      propertyPath: carAccelerationSound
+      value: 
+      objectReference: {fileID: 8300000, guid: cc2913b2583443748ac3ca9106614de2, type: 3}
+    - target: {fileID: 2279416624087743018, guid: a6fa3b712a3744d1ab702b16b4682e2d,
+        type: 3}
+      propertyPath: carAccelerationVolume
+      value: 0.41
+      objectReference: {fileID: 0}
     - target: {fileID: 2494693753099504007, guid: a6fa3b712a3744d1ab702b16b4682e2d,
         type: 3}
       propertyPath: m_Name
@@ -2064,6 +2104,8 @@ MonoBehaviour:
   rotationAmount: 2
   speed: 15
   hoverScale: 1.06
+  pulseAmount: 0.03
+  pulseSpeed: 2.5
 --- !u!1 &1142717676
 GameObject:
   m_ObjectHideFlags: 0
@@ -2079,7 +2121,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1142717677
 RectTransform:
   m_ObjectHideFlags: 0
@@ -2549,6 +2591,8 @@ MonoBehaviour:
   rotationAmount: 2
   speed: 15
   hoverScale: 1.06
+  pulseAmount: 0.03
+  pulseSpeed: 2.5
 --- !u!1001 &1524390115
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2839,6 +2883,8 @@ MonoBehaviour:
   rotationAmount: 2
   speed: 10
   hoverScale: 0.9
+  pulseAmount: 0.03
+  pulseSpeed: 2.5
 --- !u!1 &1802172653
 GameObject:
   m_ObjectHideFlags: 0
@@ -3168,6 +3214,8 @@ MonoBehaviour:
   rotationAmount: 2
   speed: 17
   hoverScale: 1.06
+  pulseAmount: 0.03
+  pulseSpeed: 2.5
 --- !u!1 &2144102454
 GameObject:
   m_ObjectHideFlags: 0

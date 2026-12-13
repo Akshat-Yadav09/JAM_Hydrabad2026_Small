@@ -23,6 +23,18 @@ public class CarnivalGameOverController : MonoBehaviour
 
 
     private bool _messageChosen;
+    private bool _over;
+
+    // Once, when the run ends: the music and the car fall silent and the effect plays
+    private void EndRun()
+    {
+        _over = true;
+        if (CarnivalAudioManager.Instance != null)
+            CarnivalAudioManager.Instance.StopForGameOver();
+        if (gameoverScreen != null)
+            CarnivalGameOverFx.Play(gameoverScreen,
+                CarnivalWantedSystem.Instance != null && CarnivalWantedSystem.Instance.Busted);
+    }
 
     // Under GameOverMenu: "Image" is the empty fuel can and "GameOver" the old busted picture. Both are hidden:
     // the title is written where the can was and the run's results where the picture was, in the ZeroCool font.
@@ -94,6 +106,8 @@ public class CarnivalGameOverController : MonoBehaviour
             gameoverScreen?.SetActive(true);
             ChooseMessage();
             Time.timeScale = 0f;
+            if (!_over)
+                EndRun();
  
         }
     }

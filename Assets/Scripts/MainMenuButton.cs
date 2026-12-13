@@ -32,6 +32,10 @@ public class MainMenuButton : MonoBehaviour, IPointerEnterHandler
     [Range(0f, 1f)]
     [SerializeField] private float clickVolume = 1f;
 
+    // A button with its own clip keeps it instead of the one in the audio manager
+    public bool HasHoverSound => hoverSound != null;
+    public bool HasClickSound => clickSound != null;
+
     private Button _button;
     private AudioSource _audioSource;
     private bool _isTriggered;

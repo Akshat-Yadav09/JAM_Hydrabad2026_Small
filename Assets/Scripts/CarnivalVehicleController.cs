@@ -550,6 +550,10 @@ public class CarnivalVehicleController : MonoBehaviour
     #endregion
 
     #region Public Methods
+    public AudioSource EngineSource => engineSound;
+    /// <summary>How hard the driver is accelerating or reversing, 0-1.</summary>
+    public float ThrottleInput => Mathf.Max(_forwardInput, _reverseInput);
+
     public float GetVelocityRatio()
     {
         return _velocityRatio;
@@ -558,6 +562,15 @@ public class CarnivalVehicleController : MonoBehaviour
     public float TopSpeed => maxSpeed;
     public float Acceleration => acceleration;
     public bool IsGrounded => _isGrounded;
+    public float ForwardInput => _forwardInput;
+    public float WheelRadius => wheelRadius;
+
+    /// <summary>Where a wheel meets the ground. False while that wheel is in the air.</summary>
+    public bool TryGetWheelContact(int wheel, out Vector3 point)
+    {
+        point = tireAnchors[wheel].position - tireAnchors[wheel].up * _wheelGroundedDistance[wheel];
+        return _wheelGroundedDistance[wheel] > 0f;
+    }
 
     /// <summary>Used to make police faster or slower as the wanted level changes.</summary>
     public void SetPerformance(float topSpeed, float pull)

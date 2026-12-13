@@ -18,6 +18,14 @@ public class CarnivalPauseController : MonoBehaviour
 
     bool _isPaused = false;
 
+    /// <summary>Whether the pause menu is open. Time also stands still while loading and on game over.</summary>
+    public static bool IsPaused { get; private set; }
+
+    private void OnDestroy()
+    {
+        IsPaused = false;
+    }
+
     private void Start()
     {
         CarnivalFont.Apply(_debreeCountText);
@@ -50,6 +58,7 @@ public class CarnivalPauseController : MonoBehaviour
     void PauseGame()
     {
         _isPaused = true;
+        IsPaused = true;
         Time.timeScale = 0;
         if (grayBg) grayBg.SetActive(true);
         if (StatusPanelUI) StatusPanelUI.SetActive(false);
@@ -72,6 +81,7 @@ public class CarnivalPauseController : MonoBehaviour
     public void ContinueGame()
     {
         _isPaused = false;
+        IsPaused = false;
         Time.timeScale = 1;
         if (grayBg) grayBg.SetActive(false);
         if (StatusPanelUI) StatusPanelUI.SetActive(true);

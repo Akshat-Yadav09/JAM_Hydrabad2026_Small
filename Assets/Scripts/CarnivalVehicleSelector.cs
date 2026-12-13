@@ -10,8 +10,6 @@ public class CarnivalVehicleSelector : MonoBehaviour
     [SerializeField] private CarnivalPlayerInput playerInputRef;
     [SerializeField] private CarnivalCameraController cameraControllerRef;
 
-    [SerializeField] private Transform levelVFX;
-
     private CarnivalPatrolSpawner _policeSpawner;
 
     private void Awake()
@@ -30,6 +28,12 @@ public class CarnivalVehicleSelector : MonoBehaviour
         _policeSpawner.SetTarget(LatestController.transform);
 
         CarnivalGameManager.Instance.SetActiveVehicle(LatestController);
+
+        foreach (CarnivalVehicleController car in _vehicleLevels)
+        {
+            if (car != null && !car.TryGetComponent<CarnivalWheelDust>(out _))
+                car.gameObject.AddComponent<CarnivalWheelDust>();
+        }
 
         // Police numbers follow the wanted level
         if (!TryGetComponent<CarnivalWantedSystem>(out _))
@@ -53,11 +57,8 @@ public class CarnivalVehicleSelector : MonoBehaviour
 
         CarnivalGameManager.Instance.SetActiveVehicle(LatestController);
 
-        if (levelVFX)
-        {
-            Transform instance = Instantiate(levelVFX, LatestController.transform.position, Quaternion.identity);
-            instance.localScale = Vector3.one * CarnivalGameManager.Instance.CurrentPlayerLevel;
-        }
+        CarnivalLevelUpBurst.Play(LatestController.transform.position, LatestController.WheelRadius,
+            LatestController.GetRigidBody().velocity);
     }
 
     // Update is called once per frame

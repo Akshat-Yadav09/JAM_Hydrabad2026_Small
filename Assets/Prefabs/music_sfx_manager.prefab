@@ -655,6 +655,13 @@ MonoBehaviour:
     clip: {fileID: 8300000, guid: 2167b81f8c282e245bf184db9e273b27, type: 3}
   policeSfx: {fileID: 8300000, guid: 9dccaf29d2f00bf408215c99bac96bd1, type: 3}
   policeSfxWithVoice: {fileID: 8300000, guid: f67f580868fa5ab42b8a41fa111072e1, type: 3}
+  carAccelerationSound: {fileID: 8300000, guid: cc2913b2583443748ac3ca9106614de2, type: 3}
+  mainMenuMusic: {fileID: 8300000, guid: b4126b692afbb8341a590769b42e6bfb, type: 3}
+  gameplayMusic: {fileID: 8300000, guid: 58982859e4d49fa40ac6807c3b677ef0, type: 3}
+  lowFuelSound: {fileID: 8300000, guid: 952950ecae58b4340b1cb4deb6946ca6, type: 3}
+  buttonHoverSound: {fileID: 8300000, guid: 3307ba3a3fc58f74699f4a907ff88359, type: 3}
+  buttonClickSound: {fileID: 8300000, guid: 85bcf781f7d212d478b821df28fcd6f6, type: 3}
+  pausedMusicVolume: 0.315
 --- !u!1 &1079706874760039344
 GameObject:
   m_ObjectHideFlags: 0

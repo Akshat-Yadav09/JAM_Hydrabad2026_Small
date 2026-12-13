@@ -100,8 +100,8 @@ public class CarnivalMinimap : MonoBehaviour
         _minimapCam.allowHDR = false;
         _minimapCam.allowMSAA = false;
         _minimapCam.useOcclusionCulling = false;
-        // Hide UI layer (layer 5) from top-down camera
-        _minimapCam.cullingMask = ~(1 << 5);
+        // Hide UI (layer 5) and the wheel dust (TransparentFX, layer 1) from the top-down camera
+        _minimapCam.cullingMask = ~((1 << 5) | (1 << 1));
 
         UniversalAdditionalCameraData data = _minimapCam.GetUniversalAdditionalCameraData();
         data.renderShadows = false;
