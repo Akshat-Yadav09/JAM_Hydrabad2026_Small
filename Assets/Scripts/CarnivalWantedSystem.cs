@@ -361,9 +361,11 @@ public class CarnivalWantedSystem : MonoBehaviour
             Measure(player);
 
         bool slow = player.GetRigidBody().velocity.magnitude < player.TopSpeed * 0.2f;
-        bool cornered = Stars > 0 && slow && NearestCopDistance(player.transform.position) < _playerRadius + 4f;
+        // Reaches past CarnivalPatrolLogic's hold distance, where a police car stops to make the arrest
+        bool cornered = Stars > 0 && slow && NearestCopDistance(player.transform.position) < _playerRadius + 6f;
 
         _bustTimer = cornered ? _bustTimer + Time.deltaTime : Mathf.Max(0f, _bustTimer - 2f * Time.deltaTime);
+        if (cornered) Show("POLICE HAVE GOT YOU! DRIVE AWAY!", 0.2f);
         if (_bustTimer < _bustedTime)
             return;
 
@@ -425,6 +427,9 @@ public class CarnivalWantedSystem : MonoBehaviour
             _messageBar = bar as RectTransform;
         }
 
+        // How far the messages below the police message must move down to clear its bar
+        TopMessageShift = _messageBar != null ? Mathf.Max(0f, ScreenRect(_messageBar).yMax + 6f - 100f) : 0f;
+
         // Done here, not in OnGUI, so that the bar also goes away while paused
         if (_messageBar != null)
         {
@@ -433,6 +438,8 @@ public class CarnivalWantedSystem : MonoBehaviour
                 _messageBar.gameObject.SetActive(show);
         }
     }
+
+    public static float TopMessageShift { get; private set; }
 
     private Rect ScreenRect(RectTransform area)
     {
@@ -489,7 +496,7 @@ public class CarnivalWantedSystem : MonoBehaviour
 
         if (_bustTimer > 0f)
         {
-            var bar = new Rect(Screen.width * 0.5f - 110f, 100f, 220f, 14f);
+            var bar = new Rect(Screen.width * 0.5f - 110f, 100f + TopMessageShift, 220f, 14f);
             GUI.color = new Color(0f, 0f, 0f, 0.6f);
             GUI.DrawTexture(bar, _pixel);
             GUI.color = new Color(0.9f, 0.15f, 0.2f);
@@ -509,7 +516,9 @@ public class CarnivalWantedSystem : MonoBehaviour
         _messageStyle = new GUIStyle(GUI.skin.label)
         {
             fontSize = 26,
-            fontStyle = FontStyle.Bold,
+            font = CarnivalFont.ZeroCool,
+            wordWrap = false,
+            clipping = TextClipping.Overflow,
             alignment = TextAnchor.MiddleCenter
         };
         _messageStyle.normal.textColor = Color.white;

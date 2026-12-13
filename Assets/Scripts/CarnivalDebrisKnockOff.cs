@@ -166,11 +166,11 @@ public class CarnivalDebrisKnockOff : MonoBehaviour
 
         if (_style == null)
         {
-            _style = new GUIStyle(GUI.skin.label) { fontSize = 22, fontStyle = FontStyle.Bold, alignment = TextAnchor.MiddleCenter };
+            _style = new GUIStyle(GUI.skin.label) { fontSize = 24, alignment = TextAnchor.MiddleCenter, font = CarnivalFont.ZeroCool, wordWrap = false, clipping = TextClipping.Overflow };
             _style.normal.textColor = Color.white;
         }
 
-        var rect = new Rect(0f, 172f, Screen.width, 32f);
+        var rect = new Rect(0f, 172f + CarnivalWantedSystem.TopMessageShift, Screen.width, 32f);
         GUI.color = new Color(0f, 0f, 0f, 0.8f);
         GUI.Label(new Rect(rect.x + 2f, rect.y + 2f, rect.width, rect.height), _message, _style);
         GUI.color = new Color(1f, 0.55f, 0.2f);

@@ -23,6 +23,10 @@ public class CarnivalStatusUI : MonoBehaviour
     [SerializeField] private Image greyBg;
 
     [SerializeField] TMP_Text _debreeCount;
+
+    [SerializeField] GameObject _needFuel; // the warning and its background blink together
+    [SerializeField] float _lowFuel = 20f;
+    [SerializeField] float _blinksPerSecond = 2f;
     #endregion
     
     const float speedometerMaxTransformToDeg = -88.8f;
@@ -43,6 +47,7 @@ public class CarnivalStatusUI : MonoBehaviour
     void Start()
     {
         gameManager = CarnivalGameManager.Instance;
+        CarnivalFont.Apply(_debreeCount);
 
         //fallback
         if (!StatusPanelUI || !FuelDynamic || !SpeedometerDynamic || !gameManager)
@@ -57,6 +62,12 @@ public class CarnivalStatusUI : MonoBehaviour
     {
         // Fuel
         FuelDynamic.fillAmount = gameManager.FuelPercentGUI;
+
+        if (_needFuel != null)
+        {
+            bool low = gameManager.CurrentFuelAmount <= _lowFuel && gameManager.CurrentFuelAmount > 0f;
+            _needFuel.SetActive(low && Mathf.Repeat(Time.time * _blinksPerSecond, 1f) < 0.5f);
+        }
 
         // Speedometer
         float inputSpeedometer = Mathf.Clamp(gameManager.SpeedometerPercentGUI, 0, 1f);

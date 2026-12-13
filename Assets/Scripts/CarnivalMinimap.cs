@@ -171,7 +171,9 @@ public class CarnivalMinimap : MonoBehaviour
 
         _northStyle = new GUIStyle(GUI.skin.label)
         {
-            fontStyle = FontStyle.Bold,
+            font = CarnivalFont.ZeroCool,
+            wordWrap = false,
+            clipping = TextClipping.Overflow,
             alignment = TextAnchor.MiddleCenter,
             padding = new RectOffset()
         };

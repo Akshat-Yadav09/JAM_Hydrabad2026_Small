@@ -215,7 +215,7 @@ public class CarnivalVehicleController : MonoBehaviour
         float max_distance = restLength + springTravel;
         for (int i = 0; i < tireAnchors.Length; i++)
         {
-            if (Physics.Raycast(tireAnchors[i].position, -tireAnchors[i].up, out hit, max_distance + wheelRadius, drivableMask))
+            if (TryFindGround(tireAnchors[i].position, -tireAnchors[i].up, max_distance + wheelRadius, out hit))
             {
                 _wheelGroundedDistance[i] = hit.distance;
 
@@ -256,6 +256,28 @@ public class CarnivalVehicleController : MonoBehaviour
                 }
             }
         }
+    }
+
+    private readonly RaycastHit[] _groundHits = new RaycastHit[8];
+
+    // Wheels stand only on the world. Not on trigger zones, and not on another car, which would lift one car on top of the other
+    private bool TryFindGround(Vector3 from, Vector3 down, float length, out RaycastHit ground)
+    {
+        ground = default;
+        float nearest = float.MaxValue;
+
+        int count = Physics.RaycastNonAlloc(from, down, _groundHits, length, drivableMask, QueryTriggerInteraction.Ignore);
+        for (int i = 0; i < count; i++)
+        {
+            Rigidbody body = _groundHits[i].rigidbody;
+            if (_groundHits[i].distance >= nearest || (body != null && body.TryGetComponent<CarnivalVehicleController>(out _)))
+                continue;
+
+            nearest = _groundHits[i].distance;
+            ground = _groundHits[i];
+        }
+
+        return nearest < float.MaxValue;
     }
 
     private void Turn()
@@ -535,6 +557,7 @@ public class CarnivalVehicleController : MonoBehaviour
 
     public float TopSpeed => maxSpeed;
     public float Acceleration => acceleration;
+    public bool IsGrounded => _isGrounded;
 
     /// <summary>Used to make police faster or slower as the wanted level changes.</summary>
     public void SetPerformance(float topSpeed, float pull)

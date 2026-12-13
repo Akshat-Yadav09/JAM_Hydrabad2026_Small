@@ -1056,7 +1056,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   positionAmount: 4
   rotationAmount: 2
-  speed: 45
+  speed: 10
   hoverScale: 1.06
 --- !u!114 &461061611
 MonoBehaviour:
@@ -2968,7 +2968,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   positionAmount: 4
   rotationAmount: 2
-  speed: 45
+  speed: 10
   hoverScale: 1.06
 --- !u!114 &1187189790
 MonoBehaviour:
@@ -5309,7 +5309,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   positionAmount: 4
   rotationAmount: 2
-  speed: 45
+  speed: 10
   hoverScale: 1.06
 --- !u!114 &2064905279
 MonoBehaviour:

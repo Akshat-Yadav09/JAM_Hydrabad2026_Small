@@ -20,6 +20,7 @@ public class CarnivalPauseController : MonoBehaviour
 
     private void Start()
     {
+        CarnivalFont.Apply(_debreeCountText);
         _debreeSlider.value = CarnivalDebris.MaxDebrieLimitor;      //Sync
         SetMusicVolume(0.8f);
         SetSfxVolume(0.6f);

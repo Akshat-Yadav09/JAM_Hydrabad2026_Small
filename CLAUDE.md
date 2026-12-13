@@ -106,11 +106,13 @@ vehicle selector; add the component to the prefab to tune it)
 **UI and audio**
 - uGUI HUD/pause/game-over in `Prefabs/UI.prefab` (`CarnivalStatusUI`, `CarnivalPauseController`,
   `CarnivalGameOverController`).
-- Score HUD and minimap are **IMGUI `OnGUI`**, built in code.
+- The game font is ZeroCool (`Fonts/ZeroCool_Font_1_0/Resources`); code-drawn text takes it from `CarnivalFont`.
+- The minimap is **IMGUI `OnGUI`**, built in code. The score HUD is uGUI: `CarnivalScoreUI` fills TextMeshPro texts
+  dragged into its Inspector slots; `CarnivalScoreManager` only counts.
 - `Sound/CarnivalAudioManager.cs`: layered music per level and one-shot SFX (`Prefabs/music_sfx_manager.prefab`).
 
 **Self-bootstrapping objects** (`RuntimeInitializeOnLoadMethod`, in no scene or prefab):
-`CarnivalScoreManager`, `CarnivalScoreUI`, `CarnivalMinimap`, `CarnivalThemeStyler`. A search of scenes will not find
+`CarnivalScoreManager`, `CarnivalMinimap`, `CarnivalThemeStyler`. A search of scenes will not find
 them; they persist across scene loads.
 
 ## Things that will surprise you

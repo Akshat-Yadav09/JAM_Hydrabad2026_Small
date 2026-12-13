@@ -1,144 +1,98 @@
+using TMPro;
 using UnityEngine;
-using UnityEngine.SceneManagement;
 
-/// <summary>
-/// Carnival-styled score HUD and floating damage popups.
-/// Uses cached GUIStyles for zero GC lag.
-/// </summary>
+// Shows the score on the Canvas. Put it on the score card and drag the texts into its slots.
 public class CarnivalScoreUI : MonoBehaviour
 {
-    private static CarnivalScoreUI _instance;
+    [SerializeField] private TMP_Text _score;
+    [SerializeField] private TMP_Text _highScore;
+    [SerializeField] private TMP_Text _smashed;
+    [SerializeField] private TMP_Text _combo;
+    [SerializeField] private TMP_Text _popup;
 
-    private float _displayedScore;
+    [SerializeField] private float _popupSeconds = 1.6f;
+    [SerializeField] private float _popupRise = 45f;
 
-    // Cached styles (allocated once)
-    private bool _stylesReady;
-    private GUIStyle _scoreStyle;
-    private GUIStyle _labelStyle;
-    private GUIStyle _goldLabelStyle;
-    private GUIStyle _popupStyle;
+    private CarnivalScoreManager _manager;
+    private float _shownScore;
+    private int _shownMultiplier;
+    private float _popupTimeLeft;
+    private Vector2 _popupStart;
 
-    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
-    private static void AutoInit()
+    private void Start()
     {
-        if (_instance != null) return;
-        GameObject go = new GameObject("CarnivalScoreUI");
-        DontDestroyOnLoad(go);
-        _instance = go.AddComponent<CarnivalScoreUI>();
+        _manager = CarnivalScoreManager.Instance;
+        _manager.OnScoreChanged += OnScoreChanged;
+
+        if (_popup != null)
+        {
+            _popupStart = _popup.rectTransform.anchoredPosition;
+            _popup.text = "";
+        }
+
+        _shownScore = _manager.CurrentScore;
+        SetText(_score, _shownScore.ToString("N0"));
+        ShowTotals();
+        ShowCombo();
+    }
+
+    private void OnDestroy()
+    {
+        if (_manager != null) _manager.OnScoreChanged -= OnScoreChanged;
     }
 
     private void Update()
     {
-        if (CarnivalScoreManager.Instance != null)
-        {
-            _displayedScore = Mathf.MoveTowards(_displayedScore, CarnivalScoreManager.Instance.CurrentScore,
-                Mathf.Max(500f, Mathf.Abs(CarnivalScoreManager.Instance.CurrentScore - _displayedScore) * 6f) * Time.unscaledDeltaTime);
-        }
+        CountUp();
+        if (_manager.ComboMultiplier != _shownMultiplier) ShowCombo();
+        MovePopup();
     }
 
-    private void EnsureStyles()
+    private void OnScoreChanged(int score, int points, int multiplier, string message)
     {
-        if (_stylesReady) return;
-        _stylesReady = true;
+        ShowTotals();
 
-        _scoreStyle = new GUIStyle(GUI.skin.label)
-        {
-            fontSize = 30,
-            fontStyle = FontStyle.Bold,
-            alignment = TextAnchor.MiddleLeft,
-            normal = { textColor = Color.black }
-        };
-
-        _labelStyle = new GUIStyle(GUI.skin.label)
-        {
-            fontSize = 14,
-            fontStyle = FontStyle.Bold,
-            normal = { textColor = Color.black }
-        };
-
-        _goldLabelStyle = new GUIStyle(_labelStyle)
-        {
-            normal = { textColor = new Color(1f, 0.84f, 0.28f) }
-        };
-
-        _popupStyle = new GUIStyle(GUI.skin.label)
-        {
-            fontSize = 22,
-            fontStyle = FontStyle.Bold,
-            alignment = TextAnchor.MiddleLeft,
-            normal = { textColor = new Color(1f, 0.86f, 0.22f) }
-        };
+        if (points <= 0 || _popup == null) return;
+        _popup.text = $"+{points:N0}  {message}";
+        _popupTimeLeft = _popupSeconds;
     }
 
-    private void OnGUI()
+    // The number runs up to the new score instead of jumping
+    private void CountUp()
     {
-        var scoreMgr = CarnivalScoreManager.Instance;
-        if (SceneManager.GetActiveScene().buildIndex != 1 || scoreMgr == null) return;
+        int target = _manager.CurrentScore;
+        if (_shownScore == target) return;
 
-        EnsureStyles();
-        Matrix4x4 unscaled = GUI.matrix;
-        FitToCardArt();
-        DrawGameplayScoreHud(scoreMgr);
-        GUI.matrix = unscaled;
+        float speed = Mathf.Max(500f, Mathf.Abs(target - _shownScore) * 6f);
+        _shownScore = Mathf.MoveTowards(_shownScore, target, speed * Time.unscaledDeltaTime);
+        SetText(_score, Mathf.RoundToInt(_shownScore).ToString("N0"));
     }
 
-    // The card art is a UI Image with the name below. The canvas resizes it with the window, so the text is fitted
-    // inside it wherever it is. Without one, the text is drawn at its own fixed size.
-    private const string CardArtName = "background for the counter";
-    private const float CardFill = 1f; // how much of the image the text may take up
-    private RectTransform _cardArt;
-    private int _cardArtScene;
-    private readonly Vector3[] _cardCorners = new Vector3[4];
-
-    private void FitToCardArt()
+    private void ShowTotals()
     {
-        // Searched once per loaded scene: GameObject.Find is too slow to repeat with the city loaded
-        int scene = SceneManager.GetActiveScene().handle;
-        if (scene != _cardArtScene)
-        {
-            _cardArtScene = scene;
-            GameObject art = GameObject.Find(CardArtName);
-            if (art == null) art = GameObject.Find(CardArtName + " "); // the object's name ends in a space
-            _cardArt = art != null ? art.transform as RectTransform : null;
-        }
-        if (_cardArt == null) return;
-
-        _cardArt.GetWorldCorners(_cardCorners); // screen pixels for an overlay canvas, y upwards
-        Vector3 bottomLeft = _cardCorners[0], topRight = _cardCorners[2];
-        float width = topRight.x - bottomLeft.x, height = topRight.y - bottomLeft.y;
-
-        var card = new Rect(18f, 18f, 275f, 118f); // the area the score text is laid out in
-        float scale = Mathf.Min(width / card.width, height / card.height) * CardFill;
-        Vector2 centre = new Vector2(bottomLeft.x + width * 0.5f, Screen.height - (bottomLeft.y + height * 0.5f));
-        Vector2 offset = centre - card.center * scale;
-        GUI.matrix = Matrix4x4.TRS(offset, Quaternion.identity, new Vector3(scale, scale, 1f));
+        // Numbers only: the "BEST" and "SMASHED" words are their own texts on the card
+        SetText(_highScore, _manager.HighScore.ToString("N0"));
+        SetText(_smashed, _manager.ObjectsSmashed.ToString("N0"));
     }
 
-    private void DrawGameplayScoreHud(CarnivalScoreManager scoreMgr)
+    private void ShowCombo()
     {
-        // Score card at Top-Left (HUD gauges are at Bottom-Right!). No box behind it: its background is art in the scene
+        _shownMultiplier = _manager.ComboMultiplier;
+        SetText(_combo, _shownMultiplier > 1 ? $"COMBO x{_shownMultiplier}!" : "");
+    }
 
-        GUI.Label(new Rect(32, 24, 160, 24), "CARNIVAL SCORE", _goldLabelStyle);
-        GUI.Label(new Rect(32, 48, 240, 38), Mathf.RoundToInt(_displayedScore).ToString("N0"), _scoreStyle);
+    private void MovePopup()
+    {
+        if (_popup == null || _popupTimeLeft <= 0f) return;
 
-        string sub = $"SMASHED: {scoreMgr.ObjectsSmashed}   |   BEST: {scoreMgr.HighScore:N0}";
-        GUI.Label(new Rect(32, 88, 250, 22), sub, _labelStyle);
+        _popupTimeLeft -= Time.unscaledDeltaTime;
+        float left = Mathf.Clamp01(_popupTimeLeft / _popupSeconds);
+        _popup.alpha = left;
+        _popup.rectTransform.anchoredPosition = _popupStart + Vector2.up * (_popupRise * (1f - left));
+    }
 
-        if (scoreMgr.ComboMultiplier > 1)
-        {
-            Rect comboRect = new Rect(32, 110, 140, 24);
-            GUI.Label(comboRect, $"COMBO x{scoreMgr.ComboMultiplier}!", _goldLabelStyle);
-        }
-
-        // Floating damage score popup
-        float age = Time.unscaledTime - scoreMgr.LastEventTimestamp;
-        if (age >= 0f && age < 1.6f && scoreMgr.LastEventPoints > 0)
-        {
-            float yLift = age * 28f;
-            Color prev = GUI.color;
-            GUI.color = new Color(1f, 1f, 1f, Mathf.Clamp01(1f - (age / 1.6f)));
-            GUI.Label(new Rect(24, 146 - yLift, 380, 32), $"+{scoreMgr.LastEventPoints:N0}  {scoreMgr.LastEventLabel}", _popupStyle);
-            GUI.color = prev;
-        }
+    private static void SetText(TMP_Text label, string words)
+    {
+        if (label != null) label.text = words;
     }
 }

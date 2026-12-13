@@ -59,6 +59,7 @@ public class CarnivalEnvironmentManager : MonoBehaviour
         PoolValue startingPool = new PoolValue() { PoolObject = _startingArea, CanBeReused = true };
         _placedEnvironmentsMap.Add(new Vector2(0, 0), startingPool);
         // Loading screen parts are optional: one removed from the scene must not stop the game starting
+        CarnivalFont.Apply(_loadingText);
         if (LoadingBg) LoadingBg.SetActive(true);
         if (StatusPanelUI) StatusPanelUI.SetActive(false);
 

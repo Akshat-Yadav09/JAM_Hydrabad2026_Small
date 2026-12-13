@@ -76,7 +76,7 @@ public class CarnivalCrowdBoredom : MonoBehaviour
         if (_style == null)
         {
             _pixel = Texture2D.whiteTexture;
-            _style = new GUIStyle(GUI.skin.label) { fontSize = 22, fontStyle = FontStyle.Bold, alignment = TextAnchor.MiddleCenter };
+            _style = new GUIStyle(GUI.skin.label) { fontSize = 24, alignment = TextAnchor.MiddleCenter, font = CarnivalFont.ZeroCool, wordWrap = false, clipping = TextClipping.Overflow };
             _style.normal.textColor = Color.white;
         }
 
@@ -85,7 +85,7 @@ public class CarnivalCrowdBoredom : MonoBehaviour
         Color colour = bored ? Color.Lerp(new Color(1f, 0.25f, 0.3f), Color.white, Mathf.PingPong(Time.time * 3f, 1f))
             : new Color(1f, 0.85f, 0.3f);
 
-        var rect = new Rect(0f, 122f, Screen.width, 32f);
+        var rect = new Rect(0f, 122f + CarnivalWantedSystem.TopMessageShift, Screen.width, 32f);
         GUI.color = new Color(0f, 0f, 0f, 0.8f);
         GUI.Label(new Rect(rect.x + 2f, rect.y + 2f, rect.width, rect.height), message, _style);
         GUI.color = colour;
@@ -94,7 +94,7 @@ public class CarnivalCrowdBoredom : MonoBehaviour
         // Time left to smash something
         if (!bored)
         {
-            var bar = new Rect(Screen.width * 0.5f - 110f, 156f, 220f, 8f);
+            var bar = new Rect(Screen.width * 0.5f - 110f, 156f + CarnivalWantedSystem.TopMessageShift, 220f, 8f);
             GUI.color = new Color(0f, 0f, 0f, 0.6f);
             GUI.DrawTexture(bar, _pixel);
             GUI.color = colour;

@@ -227,7 +227,7 @@ public class CarnivalImpactFeedback : MonoBehaviour
             return;
 
         if (_style == null)
-            _style = new GUIStyle(GUI.skin.label) { fontStyle = FontStyle.Bold, alignment = TextAnchor.MiddleCenter };
+            _style = new GUIStyle(GUI.skin.label) { alignment = TextAnchor.MiddleCenter, font = CarnivalFont.ZeroCool, wordWrap = false, clipping = TextClipping.Overflow };
 
         float screenScale = Screen.height / 720f;
         Matrix4x4 matrix = GUI.matrix;
@@ -241,7 +241,7 @@ public class CarnivalImpactFeedback : MonoBehaviour
             // Kept clear of the HUD along the top and bottom
             var point = new Vector2(
                 Mathf.Clamp(screen.x, 90f, Screen.width - 90f),
-                Mathf.Clamp(Screen.height - screen.y, Screen.height * 0.24f, Screen.height * 0.75f) - age * 70f * screenScale);
+                Mathf.Clamp(Screen.height - screen.y, Screen.height * 0.4f, Screen.height * 0.75f) - age * 70f * screenScale);
 
             _style.fontSize = Mathf.RoundToInt((popup.big ? 40f : 26f) * screenScale);
             float fade = Mathf.Clamp01((PopupSeconds - age) / 0.35f);
