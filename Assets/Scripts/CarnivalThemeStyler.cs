@@ -242,7 +242,7 @@ public class CarnivalThemeStyler : MonoBehaviour
 
         if (!isBuilding && !isSmallProp) return;
 
-        int hash = Mathf.Abs(prop.GetInstanceID());
+        int hash = prop.GetEntityId().GetHashCode() & int.MaxValue;
         Material chosenMat = _buildingPalette[hash % _buildingPalette.Length];
 
         foreach (Renderer r in prop.GetComponentsInChildren<Renderer>(true))

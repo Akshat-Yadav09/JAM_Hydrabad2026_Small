@@ -493,7 +493,7 @@ InputManager:
     positiveButton: 
     altNegativeButton: 
     altPositiveButton: 
-    gravity: 3
+    gravity: 2
     dead: 0.001
     sensitivity: 4
     snap: 0

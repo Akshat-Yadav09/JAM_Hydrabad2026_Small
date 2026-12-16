@@ -58,7 +58,7 @@ public class CarnivalPatrolLogic : MonoBehaviour
         if (!IsArrester || !target.TryGetComponent(out CarnivalVehicleController player))
             return false;
 
-        if (player.GetRigidBody().velocity.magnitude > player.TopSpeed * 0.25f)
+        if (player.GetRigidBody().linearVelocity.magnitude > player.TopSpeed * 0.25f)
             return false;
 
         return Time.time < _touchingPlayerUntil || Vector3.Distance(transform.position, target.position) < _holdDistance;

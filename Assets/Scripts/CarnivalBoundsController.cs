@@ -50,7 +50,7 @@ public class CarnivalBoundsController : MonoBehaviour
         Rigidbody body = car.GetRigidBody();
         body.position = position;
         body.rotation = upright;
-        body.velocity = Vector3.zero;
+        body.linearVelocity = Vector3.zero;
         body.angularVelocity = Vector3.zero;
         car.transform.SetPositionAndRotation(position, upright);
     }

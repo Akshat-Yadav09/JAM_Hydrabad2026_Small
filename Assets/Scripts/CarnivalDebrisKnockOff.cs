@@ -135,7 +135,7 @@ public class CarnivalDebrisKnockOff : MonoBehaviour
             return;
 
         float size = Mathf.Max(0.2f, body.bounds.size.y * 0.25f);
-        Vector3 carried = car.GetRigidBody().velocity * 0.6f;
+        Vector3 carried = car.GetRigidBody().linearVelocity * 0.6f;
 
         for (int i = 0; i < count; i++)
         {
@@ -152,7 +152,7 @@ public class CarnivalDebrisKnockOff : MonoBehaviour
             chunk.GetComponent<MeshRenderer>().sharedMaterial = body.sharedMaterial;
 
             Rigidbody flight = chunk.AddComponent<Rigidbody>();
-            flight.velocity = carried + new Vector3(Random.Range(-4f, 4f), Random.Range(5f, 8f), Random.Range(-4f, 4f));
+            flight.linearVelocity = carried + new Vector3(Random.Range(-4f, 4f), Random.Range(5f, 8f), Random.Range(-4f, 4f));
             flight.angularVelocity = Random.insideUnitSphere * 10f;
 
             Destroy(chunk, 1f);

@@ -78,7 +78,7 @@ public class CarnivalPatrolSpawner : MonoBehaviour
     // the back of a building. Falls back to anywhere on the ground.
     private bool GetValidSpawnPosition(out Vector3 spawn_position)
     {
-        Vector3 heading = target.TryGetComponent(out Rigidbody body) ? body.velocity : Vector3.zero;
+        Vector3 heading = target.TryGetComponent(out Rigidbody body) ? body.linearVelocity : Vector3.zero;
         heading.y = 0f;
 
         // Roads run along the world axes, so straight north, south, east or west of the player is the
@@ -166,7 +166,7 @@ public class CarnivalPatrolSpawner : MonoBehaviour
             {
                 body.position = spawn_position;
                 body.rotation = rotation;
-                body.velocity = Vector3.zero;
+                body.linearVelocity = Vector3.zero;
                 body.angularVelocity = Vector3.zero;
             }
 

@@ -143,7 +143,7 @@ public class CarnivalVehicleController : MonoBehaviour
 
     private void CalculateCarVelocity()
     {
-        _currentLocalVelocity = transform.InverseTransformDirection(_rigidbody.velocity);
+        _currentLocalVelocity = transform.InverseTransformDirection(_rigidbody.linearVelocity);
         _velocityRatio = _currentLocalVelocity.z / maxSpeed;
     }
 
@@ -176,7 +176,7 @@ public class CarnivalVehicleController : MonoBehaviour
             return;
 
         // Check velocity
-        if (_rigidbody.velocity.magnitude > flipVelocityTheshold)
+        if (_rigidbody.linearVelocity.magnitude > flipVelocityTheshold)
             return;
 
         // Raycast Above the Vehicle
@@ -204,9 +204,9 @@ public class CarnivalVehicleController : MonoBehaviour
 
     public void TransferRigidBodyParameters(Rigidbody rb)
     {
-        _rigidbody.velocity = rb.velocity;
+        _rigidbody.linearVelocity = rb.linearVelocity;
         _rigidbody.angularVelocity = rb.angularVelocity;
-        _rigidbody.angularDrag = rb.angularDrag;
+        _rigidbody.angularDamping = rb.angularDamping;
     }
 
     #region Physics Applications
@@ -605,7 +605,7 @@ public class CarnivalVehicleController : MonoBehaviour
         transform.up = Vector3.up;
 
         // Reset the velocity
-        _rigidbody.velocity = Vector3.zero;
+        _rigidbody.linearVelocity = Vector3.zero;
     }
 
     #endregion

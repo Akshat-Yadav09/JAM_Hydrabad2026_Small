@@ -53,7 +53,7 @@ public class CarnivalDebris : MonoBehaviour
         {
             if (!_rB.isKinematic)
             {
-                _rB.velocity = Vector3.zero;
+                _rB.linearVelocity = Vector3.zero;
                 _rB.angularVelocity = Vector3.zero;
                 _rB.isKinematic = true;
             }
@@ -68,7 +68,7 @@ public class CarnivalDebris : MonoBehaviour
     public void AttachDebreeToCar()
     {
         _rB.detectCollisions = false;
-        _rB.velocity = Vector3.zero;
+        _rB.linearVelocity = Vector3.zero;
         DebreeAttaching?.Invoke(this);
         _isAttachedToCar=true;
     }

@@ -13,7 +13,7 @@ public class CarnivalDownForceSpeed : MonoBehaviour
     private void FixedUpdate()
     {
         // Apply downforce based on car's speed
-        float speed = carRigidbody.velocity.magnitude;
+        float speed = carRigidbody.linearVelocity.magnitude;
         carRigidbody.AddForce(Vector3.down * downForce * speed);
     }
 }

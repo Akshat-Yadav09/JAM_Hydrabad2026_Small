@@ -13,8 +13,8 @@ level-up (Editor only).
 
 ## Project facts
 
-- Unity **2022.3.42f1** with URP 14. Other Editors (6000.x) are installed on this machine; do not open the
-  project with them, as that upgrades it.
+- Unity **6.7 LTS (6000.7.0f1)** with URP 17, upgraded from 2022.3.42f1 on 2026-12-16. Opening it in an older
+  Editor is not supported.
 - Legacy Input Manager (`Input.GetKey` / `GetAxis`, custom axes `Accelerate` and `Reverse`). Player settings
   say "Both" input handlers, but the Input System package is not installed.
 - Company `CarnivalStudio`, product `Carnival`. Targets named in code: Windows, macOS, WebGL.
@@ -170,5 +170,5 @@ Found by reading code; **not reproduced**, so verify before fixing.
   serialized field needs `[FormerlySerializedAs]` or prefab values are lost.
 - Keep each asset's `.meta` file with it. Prefer changing scenes and prefabs through the Editor over editing
   their YAML by hand.
-- The project compiles in 2022.3.42f1 (checked 2026-12-12). Destruction, traffic respawn and tile
+- The scripts compile in 6000.7.0f1 (checked 2026-12-16), and the user reported that the game works there. Destruction, traffic respawn and tile
   recycling were checked in Play mode by script; nothing has been judged by eye.

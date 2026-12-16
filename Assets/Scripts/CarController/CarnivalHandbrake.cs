@@ -31,15 +31,15 @@ public class CarnivalHandbrake : MonoBehaviour
         // Slow down the car gradually while acceleration input is active
         if (accelerateInput > 0f)
         {
-            rb.velocity *= 1f - handbrakeForce * Time.deltaTime;
+            rb.linearVelocity *= 1f - handbrakeForce * Time.deltaTime;
         }
         // Stop the car if no acceleration input is detected
         else
         {
             // Check if the car is already stopped
-            if (rb.velocity.magnitude > 0.01f)
+            if (rb.linearVelocity.magnitude > 0.01f)
             {
-                rb.velocity = Vector3.zero;
+                rb.linearVelocity = Vector3.zero;
             }
         }
 

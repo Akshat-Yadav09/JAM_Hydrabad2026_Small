@@ -224,7 +224,7 @@ public class CarnivalWantedSystem : MonoBehaviour
                     continue;
 
                 Vector3 to_car = car.transform.position - position;
-                if (to_car.magnitude < 60f || Vector3.Dot(to_car, player.GetRigidBody().velocity) > 0f)
+                if (to_car.magnitude < 60f || Vector3.Dot(to_car, player.GetRigidBody().linearVelocity) > 0f)
                     behind = false;
             }
 
@@ -249,7 +249,7 @@ public class CarnivalWantedSystem : MonoBehaviour
     // Parks police cars across the road
     private bool TryPlaceRoadblock(CarnivalVehicleController player)
     {
-        Vector3 velocity = player.GetRigidBody().velocity;
+        Vector3 velocity = player.GetRigidBody().linearVelocity;
         velocity.y = 0f;
         if (velocity.magnitude < player.TopSpeed * 0.3f)
             return false;
@@ -360,7 +360,7 @@ public class CarnivalWantedSystem : MonoBehaviour
         if (player != _measuredVehicle)
             Measure(player);
 
-        bool slow = player.GetRigidBody().velocity.magnitude < player.TopSpeed * 0.2f;
+        bool slow = player.GetRigidBody().linearVelocity.magnitude < player.TopSpeed * 0.2f;
         // Reaches past CarnivalPatrolLogic's hold distance, where a police car stops to make the arrest
         bool cornered = Stars > 0 && slow && NearestCopDistance(player.transform.position) < _playerRadius + 6f;
 

@@ -40,15 +40,15 @@ public class CarnivalDirtSimulation : MonoBehaviour
         if (isOnDirt)
         {
             // Adjust friction
-            rb.drag = dirtDrag;
-            rb.angularDrag = dirtDrag;
-            rb.AddForce(-rb.velocity * dirtFriction, ForceMode.Force);
+            rb.linearDamping = dirtDrag;
+            rb.angularDamping = dirtDrag;
+            rb.AddForce(-rb.linearVelocity * dirtFriction, ForceMode.Force);
         }
         else
         {
             // Reset physics parameters when not on dirt
-            rb.drag = 0f;
-            rb.angularDrag = 0.05f;
+            rb.linearDamping = 0f;
+            rb.angularDamping = 0.05f;
         }
     }
 }

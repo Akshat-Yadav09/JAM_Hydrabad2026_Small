@@ -58,7 +58,7 @@ public class CarnivalVehicleSelector : MonoBehaviour
         CarnivalGameManager.Instance.SetActiveVehicle(LatestController);
 
         CarnivalLevelUpBurst.Play(LatestController.transform.position, LatestController.WheelRadius,
-            LatestController.GetRigidBody().velocity);
+            LatestController.GetRigidBody().linearVelocity);
     }
 
     // Update is called once per frame

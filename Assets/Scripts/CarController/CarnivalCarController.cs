@@ -56,6 +56,6 @@ public class CarnivalCarController : MonoBehaviour
 
     public void ApplyBrake(float force)
     {
-        rb.velocity -= rb.velocity * force; // Decelerate the car gradually
+        rb.linearVelocity -= rb.linearVelocity * force; // Decelerate the car gradually
     }
 }

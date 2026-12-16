@@ -30,7 +30,7 @@ public class CarnivalPatrolDamage : MonoBehaviour
             return;
 
         police.TouchingPlayer();
-        if (!police.IsArrester || player.GetRigidBody().velocity.magnitude > player.TopSpeed * 0.25f)
+        if (!police.IsArrester || player.GetRigidBody().linearVelocity.magnitude > player.TopSpeed * 0.25f)
             police.BackOff(1.5f);
     }
 
@@ -50,7 +50,7 @@ public class CarnivalPatrolDamage : MonoBehaviour
 
             if (collision.gameObject.TryGetComponent<Rigidbody>(out Rigidbody rb))
             {
-                rb.AddForceAtPosition(rb.velocity.normalized * impactForce, collision.contacts[0].point, ForceMode.Impulse);
+                rb.AddForceAtPosition(rb.linearVelocity.normalized * impactForce, collision.contacts[0].point, ForceMode.Impulse);
             }
 
             if (impactVFX)
